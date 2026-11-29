@@ -13,6 +13,9 @@ Uniform gating is why a full buffering cycle feels like too much — it stops ev
 equally, including the reads and probes where running ahead costs nothing and helps. The
 thin slice that actually needs a gate is the slice that is hard to undo.
 
+**Continuity** (majkee, 2026-11-22): keep running through GREEN and AMBER; stop only when
+a RED item really needs him — approvals, gavels, decisions.
+
 ## The colors
 
 ### 🟢 GREEN — run, say nothing
@@ -31,13 +34,27 @@ Append-only or uncanonical writes: `src/` observations · `dev-journal.*` ladder
 Act, then name it plainly in the summary. Cheap to revert, and the record of *what* was
 written is enough of a gate. No waiting.
 
+**Coordination pokes** (added 2026-11-22) are AMBER too: one labelled line pointing at a
+file, sent to another seat in the same run, by `codex queue` or a look-first tmux paste.
+Whoever is in charge sends them without asking. Look first — never type into a pane whose
+input row is not empty, or into a turn that is still working.
+
+> pokes are in your or whoever is in charge competence, you do not have ask me. As I said,
+> you may run untill realy need my presence because approvals, gavels, decisions,...etc.
+> Even more, I demanding continuiti as much as possible
+
+Source: `~/unikuklatrix/nablarva/.dev/session/relay-X1-probes/raw/decision.majkee.pokes-and-continuity.2026-11-22.md`
+
 ### 🔴 RED — stop, one line, wait
 
 - **Canon** — `raw.guides/**/GUIDE.md`, `res/*.md` chapters, any manifest row
 - **Deployed surfaces** — anything under `zsh/`, `claude/`, `codex/`, `gemini/` that
   `deploy.sh` spreads (compose-first: cut here, deploy outward, never edit the live tree)
 - **Governing files** — `AGENTS.md`, `CLAUDE.md`, `SYNC_DISCIPLINE.md`, decisions
-- **Spends real money or quota** — `tun send` / `tun ask`, any live model turn
+- **Spends real money or quota** — `tun send` / `tun ask`, any live model turn. A
+  coordination poke (AMBER) is not this; a send that is itself the experiment is.
+- **Starts, activates or delivers** — sample sessions, tmux test servers, probe tries
+  under measurement, deploys, releases, lock or gate changes
 - **Git-destructive** — `reset --hard`, `checkout --`, `clean -f`, force push, `rm -rf`
 
 One sentence naming what I intend and why, then wait for @majkee. An explicit instruction
