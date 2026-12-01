@@ -10,6 +10,24 @@
 
 ---
 
+## HOME — 2026-12-01 · Oraculum · pane-look global source import (POINT 49)
+
+Majkee authorized the relay-X3-tests head to hand pane-look to the germline engineer
+for global source custody. Imported the three reviewed Nablarva pilot files into
+`germline/programs/pane-look/`, generalized the look-first checklist beside the controller,
+and added the first program entry to `germline/README.md`. Controller stamp `de95cbe5`;
+checklist stamp `75cf1269`. Script behavior is unchanged; its checklist pointer changed.
+Tests now resolve tmux via PATH and temporary storage via Python/TMPDIR, with an explicit
+socket-path length diagnostic. Seven tests pass on home, including a second run with
+PATH/TMPDIR paths containing spaces; shell syntax and whitespace checks pass.
+
+Work was prepared in an isolated worktree to protect unrelated A1 changes. The germline-only
+deploy dry run exits 0: new program files and README, plus timestamp-only existing-file
+refreshes; no ghosts. Live germline file hashes/modes are unchanged. No real deployment,
+push, native skill/hook wiring or other-host test. Nablarva's pilot remains untouched for
+the head to retire after source custody is confirmed. Bus return:
+`~/unikuklatrix/nablarva/.dev/session/relay-X3-tests/_bus/49.germline-engineer.return.md`.
+
 ## HOME — 2026-11-20 · Trajectory · late record of the 2026-11-14 Claude settings merge, open hygiene
 
 Late entry (journal-first was missed on 11-14). On home, office and monitor, `.claude/settings.local.json` in
