@@ -246,7 +246,7 @@ _project_help() {
 project surface — TEMPLE_PROJECT_MAP interactive panel (engine: temple-project-surface.zsh)
 
   project-paths              list all project names + absolute paths (table)
-  project-paths --plain      "<name>\t<path>" per line  (pipe to agents; ~/.remote/task.md)
+  project-paths --plain      "<name>\t<path>" per line  (pipe to agents or an explicit task brief)
   project-paths --paths      absolute paths only, one per line  (xargs / while-read input)
   project-git-status         git state for every project: dirty/clean · ↓behind ↑ahead · branch
   project-commit-all         interactive day-phase batch commit across all projects

@@ -75,7 +75,7 @@ Everything for this host should now read `current`. Done.
 
 Create `install-pkgs/<slug>.md` at **build time** when ALL hold:
 1. **Out-of-repo target** — lands outside any git path: Sublime `Packages/User/`,
-   `~/.wires/`, `~/.bus/`, `~/.remote/`, per-machine configs, hook registrations, `chmod`
+   `~/.wires/`, `~/.bus/`, per-machine configs, hook registrations, `chmod`
 2. **Must be reproduced** on the other machine
 3. **`deploy.sh` cannot do it** — not a plain rsync from ia-sync
 
@@ -198,14 +198,9 @@ pamac build chatgpt-desktop
 bash run.sh mark chatgpt-desktop
 ```
 
-### netOrchestrating · v1.0 · hosts: home office · MANUAL
-Symmetric SSH file-bus relay between home ↔ office panes. Too interactive to auto-run.
-Source: `experiments/netOrchestrating/`  ·  needs tmux-pin-bus first.
-```bash
-bash run.sh update              # runner only checks prereqs, points to the file
-# ...do the steps in netOrchestrating.md by hand...
-bash run.sh mark netOrchestrating
-```
+### netOrchestrating · v1.1 · RETIRED
+The old remote-task-box relay recipe is gated off by POINT 80 (2026-12-02).
+Its historical instructions are archived under `maintenance/remote-retirement/`.
 
 ### sublime-observer · v1.0 · hosts: home · MANUAL
 Sublime package `SublimeObserver` — publishes only operator-shared views as files under

@@ -34,9 +34,8 @@ I read `pulse.claude.md` to see what the session head and Flight last did or han
 Both in the reposoma root.
 
 Read in order (point, never copy):
-0. **`~/.remote/brief.md`** — if `who: atlas` and `task:` filled → use as incoming task
-   (frontmatter = the order, chapters = the context), write the resting state back (shape
-   verbatim in the `drop-brief` skill), proceed. Empty or different `who:` → silent.
+0. If the invocation supplies a brief path, read it as incoming task context.
+   No global task box is polled or reset.
 1. `pulse.atlas.md` — own tabled items + delivery log. Surface any open or tabled
    work before accepting a new request.
 2. `pulse.claude.md` — shared state log (session head / Flight write · everyone reads).

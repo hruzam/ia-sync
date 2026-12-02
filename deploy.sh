@@ -32,6 +32,7 @@ SCHEDULED_ENABLE_HOSTS="office home monitor"
 #   --germline-only  only the global germline leg (germline-01, 2026-10-12).
 #   --codex-only     only the portable Codex leg (incl. the allowlisted Houston profile).
 #                    It does NOT refresh ~/.germline — run --germline-only for that.
+#   --remote-retirement-only  POINT 80 scoped files + private-backed retirement; no other legs.
 # --adopt-germline   germline modes only: allow the first deploy over a PRE-EXISTING
 #                    real ~/.germline whose files differ from source (the tree is
 #                    copied to ~/.germline.bak-<date> first). Never touches a symlink.
@@ -42,6 +43,7 @@ DRY=0
 ZSH_ONLY=0
 CODEX_ONLY=0
 GERMLINE_ONLY=0
+REMOTE_RETIREMENT_ONLY=0
 ADOPT_GERMLINE=0
 for arg in "$@"; do
   case "$arg" in
@@ -49,18 +51,19 @@ for arg in "$@"; do
     --zsh-only) ZSH_ONLY=1 ;;
     --codex-only) CODEX_ONLY=1 ;;
     --germline-only) GERMLINE_ONLY=1 ;;
+    --remote-retirement-only) REMOTE_RETIREMENT_ONLY=1 ;;
     --adopt-germline) ADOPT_GERMLINE=1 ;;
     *)
-      echo "Usage: $0 [--dry-run|-n] [--codex-only | --germline-only | --zsh-only] [--adopt-germline]" >&2
+      echo "Usage: $0 [--dry-run|-n] [--codex-only | --germline-only | --zsh-only | --remote-retirement-only] [--adopt-germline]" >&2
       exit 2
       ;;
   esac
 done
-if [ "$((CODEX_ONLY + GERMLINE_ONLY + ZSH_ONLY))" -gt 1 ]; then
-  echo "ERROR: --codex-only, --germline-only and --zsh-only are mutually exclusive." >&2
+if [ "$((CODEX_ONLY + GERMLINE_ONLY + ZSH_ONLY + REMOTE_RETIREMENT_ONLY))" -gt 1 ]; then
+  echo "ERROR: --codex-only, --germline-only, --zsh-only and --remote-retirement-only are mutually exclusive." >&2
   exit 2
 fi
-if [ "$ADOPT_GERMLINE" = 1 ] && [ "$((CODEX_ONLY + ZSH_ONLY))" -gt 0 ]; then
+if [ "$ADOPT_GERMLINE" = 1 ] && [ "$((CODEX_ONLY + ZSH_ONLY + REMOTE_RETIREMENT_ONLY))" -gt 0 ]; then
   echo "ERROR: --adopt-germline applies only to full or germline-only deploys." >&2
   exit 2
 fi
@@ -86,6 +89,15 @@ if [ "$CODEX_ONLY" = 1 ]; then
 fi
 if [ "$GERMLINE_ONLY" = 1 ]; then
   echo "Scope: global germline (~/.germline) only"
+fi
+
+# Explicit migration only: normal/scoped deploys never gain a wildcard deletion rule.
+if [ "$REMOTE_RETIREMENT_ONLY" = 1 ]; then
+  echo "Scope: POINT 80 remote-task retirement only"
+  retirement_args=(--repo "$REPO" --home "$HOME" --host "$MACHINE")
+  if [ "$DRY" = 0 ]; then retirement_args+=(--apply); fi
+  python3 "$REPO/install-pkgs/maintenance/remote-retirement/deploy.py" "${retirement_args[@]}"
+  exit $?
 fi
 
 # Backup a live file before deploy overwrites it. Host-specific files (~/.zshrc,

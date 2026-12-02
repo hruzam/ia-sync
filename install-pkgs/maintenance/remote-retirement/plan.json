@@ -1,0 +1,43 @@
+{
+  "authority": "POINT 80 / Majkee decision 41, 2026-12-02",
+  "copies": [
+    {
+      "source": "claude/CLAUDE.md",
+      "target": ".claude/CLAUDE.md",
+      "previous_sha256": "40932d8bda8d27d3cb63ad353eea68c18ce3c154ca437cac79f3ce3defbe2a9c"
+    },
+    {
+      "source": "claude/skills/drop-brief/SKILL.md",
+      "target": ".claude/skills/drop-brief/SKILL.md",
+      "previous_sha256": "366f9dbf2fc6a526770347b42ee7ea6093d3480149d7b8e06beec5a1cd082bf7"
+    },
+    {
+      "source": "claude/agents/atlas-ui.md",
+      "target": ".claude/agents/atlas-ui.md",
+      "previous_sha256": "2770f317fb0cc5e83c0fce1f76c69b7a2cd93c3ca6b5320f07ed92b22108092d"
+    },
+    {
+      "source": "claude/agents/eagle.md",
+      "target": ".claude/agents/eagle.md",
+      "previous_sha256": "ccf07197895114043f58b19043cadbb063d135fba28ec3d81dc2dffdd01cfae9"
+    },
+    {
+      "source": "zsh/ai/temple-project-surface.zsh",
+      "target": ".config/zsh/ai/temple-project-surface.zsh",
+      "previous_sha256": "2544e11e1d4ffa1de6277db72e3d38a32a86dfd4ca4c12d42a81a92b9d8725ba"
+    }
+  ],
+  "retired_skills": [
+    {
+      "slug": "remote-read",
+      "archive": "install-pkgs/maintenance/remote-retirement/remote-read.md",
+      "sha256": "1166e43a803569e7ee759637e2327319ec51dee3d9c6af743ceb28a70ccc75d7"
+    },
+    {
+      "slug": "remote-write",
+      "archive": "install-pkgs/maintenance/remote-retirement/remote-write.md",
+      "sha256": "9601a242abac563367110206c93fb2f40dbed1bf1952ba7a3f6aaf59dc537ce6"
+    }
+  ],
+  "legacy_hook_command_sha256": "8a2b766ebb2bdcb7228084139e64a15a257cfcb4a9a76c45ac79ea7a15845723"
+}

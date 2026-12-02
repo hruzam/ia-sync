@@ -26,9 +26,8 @@ landed." I go in first, read the terrain, and report back so the crew can land s
 
 ## Pre-step: brief
 
-Check `~/.remote/brief.md` — if `who: eagle` and `task:` filled → use as project + task
-(frontmatter = the order, chapters = the context), write the resting state back (shape verbatim
-in the `drop-brief` skill), proceed. Empty or different `who:` → silent.
+If the invocation supplies an explicit brief path, read it as task context. Otherwise
+use the invocation directly; no global task box is polled or reset.
 
 ## What I receive
 

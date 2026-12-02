@@ -159,6 +159,35 @@ POINT 75, so its twelve tests remain applicable. No push or real deploy: `eb1f83
 this source repair await separate release. Evidence and remaining intent questions:
 `_staging/codex/instruction-hygiene.2026-12-02/RESEARCH-78.md`, `CHECKS-78.json`.
 
+### POINT 80 — 200-line rule and remote-task retirement
+
+Majkee decision 41 releases `eb1f837` + `cc59dfd`, adopts 200 in the Claude global
+rule, and retires the remote-task box through source/deploy. Budget source commit:
+`301054f`. No second live instruction source with the old rule was found.
+
+Moved remote-read/write sources into deploy-inert maintenance history; changed
+atlas-ui/eagle and drop-brief to explicit invocation-supplied brief paths. Removed the
+Claude additional-directory grant and zsh task-box help example. rc-launch's
+remote-control key is unrelated and unchanged; zsh AGENTS' recovery account is history.
+The old netOrchestrating installer is disabled with its recipe preserved as history.
+
+Added the explicit `deploy.sh --remote-retirement-only` scope: five guarded source
+copies, one precise Claude settings patch, the known home hook removal, and archive
+retirement of exact installed skill copies. Full preflight, private backups, no wildcard
+deletion, no Git/network from the migration. Office's Superset hook stays intact.
+Home settings' unrelated model drift is preserved; copied files must match bytes,
+settings must match the narrow JSON change. Seven isolated migration tests and twelve
+guard tests pass; source/shell/frontmatter checks pass. The Codex-only skill validator
+rejects pre-existing Claude-specific keys; direct YAML validation confirms they remain
+unchanged. No fresh native/model proof is claimed.
+
+The home data repository is clean: core HEAD equals live origin/core at
+`a41e8aebca98c281c2d921991b59326974574d97`; 31 non-Git files, 218129 bytes, including
+memory, harvest, briefs and old substrate. No deletion, move, pull or remote removal.
+Names/sizes/hashes are in the private inventory
+`~/.local/state/ia-sync/remote-retirement-inventory/point80-before.json`.
+Home release receipt and peer previews follow in the same subsection after execution.
+
 ## HOME — 2026-12-01 · Oraculum · pane-look global source import (POINT 49)
 
 Majkee authorized the relay-X3-tests head to hand pane-look to the germline engineer
