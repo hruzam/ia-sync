@@ -1,0 +1,327 @@
+{
+  "office": {
+    "hostname": "hruzam-120922",
+    "paths": [
+      {
+        "path": ".Codex",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/AGENTS.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/babysit/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/canvas/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/create-hook/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/create-rule/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/create-skill/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/create-subagent/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/loop/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/migrate-to-skills/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/new-repo/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/origin/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/rename-chat/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/review-bugbot/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/review-security/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/review/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/sdk/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/share/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/shell/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/split-to-prs/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/statusline/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/update-cli-config/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".codex/AGENTS.override.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".codex/hooks.json",
+        "exists": true,
+        "symlink": false,
+        "sha256": "d3eee6d9c7dbd9a2daf5df1dded872347603c6ea55518e74000c7db39896bbe8"
+      },
+      {
+        "path": "AGENTS.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "AGENTS.override.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "CLAUDE.local.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "CLAUDE.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "ia-sync/.agents/skills/multihost/SKILL.md",
+        "exists": true,
+        "symlink": false,
+        "sha256": "ff8b209a705f51b3af0f826d86d661181288fe5d50d1a34904eaec0d86c2b30b"
+      }
+    ],
+    "codex_agent_names": [
+      "architect.toml",
+      "astrobley.toml",
+      "challenger.toml",
+      "harness_builder.toml",
+      "houston.toml",
+      "implementer.toml",
+      "oraculum.toml",
+      "researcher.toml",
+      "verifier.toml"
+    ]
+  },
+  "monitor": {
+    "hostname": "hruzam-mntr",
+    "paths": [
+      {
+        "path": ".Codex",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/AGENTS.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/babysit/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/canvas/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/create-hook/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/create-rule/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/create-skill/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/create-subagent/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/loop/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/migrate-to-skills/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/new-repo/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/origin/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/rename-chat/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/review-bugbot/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/review-security/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/review/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/sdk/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/share/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/shell/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/split-to-prs/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/statusline/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".agents/skills/update-cli-config/SKILL.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".codex/AGENTS.override.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": ".codex/hooks.json",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "AGENTS.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "AGENTS.override.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "CLAUDE.local.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "CLAUDE.md",
+        "exists": false,
+        "symlink": false
+      },
+      {
+        "path": "ia-sync/.agents/skills/multihost/SKILL.md",
+        "exists": true,
+        "symlink": false,
+        "sha256": "05b9df7bf53600deaf36e14647ef0e4c72c6d92ef439cd5e2897fcbdf4b9584d"
+      }
+    ],
+    "codex_agent_names": [
+      "architect.toml",
+      "astrobley.toml",
+      "challenger.toml",
+      "harness_builder.toml",
+      "houston.toml",
+      "implementer.toml",
+      "oraculum.toml",
+      "researcher.toml",
+      "verifier.toml"
+    ]
+  }
+}

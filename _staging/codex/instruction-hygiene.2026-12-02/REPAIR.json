@@ -1,0 +1,13 @@
+{
+  "host": "home",
+  "path": "/home/hruzam/AGENTS.md",
+  "action": "private backup, then remove unmanaged duplicate",
+  "backup": "/home/hruzam/.local/state/ia-sync/instruction-backups/20261202T074555Z/AGENTS.md",
+  "backup_mode": "0600",
+  "backup_directory_mode": "0700",
+  "sha256": "163211ff28036c865740275c9b7b6f1bb1361d85c465910f4aa4417a002ab4c7",
+  "authority": "POINT75 / decision39; operator confirms handmade origin",
+  "reason": "No unique project contract; canonical globals remain deployed; no extra ancestor pointer needed",
+  "native_behavior": "Codex 0.172.0 default git-root boundary; home cwd eligible. Claude loading witnessed by head; not generalized to all modes.",
+  "source": "https://raw.githubusercontent.com/openai/codex/rust-v0.172.0/codex-rs/core/src/agents_md.rs"
+}

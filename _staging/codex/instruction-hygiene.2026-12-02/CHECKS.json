@@ -1,0 +1,56 @@
+{
+  "tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s install-pkgs/maintenance/tests -v",
+    "passed": 12,
+    "coverage": [
+      "budget boundary",
+      "ancestor duplicate warning",
+      "Codex git-root boundary and empty overrides",
+      "no-git cwd",
+      "Claude import cycles and dedup",
+      "unexpanded/private imports excluded",
+      "missing/unreadable globals",
+      "seat mentions",
+      "broken symlink",
+      "missing source ownership",
+      "revised 200-line CLI default"
+    ]
+  },
+  "dry_run": {
+    "command": "bash deploy.sh --dry-run",
+    "exit_code": 0,
+    "log": "DEPLOY-DRY-RUN.txt",
+    "guard_invoked": true,
+    "warnings": "ia-sync over budget for both seats; remaining counts printed",
+    "unrelated_live_settings_delta": "previewed, not applied"
+  },
+  "preservation": {
+    "active_skill_agent_hashes_checked": 42,
+    "all_unchanged": true,
+    "global_instructions_match_source": true,
+    "home_root_agents": "removed only after verified private backup",
+    "remote_hosts": "read-only path/hash inventory; no changes",
+    "other_source_work": "not staged"
+  },
+  "static": [
+    "bash -n deploy.sh pass",
+    "git diff --check pass"
+  ],
+  "limits": [
+    "default-discovery physical-line estimate, not actual loaded context",
+    "no runtime settings/history inspection by guard",
+    "no source push or real deployment",
+    "no fresh native session probe"
+  ],
+  "artifact_hashes": {
+    "install-pkgs/maintenance/check-instructions.py": "4e1e9d72376ae9ccc74e38aa15281c6ae71bdb39977719acb6d7114dd8971564",
+    "install-pkgs/maintenance/tests/test_check_instructions.py": "5ef2e270f815e5a508bb0e4414389b17340c5aca62850f4bddab22a513d40aff",
+    "deploy.sh": "f42f73e4eff547fda1c7a2e4cf9d9a3943068896f72a9a3800cd184c2530158a"
+  },
+  "working_limit": {
+    "value": 200,
+    "status": "operator-requested provisional working ceiling; no research validation claimed",
+    "prior_instruction_wording": 120,
+    "cuts": "proposal only"
+  }
+}

@@ -76,6 +76,10 @@ echo "=== ia-sync deploy started at $(date) ==="
 echo "Machine: $MACHINE"
 if [ "$DRY" = 1 ]; then
   echo "*** DRY RUN — nothing will be written ***"
+  # Advisory source-side check; no new daemon, runtime install or auto-repair.
+  if ! python3 "$REPO/install-pkgs/maintenance/check-instructions.py" --repo "$REPO" --home "$HOME"; then
+    echo "WARNING: instruction check incomplete; inspect before relying on its counts" >&2
+  fi
 fi
 if [ "$CODEX_ONLY" = 1 ]; then
   echo "Scope: Codex portable surface only"

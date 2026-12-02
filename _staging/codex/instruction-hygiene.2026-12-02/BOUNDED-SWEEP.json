@@ -1,0 +1,134 @@
+{
+  "roots": [
+    "/home/hruzam/.config",
+    "/home/hruzam/.codex",
+    "/home/hruzam/.agents",
+    "/home/hruzam/ia-sync",
+    "/home/hruzam/reposoma",
+    "/home/hruzam/unikuklatrix/nablarva"
+  ],
+  "file_count": 3916,
+  "exclusions": [
+    "--files",
+    "--hidden",
+    "--glob",
+    "*.md",
+    "--glob",
+    "*.toml",
+    "--glob",
+    "!**/.git/**",
+    "--glob",
+    "!**/node_modules/**",
+    "--glob",
+    "!**/vendor/**",
+    "--glob",
+    "!**/sessions/**",
+    "--glob",
+    "!**/local-agent-mode-sessions/**",
+    "--glob",
+    "!**/plugins/**",
+    "--glob",
+    "!**/cache/**",
+    "--glob",
+    "!**/logs/**",
+    "--glob",
+    "!**/.majkee/**",
+    "--glob",
+    "!**/.hlm/**",
+    "--glob",
+    "!**/.env/**",
+    "--glob",
+    "!**/auth*",
+    "--glob",
+    "!**/credentials*",
+    "--glob",
+    "!**/history*"
+  ],
+  "instruction_paths": [
+    ".codex/AGENTS.md",
+    ".config/zsh/AGENTS.md",
+    ".config/zsh/CLAUDE.md",
+    "ia-sync/AGENTS.md",
+    "ia-sync/CLAUDE.md",
+    "ia-sync/claude/CLAUDE.md",
+    "ia-sync/codex/AGENTS.md",
+    "ia-sync/zsh/AGENTS.md",
+    "ia-sync/zsh/CLAUDE.md",
+    "reposoma/AGENTS.md",
+    "reposoma/CLAUDE.md",
+    "unikuklatrix/nablarva/AGENTS.md"
+  ],
+  "uppercase_path_hits": [
+    {
+      "path": "ia-sync/.agents/skills/multihost/SKILL.md",
+      "line_numbers": [
+        21,
+        27,
+        127
+      ],
+      "historical_or_deploy_owned": false
+    },
+    {
+      "path": "ia-sync/journal.host-cleanup.md",
+      "line_numbers": [
+        79,
+        1953,
+        1958,
+        1980
+      ],
+      "historical_or_deploy_owned": true
+    },
+    {
+      "path": "reposoma/_mail/monkey/archive/CS.codex-migration.2026-08-27.md",
+      "line_numbers": [
+        14
+      ],
+      "historical_or_deploy_owned": true
+    },
+    {
+      "path": "unikuklatrix/nablarva/.dev/session/eSharp/_bus/02.supervisorCli.return.md",
+      "line_numbers": [
+        24
+      ],
+      "historical_or_deploy_owned": false
+    },
+    {
+      "path": "unikuklatrix/nablarva/.dev/session/eSharp/_bus/06.manager.point.md",
+      "line_numbers": [
+        12
+      ],
+      "historical_or_deploy_owned": false
+    },
+    {
+      "path": "unikuklatrix/nablarva/.dev/session/relay-X3-tests/_bus/60.dev-cartan.design.md",
+      "line_numbers": [
+        168
+      ],
+      "historical_or_deploy_owned": false
+    },
+    {
+      "path": "unikuklatrix/nablarva/.dev/session/relay-X3-tests/_bus/61.germline-lead.return.md",
+      "line_numbers": [
+        38
+      ],
+      "historical_or_deploy_owned": false
+    },
+    {
+      "path": "unikuklatrix/nablarva/.dev/session/relay-X3-tests/_bus/75.head.point.md",
+      "line_numbers": [
+        9,
+        19,
+        32
+      ],
+      "historical_or_deploy_owned": false
+    },
+    {
+      "path": "unikuklatrix/nablarva/.dev/session/relay-X3-tests/raw/answer.head.open-items.2026-12-02.md",
+      "line_numbers": [
+        81
+      ],
+      "historical_or_deploy_owned": true
+    }
+  ],
+  "errors": ""
+}

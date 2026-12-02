@@ -104,6 +104,34 @@ Parent verified all three installed files match source (0644), stamp d781608a an
 07127c1. Home-root AGENTS and existing inbox/archive state are preserved. No other host
 or fresh-reader trial. Durable receipt: whole-design raw/RELEASE.build-thinking.2026-12-02.md.
 
+### POINT 75 — home ancestor repair and instruction warnings
+
+Majkee confirmed `~/AGENTS.md` was handmade and authorized its repair, a sibling sweep,
+and a local guard (decision 39 / POINT 75). Backed up its exact bytes privately (0600,
+0700 directory) under `~/.local/state/ia-sync/instruction-backups/20261202T074555Z/`,
+then removed that unmanaged duplicate. Claude loading was witnessed by the head;
+Codex 0.172.0 default discovery includes home at cwd home, but does not walk above a
+repository root. No fresh native trial. Canonical global instructions remain unchanged.
+
+Added the advisory `install-pkgs/maintenance/check-instructions.py` to every deploy
+**dry run**, including scoped ones: warns on unowned ancestor/global entrypoints and
+per-seat/project line overruns. Bounded default-discovery estimate with explicit
+limits, no auto-repair. Isolated tests, shell syntax and full dry run pass.
+Current ia-sync counts: Codex 313, Claude 232; no instruction canon was shortened.
+The old combined 120 cap leaves only three project lines beside Codex's 117-line global.
+Majkee then asked for 200 as the whole working budget. Guard default is now 200,
+configurable and explicitly provisional, not research-proven. Proposed allocation:
+80 global + 100 project + 20 margin. Existing 120 wording and all instruction cuts
+remain a separate reviewed fold; current operation is not claimed demonstrably harmed.
+
+Sweep: 20 home-only skill entries without ia-sync source ownership (19 import-burst
+mtimes, not proof of damage); tracked multihost skill still has .Codex/retired-sync text;
+SessionStart hooks need separate ownership review. Office/monitor same-name checks
+were read-only. All 42 inspected active home skill/agent hashes are unchanged. Siblings
+and routing moves remain proposals for Majkee. Evidence/backup receipt/guard output:
+`_staging/codex/instruction-hygiene.2026-12-02/`. Local source commit only; no push or real
+deploy. The separately authorized home-file removal is the only live repair here.
+
 ## HOME — 2026-12-01 · Oraculum · pane-look global source import (POINT 49)
 
 Majkee authorized the relay-X3-tests head to hand pane-look to the germline engineer

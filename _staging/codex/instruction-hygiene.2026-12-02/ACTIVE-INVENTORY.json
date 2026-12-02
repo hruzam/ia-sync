@@ -1,0 +1,422 @@
+[
+  {
+    "path": ".agents/skills/babysit/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.717592+00:00",
+    "sha256": "b46766ed302c34e7b2b52a03b5df706ec6fcaffeed4df2e68b7607939a79d602"
+  },
+  {
+    "path": ".agents/skills/buffering/SKILL.md",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-24T12:00:03.035179+00:00",
+    "sha256": "bac87c0bbc340e98ba7ead7ba10f548cbc1a1e40e5ea56fca946c6be72314931"
+  },
+  {
+    "path": ".agents/skills/canvas/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-09-17T09:27:46.970598+00:00",
+    "sha256": "0785331e98b83a1a32efc04537217676ae0fcc2007c5c1f8c90b9e7e2208db0c"
+  },
+  {
+    "path": ".agents/skills/chatbot-port/SKILL.md",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": "claude/skills/chatbot-port/SKILL.md",
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-11-05T02:59:22.388250+00:00",
+    "sha256": "a2d6ca2562d0da1381fea11d84e4cfbaa6c6a2b55c8bc4e29885dc416ec89303"
+  },
+  {
+    "path": ".agents/skills/codex-harness/SKILL.md",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-24T12:00:03.035179+00:00",
+    "sha256": "9ffc84515873e5be202ad6f5ab3a06c50a0c265759a809dbddefe0fa0eb66e12"
+  },
+  {
+    "path": ".agents/skills/cold-start-card/SKILL.md",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": "claude/skills/cold-start-card/SKILL.md",
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-09-17T14:59:17.636185+00:00",
+    "sha256": "425c22f2c376efc01fb205520e8bb13024f1598ca1e6244b541a7bbbd86514d2"
+  },
+  {
+    "path": ".agents/skills/create-hook/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.721627+00:00",
+    "sha256": "3c96a121123c06ec801c7354eee5b5b5247c6521d7bd7dd1b9018cccc74a1e9c"
+  },
+  {
+    "path": ".agents/skills/create-rule/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.714628+00:00",
+    "sha256": "ff1de16edfb55f7190101ac2a8206a8bff1fef803c28a0b8a1943e9ffa175e4b"
+  },
+  {
+    "path": ".agents/skills/create-skill/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.715628+00:00",
+    "sha256": "a49ef6dced91a1f929c54bc23a50d14134feaf8361bbc540047486f0879bfa2f"
+  },
+  {
+    "path": ".agents/skills/create-subagent/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.713628+00:00",
+    "sha256": "8874e78acaa6ae74e4252ba63cb6374eb6bfa47a324ff0542d0e28f9c01fb56a"
+  },
+  {
+    "path": ".agents/skills/csharp/SKILL.md",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-11-05T02:59:22.388250+00:00",
+    "sha256": "619a238eeacd9cd50a78d19cc294b5592526fe8cd7171929bd9b22a98c464849"
+  },
+  {
+    "path": ".agents/skills/germline/SKILL.md",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": "claude/skills/germline/SKILL.md",
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-12-02T00:02:48.918494+00:00",
+    "sha256": "cb2d04bd9a131698cc511595740438249985f591867f99b3b4288e6e1eb443c8"
+  },
+  {
+    "path": ".agents/skills/guide/SKILL.md",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": "claude/skills/guide/SKILL.md",
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-09-08T21:36:41.993582+00:00",
+    "sha256": "d31ec392b80cf9565fb1374fd1860274d43ed0dd8bcd3e70f98562f53c87b2ce"
+  },
+  {
+    "path": ".agents/skills/issue-card/SKILL.md",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": "claude/skills/issue-card/SKILL.md",
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-09-17T14:39:02.515265+00:00",
+    "sha256": "dcbab864dfa70023fe98ead57596e64aab407c8e95824b39798dddaedbd497b5"
+  },
+  {
+    "path": ".agents/skills/loop/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.725627+00:00",
+    "sha256": "fa195d01ca95def6f8e6ca1902d35470d153b49472ba4e60ea5224485f192a05"
+  },
+  {
+    "path": ".agents/skills/medusa/SKILL.md",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-09-03T16:54:39.425017+00:00",
+    "sha256": "b1f6604b1bdfd2226a6eaebda4ed6dffd2f921dd0f959eed9ed36270cb686cc2"
+  },
+  {
+    "path": ".agents/skills/migrate-to-skills/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.718627+00:00",
+    "sha256": "ba4e939aa72a2e955e1b481743ff1db171fa0db13f43385f1ea90a9e7117a283"
+  },
+  {
+    "path": ".agents/skills/new-repo/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.705628+00:00",
+    "sha256": "f00ae3d0e231c35bb70ced3ae5dae7378aa5b43e6c8b5f2637a037638e67efde"
+  },
+  {
+    "path": ".agents/skills/octopus/SKILL.md",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-09-17T14:59:17.464186+00:00",
+    "sha256": "2a393eea2ecb8492b627cb17331f37c11489fc4b191c908d85606b2cb0b7589d"
+  },
+  {
+    "path": ".agents/skills/origin/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.720628+00:00",
+    "sha256": "cd515fe0d7037fb2907bff05f3c010f5643baf43b250592b882df84f8937fdcf"
+  },
+  {
+    "path": ".agents/skills/polyp/SKILL.md",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-09-03T16:54:39.425017+00:00",
+    "sha256": "b18c5cc7e2486820b2a9867b5c8571f80c251f89af5b2858833ecf3f1a80ca16"
+  },
+  {
+    "path": ".agents/skills/rename-chat/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.726673+00:00",
+    "sha256": "618b6d42cacec9b77ebadc5ca0f564f42e1e592499b01cfc22595a608f3ceb31"
+  },
+  {
+    "path": ".agents/skills/reposoma-surgical-coding/SKILL.md",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-08T05:05:40.318067+00:00",
+    "sha256": "bec8fd38bc673e2fd95c57123a30feb8612092176efad20e264804649f57b677"
+  },
+  {
+    "path": ".agents/skills/review/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.716628+00:00",
+    "sha256": "bd00601823f73cce6a20acc3996e7d2ea3c2a366143da12eafd0d94b98d88ece"
+  },
+  {
+    "path": ".agents/skills/review-bugbot/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.719628+00:00",
+    "sha256": "96db32c50a3c486dbe5076824d4480828c810826f3e0a639f3a965aef9451221"
+  },
+  {
+    "path": ".agents/skills/review-security/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.718475+00:00",
+    "sha256": "d007ec5a617e9caeef03055cd9c5dad762d80acb4ae1b20377bde4b3b41c46fd"
+  },
+  {
+    "path": ".agents/skills/sdk/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.691628+00:00",
+    "sha256": "baf963c116d4b0a4231748563ef0fc6ecc2589f9b36759d806c385004be854a4"
+  },
+  {
+    "path": ".agents/skills/share/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.712628+00:00",
+    "sha256": "7deb4c207da4fd8b32dd3f41c7a6a66c961f6e56ae0db85921ed77919e8bf1ba"
+  },
+  {
+    "path": ".agents/skills/shell/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.704628+00:00",
+    "sha256": "b354ce28c70af1d5c05bb6bf070a1823fadd470530993ab271a1cfcbe57ad4fe"
+  },
+  {
+    "path": ".agents/skills/split-to-prs/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.723628+00:00",
+    "sha256": "61e3b94b54457e0f8a850cccf64936a0f5a686f6ad22016d17d30958d2f2b328"
+  },
+  {
+    "path": ".agents/skills/statusline/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.702628+00:00",
+    "sha256": "9ce07cefc16faf737ad58fb8f09ac6d34ff457382daf90ff6a06d402f4688d73"
+  },
+  {
+    "path": ".agents/skills/therapy/SKILL.md",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": "claude/skills/therapy/SKILL.md",
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-09-17T16:16:16.219962+00:00",
+    "sha256": "030f8f19afcaa514d4c37001b8d628a74c50fbdf46562f8d2dfb96e09f2e0192"
+  },
+  {
+    "path": ".agents/skills/update-cli-config/SKILL.md",
+    "source_owner": "no ia-sync route source",
+    "matches_source": false,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-26T21:01:55.703628+00:00",
+    "sha256": "7ab23cb1feadd3d0aedf5bf06d479f17606a7610de558d89a2de1ece75123874"
+  },
+  {
+    "path": ".codex/agents/architect.toml",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-24T12:00:03.034179+00:00",
+    "sha256": "8219927c9bd7a34e64c884a840bda7c2df978dffd50b05397a6925413aa08d10"
+  },
+  {
+    "path": ".codex/agents/astrobley.toml",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": "claude/agents/astrobley.md",
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-11-05T02:59:22.387397+00:00",
+    "sha256": "c49f7d32465d324ac478668b1ba63a88df2f383fafb9b639cd88c37ce4474467"
+  },
+  {
+    "path": ".codex/agents/challenger.toml",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-24T12:00:03.034179+00:00",
+    "sha256": "511c42acb7c971c964e6920f2e33ca62f9733ed5e392a6499a7cecc30a6c36d4"
+  },
+  {
+    "path": ".codex/agents/harness_builder.toml",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-24T12:00:03.034179+00:00",
+    "sha256": "adddc6c2609231165c9e9a023e4867bbdc697782ac3ef15a522b369e510da0fc"
+  },
+  {
+    "path": ".codex/agents/houston.toml",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": "claude/agents/houston.md",
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-11-05T02:59:22.387397+00:00",
+    "sha256": "4d965e4212f1ddbc9d653294d3591300a8aa3762a33adf372598384b7d949b7e"
+  },
+  {
+    "path": ".codex/agents/implementer.toml",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-24T12:00:03.034179+00:00",
+    "sha256": "bb431c1c0bc5fda7e385c62a2e371df39c75155a9e21f476b6ed5c3fdd2792c7"
+  },
+  {
+    "path": ".codex/agents/oraculum.toml",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": "claude/agents/oraculum.md",
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-11-05T02:59:22.387397+00:00",
+    "sha256": "427bba7b343235c637bfb8cc78e507571f5daf23bce5d52699b10f9a0925b3bc"
+  },
+  {
+    "path": ".codex/agents/researcher.toml",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-24T12:00:03.034179+00:00",
+    "sha256": "b25ca97fd1c7484635277fe96e4b57f7dc4218a63e767be678f981eb62c16dd8"
+  },
+  {
+    "path": ".codex/agents/verifier.toml",
+    "source_owner": "ia-sync",
+    "matches_source": true,
+    "claude_peer": null,
+    "peer_match": [],
+    "stale_uppercase_Codex": false,
+    "mtime": "2026-08-24T12:00:03.034179+00:00",
+    "sha256": "7d3294ad8c6d0f572170f22229248767f197a7ce084e7ec90f1729cd1e3b0d30"
+  }
+]
