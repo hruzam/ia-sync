@@ -7,45 +7,52 @@ Git internals and private vaults were excluded. Symlinks and files over 1 MiB we
 content-scanned. This is not a complete forensic image of the host. Inventory files
 record paths, hashes and classifications, not private file bodies.
 
-## Active home skill candidates — proposal only
+## App-owned home skills — corrected by POINT 78
 
-All rows below lack a matching portable `codex/skills/<slug>/SKILL.md` source route.
-Nineteen mtimes fall in the recorded import burst, 2026-08-26 21:01:55 UTC (23:01 local).
-Canvas has a later mtime. No exact or tested name-substituted match to a same-name
-portable Claude skill was found. These may be native app-owned artifacts; age or lack
-of ia-sync ownership alone is not proof of corruption or permission to delete.
-All twenty same paths are absent on office and monitor. Nothing below was changed.
+Majkee identifies these twenty entries as Codex application property, supplied with
+his Codex CLI installation (decision 40, 2026-12-02). **Keep all twenty.** This is
+operator-provided ownership evidence; this audit did not reproduce their installation.
+The earlier absence of an ia-sync deploy route was not evidence of an orphan.
 
-| Home path | Evidence | Proposed action |
-|---|---|---|
-| `~/.agents/skills/babysit/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Identify app/package owner and current usefulness; retain until Majkee chooses adoption or private retirement |
-| `~/.agents/skills/canvas/SKILL.md` | Later mtime (2026-09-17); no ia-sync source | Keep pending owner identification; no August-import attribution established |
-| `~/.agents/skills/create-hook/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Review the runtime/tool this actually targets before reuse; choose native adoption or retirement after that review |
-| `~/.agents/skills/create-rule/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Review the runtime/tool this actually targets before reuse; choose native adoption or retirement after that review |
-| `~/.agents/skills/create-skill/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Review the runtime/tool this actually targets before reuse; choose native adoption or retirement after that review |
-| `~/.agents/skills/create-subagent/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Review the runtime/tool this actually targets before reuse; choose native adoption or retirement after that review |
-| `~/.agents/skills/loop/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Identify app/package owner and current usefulness; retain until Majkee chooses adoption or private retirement |
-| `~/.agents/skills/migrate-to-skills/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Review the runtime/tool this actually targets before reuse; choose native adoption or retirement after that review |
-| `~/.agents/skills/new-repo/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Identify app/package owner and current usefulness; retain until Majkee chooses adoption or private retirement |
-| `~/.agents/skills/origin/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Identify app/package owner and current usefulness; retain until Majkee chooses adoption or private retirement |
-| `~/.agents/skills/rename-chat/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Identify app/package owner and current usefulness; retain until Majkee chooses adoption or private retirement |
-| `~/.agents/skills/review/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Identify app/package owner and current usefulness; retain until Majkee chooses adoption or private retirement |
-| `~/.agents/skills/review-bugbot/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Identify app/package owner and current usefulness; retain until Majkee chooses adoption or private retirement |
-| `~/.agents/skills/review-security/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Identify app/package owner and current usefulness; retain until Majkee chooses adoption or private retirement |
-| `~/.agents/skills/sdk/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Review the runtime/tool this actually targets before reuse; choose native adoption or retirement after that review |
-| `~/.agents/skills/share/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Identify app/package owner and current usefulness; retain until Majkee chooses adoption or private retirement |
-| `~/.agents/skills/shell/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Identify app/package owner and current usefulness; retain until Majkee chooses adoption or private retirement |
-| `~/.agents/skills/split-to-prs/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Identify app/package owner and current usefulness; retain until Majkee chooses adoption or private retirement |
-| `~/.agents/skills/statusline/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Review the runtime/tool this actually targets before reuse; choose native adoption or retirement after that review |
-| `~/.agents/skills/update-cli-config/SKILL.md` | Import-burst mtime; no same-name ia-sync source | Review the runtime/tool this actually targets before reuse; choose native adoption or retirement after that review |
+The observed hashes/mtimes and peer absence remain valid: nineteen share the recorded
+August 26 timestamp, canvas is later, and all twenty named paths are absent on office
+and monitor. Timestamps alone establish neither the installer nor a defect.
 
-## Other candidates and exclusions
+| Home path | Owner / disposition |
+|---|---|
+| `~/.agents/skills/babysit/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/canvas/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/create-hook/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/create-rule/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/create-skill/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/create-subagent/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/loop/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/migrate-to-skills/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/new-repo/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/origin/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/rename-chat/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/review/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/review-bugbot/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/review-security/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/sdk/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/share/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/shell/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/split-to-prs/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/statusline/SKILL.md` | Codex app-owned (Majkee); keep |
+| `~/.agents/skills/update-cli-config/SKILL.md` | Codex app-owned (Majkee); keep |
+
+The guard checks instruction entrypoints, not skill directories; it cannot flag these
+skills as unmanaged. No runtime exception or code change is needed. Future readers of
+the inventory must preserve this owner classification rather than infer an orphan from
+`matches_source: false` or a missing ia-sync route.
+
+## Other findings and exclusions
 
 | Path | Home / office / monitor | Evidence and proposed action |
 |---|---|---|
 | `~/AGENTS.md` | existed / absent / absent | Operator confirms handmade. Repaired under POINT 75: private backup then removal. Do not attribute authorship to Desktop migration. |
-| `~/ia-sync/.agents/skills/multihost/SKILL.md` | present / present / present | Tracked project-local source, not an unowned deployment ghost. Lines 21/27/127 retain `.Codex` references and the text describes retired `sync.sh`. Propose a separate scoped review/correction of the skill's current transport contract; do not invoke its instructions during this audit. |
-| `~/.codex/hooks.json` | present / present / absent | Home declares a SessionStart hook; source deploy intentionally excludes hooks as machine-local. Historical journal records imported hooks, but current provenance/function is not established by that history. Propose a narrow hook-owner/behavior review, retaining current files meanwhile. |
+| `~/ia-sync/.agents/skills/multihost/SKILL.md` | present / present / present | Tracked project-local source. POINT 78 repairs the incorrect `.Codex` paths and retired-sync/live-first workflow after research; Claude twin's shared sync errors also corrected. No transport invoked; local commit only. See RESEARCH-78.md. |
+| `~/.codex/hooks.json` | present / present / absent | POINT 78: both schemas valid, both retained byte-for-byte. Home pulls the remote-task repo and may inject task text; intended matcher/trust remains unresolved. Office targets an existing Superset lifecycle notification script. No hook executed or re-trusted; see RESEARCH-78.md. |
 | `~/.codex/agents/*` | nine canonical role names on all three hosts | All nine home agents match portable source bytes. No extra mirrored agent names observed on peers. Keep. |
 | `~/.config/zsh/{AGENTS,CLAUDE}.md` | inspected home | Both match ia-sync zsh sources; deployed and owned. Keep. |
 | `~/.codex/AGENTS.md`, `~/.claude/CLAUDE.md` | inspected home | Canonical deployed globals, separate from the removed ancestor copy. Keep. |

@@ -16,8 +16,11 @@ PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s install-pkgs/maintenan
 Defaults: this ia-sync checkout, `~/reposoma`, `~/unikuklatrix/nablarva`. `--project`
 is repeatable and replaces that list. Missing projects are reported as unchecked.
 `--home` and `--repo` allow isolated fixtures; `--limit` defaults to Majkee's revised working ceiling of 200 lines (2026-12-02).
-This is a provisional attention budget, not a vendor context limit or an established
-research threshold. Older global instruction text still says 120; it has not been
+Its basis is Majkee's community-opinion research about six months earlier, rechecked
+once or twice in recent months with the same result (relay-X3-tests decision 40,
+2026-12-02). His intent is to leave project capacity after the global instruction floor.
+This audit has not independently reviewed those community sources; 200 is a working
+attention budget, not a vendor context limit or a universally validated threshold. Older global instruction text still says 120; it has not been
 rewritten by this guard task. The current operator direction sets this warning threshold;
 reconcile the wording in the separately reviewed instruction fold.
 
@@ -26,7 +29,8 @@ reconcile the wording in the separately reviewed instruction fold.
 - `WARN unmanaged entry`: an instruction entry at home or above a checked repository
   has no inspected ia-sync deploy route. Includes home AGENTS/CLAUDE variants, Codex's
   global override and adjacent instruction locations. It may have a legitimate owner;
-  investigate before action. The deploy-owned globals are `.codex/AGENTS.md` and
+  investigate before action. Skill directories are outside this guard; app-owned skills are not unmanaged-entry
+  candidates. The deploy-owned globals are `.codex/AGENTS.md` and
   `.claude/CLAUDE.md`. Repository ancestors with a `.git` marker stay project-owned.
 - `WARN over budget`: the stated seat/project file set exceeds the configured physical-line ceiling.
   Every counted path and its contribution is printed. Live globals are counted; if a

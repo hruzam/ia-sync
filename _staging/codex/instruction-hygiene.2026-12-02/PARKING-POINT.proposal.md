@@ -42,7 +42,11 @@ The old combined 120 cap leaves only THREE project lines for Codex. Majkee rejec
 that impractical outcome and asked head to consider 200 for the whole budget.
 
 Working recommendation and warning default: **200 combined startup lines**, including
-global, project and automatic imports. It is provisional, not claimed research-proven.
+global, project and automatic imports. Majkee's basis is community-opinion research
+about six months earlier, rechecked once or twice in recent months with the same result
+(decision 40, 2026-12-02). It preserves project room after the global floor. Those sources
+were not independently reviewed here; this is not a vendor limit or proof of a universal
+threshold.
 Older instruction files still contain the 120 wording; no canon was silently cut or
 rewritten to conceal that mismatch. The current operator direction changes the guard's
 working threshold; reconciled instruction wording remains part of the later fold.

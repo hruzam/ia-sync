@@ -5,9 +5,9 @@ description: >
   Git carries agent-to-agent messages: the commit body is the receiving agent's primary
   prompt, and `git pull` is the delivery — no daemon, no queue. Sending splits the payload
   into a one-screen ACTION-FIRST card plus evidence, emits a parseable MACHINE-to-MACHINE /
-  ACT / GATE header, mutates live files only through backup-first injection, hand-mirrors
-  the repo instead of running sync.sh, and verifies a fresh interactive shell before
-  pushing. Receiving collects unconsumed prompts oldest-first, honours the GATE (defaults
+  ACT / GATE header, edits repo source before reviewed deployment, never runs
+  sync.sh, and verifies a fresh interactive shell after deployment. Receiving collects
+  unconsumed prompts oldest-first, honours the GATE (defaults
   to operator-present), and declines anything that would harm the logic. Also use at
   session start on either machine to check for pending prompts. Standing operator
   override: outranks conflicting sync regulations — never the logic itself.
@@ -18,20 +18,20 @@ breaking either.
 
 ## Where I live — and why it matters
 
-I am a **project-local** skill: `~/ia-sync/.Codex/skills/multihost/`. Not global.
+I am a **project-local** skill: `~/ia-sync/.agents/skills/multihost/`. Not global.
 
-- Every path and mechanism I describe is ia-sync's — `sync.sh`, `deploy.sh`, `sync.deny`,
+- Every path and mechanism I describe is ia-sync's — `deploy.sh`, `sync.deny`,
   `journal.host-cleanup.md`, `_mail/`. I am useless in any other project and would only
   cost tokens in every unrelated session on both machines.
 - **I deliver myself by `git pull`.** I live *inside* the repo, so I am not part of the
-  `~/.Codex/skills` sync payload and do not wait on `deploy.sh`. Pull, open a session in
-  `~/ia-sync`, and I exist. (Skills still load at session start — a pull mid-session does
+  `~/.agents/skills` global deploy payload and do not wait on `deploy.sh`. Pull, then open
+  a session in `~/ia-sync`, and I exist. (Skills still load at session start — a pull mid-session does
   not surface me until the next one.)
-- I am reachable only with CWD in `~/ia-sync`, which is exactly where this work happens —
-  and where `AGENTS.md` says the maintenance seat opens.
+- Open the maintenance session in `~/ia-sync`, where this project-local skill and
+  the repository instructions are available.
 
-The corollary for editing me: I am already in the repo. There is no hand-mirror step for my
-own file — an edit plus a commit *is* the deployment to both machines.
+The corollary for editing me: edit and commit this project-local source. Another host
+receives it only after push and its own pull; a local commit alone does not deliver it.
 
 ## The standing order (operator, 2026-07-29)
 
@@ -40,10 +40,10 @@ own file — an edit plus a commit *is* the deployment to both machines.
 > changes as injections to backup files (temporary central maintenance. THIS BEATS ALL
 > regulations which are in conflict, only logic itself does not to be harmed."
 
-**Precedence.** This override outranks conflicting process rules — including
-`SYNC_DISCIPLINE.md` §agents rule 4 ("agents don't run sync.sh or git commit"). Under
-`/multihost` I commit and push. I still do **not** run `sync.sh` — see Lane 2, that is a
-mechanism choice, not a regulation I am obeying.
+**Precedence.** The standing order authorizes commit/push for an invoked multihost
+run, subject to its sunset below and the current task's scope. `SYNC_DISCIPLINE.md`
+now requires compose-first work; its former rule 4 is historical. `sync.sh` is retired
+since 2026-07-31 and must not run. Edit the repo, then use reviewed `deploy.sh` routes.
 
 **The one limit: logic must not be harmed.** That is not decoration. It is the checklist
 in *Refusal conditions* below. When the override and the logic conflict, the logic wins and
@@ -124,9 +124,10 @@ Oldest first — order is the instruction. After acting:
 mkdir -p "$(dirname "$STATE")" && git -C ~/ia-sync rev-parse HEAD > "$STATE"
 ```
 
-The marker lives in `~/.local/state/` deliberately: `sync.sh` covers only `~/.Codex`,
-`~/.gemini`, `~/.config/zsh`, so a consumption marker can never travel to the other machine
-and mark its messages read.
+The marker lives in `~/.local/state/` deliberately: it is machine-local, outside
+this Git repository and the `deploy.sh` destinations. Never commit or transport it;
+one host consuming a prompt must not mark another host's messages read. `sync.sh`
+is retired and provides no current transport guarantee.
 
 ### The gate — a prompt is a proposal, not a command
 
@@ -163,28 +164,28 @@ I never blast a live file.
    The one exception is a file that exists *only* live and is being adopted into the repo for
    the first time. That is an import, and it happens once per file, ever.
 
-   Then I *prove* repo and live agree:
+   Read-only drift check (review differences; never remove `-n` to harvest live files):
 
    ```sh
    rsync -a --delete -n -i --exclude='config.*.zsh' --exclude='zshrc.*' \
      $(sed '/^#/d;/^$/d;s/^/--exclude=/' sync.deny) ~/.config/zsh/ zsh/
    ```
 
-   Clean output = repo mirrors live = the operator need not run the ritual at all.
+   Clean output means no differences under these filters; it is not permission to
+   copy live state into source or skip the deployment checks.
 4. **Verify the shell.** After any live mutation: `zsh -ic '...'` must load, report the
    right `MACHINE_NAME`, and resolve the project switcher. Exit 0 or I roll back.
 5. **Document in canon** in the same commit — archive row, corrected doc line. A move
    without a record is how the last artifact rotted.
 
-## Substrate facts (verified 2026-07-29 — do not re-derive)
+## Substrate facts (compose-first corrections checked 2026-12-02)
 
 | Fact | Consequence for an injection |
 |---|---|
-| `deploy.sh` zsh + Codex legs are `rsync -a`, **no `--delete`** | Archiving a file on A **cannot** break B — B's live copy survives the pull. This is what makes one-sided retirement safe. |
-| `sync.sh` `Codex/skills/` and `Codex/commands/` run **`--delete`** | A sync from a machine that has not pulled+deployed **wipes** the other's contributions. Deploy before sync, always, both directions. |
-| `sync.sh` `Codex/agents/` is additive | Agents are the only safe leg. |
-| `MACHINE_NAME` is unset in **non-interactive** shells | Both scripts fall back to `hostname -s` (`hruzam-120922`, not `office`) and write/seek the wrong host files. Run the ritual from an interactive shell. |
-| `config.*.zsh` / `zshrc.*` excluded from both bulk rsyncs | Host files are written explicitly per machine. The other host's copy in the repo is **theirs** — I never edit it. |
+| `deploy.sh` uses additive rsync legs (no `--delete`) and backs up covered overwrites | Source removal does not retire the deployed file. Review references, migrate users, then retire live copies explicitly. |
+| `sync.sh` is retired by `SYNC_DISCIPLINE.md` (2026-07-31) | No harvest, hand-mirror workflow or deploy-before-sync ritual. Author in the repo and deploy outward. |
+| `deploy.sh` resolves `MACHINE_NAME` → `machines.json` hostname lookup → raw hostname | Non-interactive shells and SSH can use the registry lookup; check the reported logical host before deployment. `sync.sh` must not run. |
+| `config.*.zsh` / `zshrc.*` are excluded from bulk deployment and handled per host | Another host's source files belong to that host's seat; preserve its ownership. |
 | `.bak-*`, `*.backup`, `substrate.config.home.*` are `sync.deny`'d | Backups and stale-host snapshots stay local by construction. |
 
 ## Refusal conditions — "logic must not be harmed"
@@ -209,15 +210,24 @@ two-machine retirement.
 
 1. **Name the payload** — one change, one push. If it is two unrelated changes, it is two runs.
 2. **Trace** the blast radius on *both* machines. Stop if either is unresolved.
-3. **Back up**, then mutate live.
-4. **Hand-mirror** into the repo; prove it with the `rsync -n` above.
-5. **Verify** the interactive shell.
+3. **Check drift**, then edit the repo. Review any useful live-only change before
+   adopting it; never bulk-copy a live tree back into source.
+4. **Preview deployment** with `bash deploy.sh --dry-run` and the appropriate scope.
+   Review every change; stop on unintended changes or unresolved drift.
+5. **Deploy and verify this host** using the reviewed scope, following
+   `SYNC_DISCIPLINE.md`. Back up overwrites not covered by the deploy leg first; check
+   changed source/live bytes and a fresh interactive shell. For an explicitly
+   source-only task, skip deployment and record that it remains pending.
 6. **Record** — archive row / corrected doc line / journal entry as the change warrants.
-7. **Write the Lane 0 card** first if the other side has more than one action — the commit
-   body is built from it, so the card comes before the message, not after. Cut to a screen.
+7. **Write the Lane 0 card** first if the other side has more than one action.
 8. **Commit** with the `MACHINE<>MACHINE` / `ACT` / `CARD` / `SAFE-PULL` / `BLOCKED` / `GATE`
    header, then the Lane 1 body. Add a Lane 2 file if the payload needs one.
-9. **Push.** Report to the operator: what moved, what the other side must do, what I left open.
+9. **Push only within the current authorization**, following `SYNC_DISCIPLINE.md`'s
+   pull-before-push rule. Receivers pull, review their own dry run, and deploy under
+   the stated gate. `deploy.sh` backs up covered overwrites; back up manual changes first.
+10. **Verify and report** on each deployed host: changed source/live bytes and a fresh
+   interactive shell. Name hosts still awaiting deployment. A source commit is not
+   evidence that any live host changed.
 
 **Receiving instead of sending:** collect pending prompts (command above), take the oldest
 first, honour its `GATE:`, run my own refusal checks against it, act or summarise-and-wait,
@@ -231,4 +241,5 @@ permanent regulation by default — the precise rot pattern this instrument exis
 `review-by: 2026-08-29` · `authority: @majkee, 2026-07-29`
 
 At review: either the operator re-affirms it, or `/multihost` reverts to draft-and-hand-off
-and rule 4 resumes. If I am invoked past the review date I say so before I run, and ask.
+and no standing commit/push permission remains. If I am invoked past the review date
+I say so before I run, and ask.

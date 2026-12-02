@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-02",
+  "point": "78",
+  "validation": {
+    "both_multihost_skill_validators": "pass",
+    "git_diff_check": "pass",
+    "home_hook_shell_syntax": "bash -n pass; not executed",
+    "office_superset_target_shell_syntax": "bash -n pass; not executed"
+  },
+  "deploy_preview": {
+    "command": "bash deploy.sh --codex-only --dry-run",
+    "exit_code": 0,
+    "log": "DEPLOY-DRY-RUN-78.txt",
+    "real_deploy": false
+  },
+  "existing_test_evidence": {
+    "guard_tests_passed_in_POINT75": 12,
+    "guard_code_test_deploy_script_unchanged": {
+      "install-pkgs/maintenance/check-instructions.py": true,
+      "install-pkgs/maintenance/tests/test_check_instructions.py": true,
+      "deploy.sh": true
+    },
+    "rerun": "not needed: only skill/doc/ownership metadata changed"
+  },
+  "preservation": {
+    "active_home_skill_agent_hashes_checked": 42,
+    "changed": [],
+    "app_owned_classifications": 20,
+    "canonical_instruction_files": "unchanged in this diff",
+    "hooks_changed": false,
+    "hooks_backups_created": false,
+    "push": false,
+    "remote_writes": false
+  },
+  "hook_hashes": {
+    "home": "7748182f2b8a3711daba90e64ce3b5091da8cf86771d7f7cdf01e8408bc61fbc",
+    "office": "d3eee6d9c7dbd9a2daf5df1dded872347603c6ea55518e74000c7db39896bbe8",
+    "office_target": "5aea83278411c96daa7ad2c59944c5a2bfbf00895009005cd6ad6d3c27c09b71"
+  },
+  "limits": [
+    "no hook execution or trust-state inspection",
+    "no fresh native session/skill trial",
+    "community research basis attributed to operator, not independently reproduced",
+    "source-only local commit; no push or real deploy"
+  ]
+}

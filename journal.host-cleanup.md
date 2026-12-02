@@ -132,6 +132,33 @@ and routing moves remain proposals for Majkee. Evidence/backup receipt/guard out
 `_staging/codex/instruction-hygiene.2026-12-02/`. Local source commit only; no push or real
 deploy. The separately authorized home-file removal is the only live repair here.
 
+### POINT 78 — researched corrections, source only
+
+Majkee decision 40 / POINT 78 released a researcher check then demonstrated repairs.
+OpenAI documentation checked 2026-12-02 confirms `.agents/skills` for Codex skills
+and `~/.codex/hooks.json` with the observed hook schema. Corrected project multihost
+paths, retired-sync claims in both vendor entries, and Codex's live-first run sequence
+against SYNC_DISCIPLINE. Preserved distinct sunset dates; no transport invoked.
+
+Home hook is valid but still attempts remote-task pull/context intake on any matching
+SessionStart; wanted scope and current trust need Majkee's disposition. Office hook is
+valid Superset lifecycle notification wiring with an existing syntax-valid target.
+Both files remain byte-for-byte unchanged; no hook ran, no hook backup was needed,
+no peer was modified. Host-local hooks stay outside portable deployment.
+
+Corrected all twenty home-only skill entries to Codex app-owned (Majkee says supplied
+by CLI installation), keep. Guard does not scan skills and needs no code exception.
+The 200-line working budget now credits his community-opinion research about six months
+ago, rechecked once or twice recently to preserve room for project instructions after
+the global floor. This corrects the missing attribution above; external sources were
+not independently reviewed. Existing 120-line instruction text remains unchanged.
+
+Both skill validators, hook shell syntax, diff check and scoped Codex dry run pass.
+All 42 active skill/agent hashes are unchanged; guard code/tests/deploy script match
+POINT 75, so its twelve tests remain applicable. No push or real deploy: `eb1f837` and
+this source repair await separate release. Evidence and remaining intent questions:
+`_staging/codex/instruction-hygiene.2026-12-02/RESEARCH-78.md`, `CHECKS-78.json`.
+
 ## HOME — 2026-12-01 · Oraculum · pane-look global source import (POINT 49)
 
 Majkee authorized the relay-X3-tests head to hand pane-look to the germline engineer

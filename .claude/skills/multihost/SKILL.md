@@ -20,12 +20,12 @@ of them.
 
 I am a **project-local** skill: `~/ia-sync/.claude/skills/multihost/`. Not global.
 
-- Every path and mechanism I describe is ia-sync's — `sync.sh`, `deploy.sh`, `sync.deny`,
+- Every path and mechanism I describe is ia-sync's — `deploy.sh`, `sync.deny`,
   `machines.json`, `journal.host-cleanup.md`, `_mail/`. I am useless in any other project
   and would only cost tokens in every unrelated session on every host.
 - **I deliver myself by `git pull`.** I live *inside* the repo, so I am not part of the
-  `~/.claude/skills` sync payload and do not wait on `deploy.sh`. Pull, open a session in
-  `~/ia-sync`, and I exist. (Skills still load at session start — a pull mid-session does
+  `~/.claude/skills` global deploy payload and do not wait on `deploy.sh`. Pull, then open
+  a session in `~/ia-sync`, and I exist. (Skills still load at session start — a pull mid-session does
   not surface me until the next one.)
 - I am reachable only with CWD in `~/ia-sync`, which is exactly where this work happens —
   and where `AGENTS.md` says the maintenance seat opens.
@@ -57,10 +57,10 @@ shell is non-interactive: `MACHINE_NAME` is unset there (see *Substrate facts*).
 
 Written for two hosts; it applies to every host in `machines.json`.
 
-**Precedence.** This override outranks conflicting process rules — including
-`SYNC_DISCIPLINE.md` §agents rule 4 ("agents don't run sync.sh or git commit"). Under
-`/multihost` I commit and push. I still do **not** run `sync.sh` — the repo is edited
-directly and `deploy.sh` places it; that is a mechanism choice, not a regulation I am obeying.
+**Precedence.** The standing order authorizes commit/push for an invoked multihost
+run, subject to its sunset below and the current task's scope. `SYNC_DISCIPLINE.md`
+now requires compose-first work; its former rule 4 is historical. `sync.sh` is retired
+since 2026-07-31 and must not run. Edit the repo, then use reviewed `deploy.sh` routes.
 
 **The one limit: logic must not be harmed.** That is not decoration. It is the checklist
 in *Refusal conditions* below. When the override and the logic conflict, the logic wins and
@@ -144,9 +144,10 @@ logical host is not mine: I skip it (and may advance past it). After acting:
 mkdir -p "$(dirname "$STATE")" && git -C ~/ia-sync rev-parse HEAD > "$STATE"
 ```
 
-The marker lives in `~/.local/state/` deliberately: `sync.sh` covers only `~/.claude`,
-`~/.gemini`, `~/.config/zsh`, so a consumption marker can never travel to another host
-and mark its messages read.
+The marker lives in `~/.local/state/` deliberately: it is machine-local, outside
+this Git repository and the `deploy.sh` destinations. Never commit or transport it;
+one host consuming a prompt must not mark another host's messages read. `sync.sh`
+is retired and provides no current transport guarantee.
 
 ### The gate — a prompt is a proposal, not a command
 
@@ -237,16 +238,15 @@ own agent runs these steps. Per host:
 `journalctl --user -u <service> -n 50`. A hand run inherits my `SSH_AUTH_SOCK` and
 `MACHINE_NAME`; the unit has neither.
 
-## Substrate facts (verified 2026-07-29, updated 2026-11-25 — do not re-derive)
+## Substrate facts (compose-first corrections checked 2026-12-02)
 
 | Fact | Consequence for an injection |
 |---|---|
-| `deploy.sh` zsh + claude legs are `rsync -a`, **no `--delete`**; `cp` legs back up first | Archiving a file on one host **cannot** break another — its live copy survives the pull. This is what makes one-sided retirement safe. |
-| `sync.sh` `claude/skills/` and `claude/commands/` run **`--delete`** | A sync from a host that has not pulled+deployed **wipes** the others' contributions. Deploy before sync, always, on every host. |
-| `sync.sh` `claude/agents/` is additive | Agents are the only safe leg. |
-| `deploy.sh` resolves the host as `MACHINE_NAME` → `machines.json` (`hostname -s` → logical) → raw hostname, since 2026-07-31. `sync.sh` still uses only `MACHINE_NAME`, else `hostname -s` | deploy is safe from non-interactive shells and `ssh`. sync.sh is not: outside an interactive shell it seeks `hruzam-120922`-named host files. Run it interactively, if at all. |
+| `deploy.sh` uses additive rsync legs (no `--delete`) and backs up covered overwrites | Source removal does not retire the deployed file. Review references, migrate users, then retire live copies explicitly. |
+| `sync.sh` is retired by `SYNC_DISCIPLINE.md` (2026-07-31) | No harvest, hand-mirror workflow or deploy-before-sync ritual. Author in the repo and deploy outward. |
+| `deploy.sh` resolves `MACHINE_NAME` → `machines.json` hostname lookup → raw hostname | Non-interactive shells and SSH can use the registry lookup; check the reported logical host before deployment. `sync.sh` must not run. |
 | systemd user units run with **no `SSH_AUTH_SOCK` and no `MACHINE_NAME`** | Scheduled scripts must resolve identity via `machines.json` and must not need an agent-held key. Verify with `systemctl --user start` + `journalctl`, never a hand run. |
-| `config.*.zsh` / `zshrc.*` excluded from both bulk rsyncs | Host files are written explicitly per machine. Another host's copy in the repo is **theirs** — I never edit it. |
+| `config.*.zsh` / `zshrc.*` are excluded from bulk deployment and handled per host | Another host's source files belong to that host's seat; preserve its ownership. |
 | `.bak-*`, `*.backup`, `substrate.config.home.*` are `sync.deny`'d | Backups and stale-host snapshots stay local by construction. |
 
 ## Refusal conditions — "logic must not be harmed"
@@ -298,4 +298,5 @@ permanent regulation by default — the precise rot pattern this instrument exis
 `re-affirmed by majkee 2026-11-25` (first review-by 2026-08-29 had lapsed; new date = +90 days)
 
 At review: either the operator re-affirms it, or `/multihost` reverts to draft-and-hand-off
-and rule 4 resumes. If I am invoked past the review date I say so before I run, and ask.
+and no standing commit/push permission remains. If I am invoked past the review date
+I say so before I run, and ask.

@@ -1,0 +1,21 @@
+=== ia-sync deploy started at Wed Dec  2 09:56:18 CET 2026 ===
+Machine: home
+*** DRY RUN — nothing will be written ***
+Instruction check (read-only; physical lines, default discovery estimate)
+WARN over budget: codex [live] /home/hruzam/ia-sync: 313/200 lines; /home/hruzam/.codex/AGENTS.md=117 + /home/hruzam/ia-sync/AGENTS.md=196
+WARN over budget: claude [live] /home/hruzam/ia-sync: 232/200 lines; /home/hruzam/.claude/CLAUDE.md=35 + /home/hruzam/ia-sync/CLAUDE.md=1 + /home/hruzam/ia-sync/AGENTS.md=196
+COUNT: codex [live] /home/hruzam/reposoma: 179/200 lines; /home/hruzam/.codex/AGENTS.md=117 + /home/hruzam/reposoma/AGENTS.md=62
+COUNT: claude [live] /home/hruzam/reposoma: 98/200 lines; /home/hruzam/.claude/CLAUDE.md=35 + /home/hruzam/reposoma/CLAUDE.md=1 + /home/hruzam/reposoma/AGENTS.md=62
+COUNT: codex [live] /home/hruzam/unikuklatrix/nablarva: 197/200 lines; /home/hruzam/.codex/AGENTS.md=117 + /home/hruzam/unikuklatrix/nablarva/AGENTS.md=80
+COUNT: claude [live] /home/hruzam/unikuklatrix/nablarva: 115/200 lines; /home/hruzam/.claude/CLAUDE.md=35 + /home/hruzam/unikuklatrix/nablarva/AGENTS.md=80
+Limits: no config/custom-mode, rule/agent/skill, inline-import or live-context proof; non-instruction imports are flagged, not read. No automatic repair.
+Scope: Codex portable surface only
+
+→ ~/.codex + ~/.agents/skills
+  [dry] same    Codex AGENTS.md
+  [dry] same    Codex profile houston.config.toml
+  [dry] same    Codex profile oraculum.config.toml
+  Codex agents/ [dry] would deploy (itemised above)
+  Codex skills/ [dry] would deploy (itemised above)
+
+=== Codex deploy complete ===

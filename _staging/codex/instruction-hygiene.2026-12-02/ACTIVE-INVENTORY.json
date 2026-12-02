@@ -1,13 +1,15 @@
 [
   {
     "path": ".agents/skills/babysit/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.717592+00:00",
-    "sha256": "b46766ed302c34e7b2b52a03b5df706ec6fcaffeed4df2e68b7607939a79d602"
+    "sha256": "b46766ed302c34e7b2b52a03b5df706ec6fcaffeed4df2e68b7607939a79d602",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/buffering/SKILL.md",
@@ -21,13 +23,15 @@
   },
   {
     "path": ".agents/skills/canvas/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-09-17T09:27:46.970598+00:00",
-    "sha256": "0785331e98b83a1a32efc04537217676ae0fcc2007c5c1f8c90b9e7e2208db0c"
+    "sha256": "0785331e98b83a1a32efc04537217676ae0fcc2007c5c1f8c90b9e7e2208db0c",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/chatbot-port/SKILL.md",
@@ -61,43 +65,51 @@
   },
   {
     "path": ".agents/skills/create-hook/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.721627+00:00",
-    "sha256": "3c96a121123c06ec801c7354eee5b5b5247c6521d7bd7dd1b9018cccc74a1e9c"
+    "sha256": "3c96a121123c06ec801c7354eee5b5b5247c6521d7bd7dd1b9018cccc74a1e9c",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/create-rule/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.714628+00:00",
-    "sha256": "ff1de16edfb55f7190101ac2a8206a8bff1fef803c28a0b8a1943e9ffa175e4b"
+    "sha256": "ff1de16edfb55f7190101ac2a8206a8bff1fef803c28a0b8a1943e9ffa175e4b",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/create-skill/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.715628+00:00",
-    "sha256": "a49ef6dced91a1f929c54bc23a50d14134feaf8361bbc540047486f0879bfa2f"
+    "sha256": "a49ef6dced91a1f929c54bc23a50d14134feaf8361bbc540047486f0879bfa2f",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/create-subagent/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.713628+00:00",
-    "sha256": "8874e78acaa6ae74e4252ba63cb6374eb6bfa47a324ff0542d0e28f9c01fb56a"
+    "sha256": "8874e78acaa6ae74e4252ba63cb6374eb6bfa47a324ff0542d0e28f9c01fb56a",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/csharp/SKILL.md",
@@ -141,13 +153,15 @@
   },
   {
     "path": ".agents/skills/loop/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.725627+00:00",
-    "sha256": "fa195d01ca95def6f8e6ca1902d35470d153b49472ba4e60ea5224485f192a05"
+    "sha256": "fa195d01ca95def6f8e6ca1902d35470d153b49472ba4e60ea5224485f192a05",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/medusa/SKILL.md",
@@ -161,23 +175,27 @@
   },
   {
     "path": ".agents/skills/migrate-to-skills/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.718627+00:00",
-    "sha256": "ba4e939aa72a2e955e1b481743ff1db171fa0db13f43385f1ea90a9e7117a283"
+    "sha256": "ba4e939aa72a2e955e1b481743ff1db171fa0db13f43385f1ea90a9e7117a283",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/new-repo/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.705628+00:00",
-    "sha256": "f00ae3d0e231c35bb70ced3ae5dae7378aa5b43e6c8b5f2637a037638e67efde"
+    "sha256": "f00ae3d0e231c35bb70ced3ae5dae7378aa5b43e6c8b5f2637a037638e67efde",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/octopus/SKILL.md",
@@ -191,13 +209,15 @@
   },
   {
     "path": ".agents/skills/origin/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.720628+00:00",
-    "sha256": "cd515fe0d7037fb2907bff05f3c010f5643baf43b250592b882df84f8937fdcf"
+    "sha256": "cd515fe0d7037fb2907bff05f3c010f5643baf43b250592b882df84f8937fdcf",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/polyp/SKILL.md",
@@ -211,13 +231,15 @@
   },
   {
     "path": ".agents/skills/rename-chat/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.726673+00:00",
-    "sha256": "618b6d42cacec9b77ebadc5ca0f564f42e1e592499b01cfc22595a608f3ceb31"
+    "sha256": "618b6d42cacec9b77ebadc5ca0f564f42e1e592499b01cfc22595a608f3ceb31",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/reposoma-surgical-coding/SKILL.md",
@@ -231,83 +253,99 @@
   },
   {
     "path": ".agents/skills/review/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.716628+00:00",
-    "sha256": "bd00601823f73cce6a20acc3996e7d2ea3c2a366143da12eafd0d94b98d88ece"
+    "sha256": "bd00601823f73cce6a20acc3996e7d2ea3c2a366143da12eafd0d94b98d88ece",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/review-bugbot/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.719628+00:00",
-    "sha256": "96db32c50a3c486dbe5076824d4480828c810826f3e0a639f3a965aef9451221"
+    "sha256": "96db32c50a3c486dbe5076824d4480828c810826f3e0a639f3a965aef9451221",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/review-security/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.718475+00:00",
-    "sha256": "d007ec5a617e9caeef03055cd9c5dad762d80acb4ae1b20377bde4b3b41c46fd"
+    "sha256": "d007ec5a617e9caeef03055cd9c5dad762d80acb4ae1b20377bde4b3b41c46fd",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/sdk/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.691628+00:00",
-    "sha256": "baf963c116d4b0a4231748563ef0fc6ecc2589f9b36759d806c385004be854a4"
+    "sha256": "baf963c116d4b0a4231748563ef0fc6ecc2589f9b36759d806c385004be854a4",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/share/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.712628+00:00",
-    "sha256": "7deb4c207da4fd8b32dd3f41c7a6a66c961f6e56ae0db85921ed77919e8bf1ba"
+    "sha256": "7deb4c207da4fd8b32dd3f41c7a6a66c961f6e56ae0db85921ed77919e8bf1ba",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/shell/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.704628+00:00",
-    "sha256": "b354ce28c70af1d5c05bb6bf070a1823fadd470530993ab271a1cfcbe57ad4fe"
+    "sha256": "b354ce28c70af1d5c05bb6bf070a1823fadd470530993ab271a1cfcbe57ad4fe",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/split-to-prs/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.723628+00:00",
-    "sha256": "61e3b94b54457e0f8a850cccf64936a0f5a686f6ad22016d17d30958d2f2b328"
+    "sha256": "61e3b94b54457e0f8a850cccf64936a0f5a686f6ad22016d17d30958d2f2b328",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/statusline/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.702628+00:00",
-    "sha256": "9ce07cefc16faf737ad58fb8f09ac6d34ff457382daf90ff6a06d402f4688d73"
+    "sha256": "9ce07cefc16faf737ad58fb8f09ac6d34ff457382daf90ff6a06d402f4688d73",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".agents/skills/therapy/SKILL.md",
@@ -321,13 +359,15 @@
   },
   {
     "path": ".agents/skills/update-cli-config/SKILL.md",
-    "source_owner": "no ia-sync route source",
+    "source_owner": "Codex app-owned (operator-confirmed)",
     "matches_source": false,
     "claude_peer": null,
     "peer_match": [],
     "stale_uppercase_Codex": false,
     "mtime": "2026-08-26T21:01:55.703628+00:00",
-    "sha256": "7ab23cb1feadd3d0aedf5bf06d479f17606a7610de558d89a2de1ece75123874"
+    "sha256": "7ab23cb1feadd3d0aedf5bf06d479f17606a7610de558d89a2de1ece75123874",
+    "ownership_basis": "Majkee, relay-X3-tests decision 40 / POINT 78, 2026-12-02: supplied with Codex CLI installation; keep",
+    "ia_sync_route_source": false
   },
   {
     "path": ".codex/agents/architect.toml",

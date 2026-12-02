@@ -40,3 +40,14 @@ file does not erase their histories.
 Only this exact home instruction file was changed live. Every sibling is proposal-only;
 no other host was edited. Guard/code is committed locally only; no push or real deploy.
 The guard executes from source during dry runs, not from a new installed service.
+
+## POINT 78 correction — 2026-12-02
+
+Decision 40 authorizes research followed by demonstrated source repairs, locally
+committed only. RESEARCH-78.md records dated sources, per-item verdicts and unresolved
+hook intent. CHECKS-78.json records static validation and preservation. SIBLINGS.md
+and ACTIVE-INVENTORY.json now classify all twenty entries as Codex app-owned by
+Majkee's account, retaining the original hash/mtime evidence. Guard documentation
+now attributes 200 to his community-opinion research; existing 120 rules are unchanged.
+The preceding POINT 75 state and original checks are historical; this addendum records
+its follow-up rather than claiming the entire sibling investigation remains pending.
