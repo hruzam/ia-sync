@@ -51,5 +51,6 @@
     "command": "bash ~/.claude/hooks/statusline.sh"
   },
   "inputNeededNotifEnabled": true,
-  "agentPushNotifEnabled": true
+  "agentPushNotifEnabled": true,
+  "idleCompaction": false
 }
