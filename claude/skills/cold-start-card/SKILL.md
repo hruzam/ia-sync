@@ -106,6 +106,10 @@ move.
 ## Run
 
 1. Pull the frontmatter facts from THIS session (I hold the context — no subagent).
+   - *Cold reconstruction only (I do NOT hold the context — a fresh seat rebuilding an
+     earlier/other session's card):* bind by exact name — `CLAUDE_CODE_SESSION_ID` →
+     `~/.claude/projects/<folder>/<id>.jsonl`; read metadata only, review before persist;
+     never scan `~/.claude/projects`. No script in the normal flow.
 2. Compose the continuity layer: open items, state artifacts, lessons, debts.
    Point, don't copy — the card stays small.
 3. Draft, show majkee, confirm — then Write the file.
