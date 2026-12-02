@@ -20,9 +20,8 @@ Its basis is Majkee's community-opinion research about six months earlier, reche
 once or twice in recent months with the same result (relay-X3-tests decision 40,
 2026-12-02). His intent is to leave project capacity after the global instruction floor.
 This audit has not independently reviewed those community sources; 200 is a working
-attention budget, not a vendor context limit or a universally validated threshold. Older global instruction text still says 120; it has not been
-rewritten by this guard task. The current operator direction sets this warning threshold;
-reconcile the wording in the separately reviewed instruction fold.
+attention budget, not a vendor context limit or a universally validated threshold. POINT 80 / decision 41 (2026-12-02) adopts 200 in the portable Claude instruction
+source as well. Instruction relocation and compression remain separate decisions.
 
 ## What the warnings mean
 

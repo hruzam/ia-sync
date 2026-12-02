@@ -14,7 +14,7 @@ If a workspace does not provide `CLAUDE.md`, inspect the nearest project standar
 
 Project-local rules override this global file.
 
-If combined line count of `~/.claude/CLAUDE.md` + `./<project>/CLAUDE.md` exceeds 120, immediately notify the user.
+If combined line count of `~/.claude/CLAUDE.md` + `./<project>/CLAUDE.md` exceeds 200, immediately notify the user.
 
 ## Git And Tools
 
