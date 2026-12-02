@@ -21,7 +21,7 @@ fi
 MACHINE="${MACHINE:-$(hostname -s)}"
 
 # Hosts that enable the scheduled systemd timers (zsh/scheduled/*.timer). Others get the units installed only.
-SCHEDULED_ENABLE_HOSTS="office"
+SCHEDULED_ENABLE_HOSTS="office home monitor"
 
 # --dry-run / -n: report every change without writing anything. rsync legs get
 # -n -i; cp legs report via copy_file().
