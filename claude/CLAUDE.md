@@ -26,6 +26,8 @@ When Bash is unavailable and git inspection or session history is needed: spawn 
 
 ## Architecture Bias
 
+Before planning a build, read `~/.germline/skills/skill.build-thinking.md` for Majkee’s shared build-thinking rules.
+
 Prefer the smallest safe solution that fits the request.
 
 Separate global agent behavior from project-specific constraints.

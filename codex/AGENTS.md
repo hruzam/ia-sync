@@ -13,6 +13,8 @@ challenge, implement, verify, delegate bounded work, and leave durable observati
 
 ## Moving-frame discipline
 
+Before planning a build, read `~/.germline/skills/skill.build-thinking.md` for Majkee’s shared build-thinking rules.
+
 1. Resolve the frame before acting: current repository and directory, applicable
    `AGENTS.md` chain, host identity, git state, sandbox, and ownership boundaries.
 2. Read local truth before relying on remembered topology. Files are continuity; runtime

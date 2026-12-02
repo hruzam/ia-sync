@@ -60,6 +60,29 @@ adoption. Intake and provenance: C1 `raw/RECONCILIATION.program-releases.2026-12
 and `raw/RELOCATION.A3-C1.2026-12-02.json`. This relocation is local and uncommitted;
 no new source/runtime change, commit, push or deployment accompanies it.
 
+### POINT 61 — build-thinking home prepared, rules text awaited
+
+Majkee accepted the germline shape in relay-X3-tests decision blocks 28/30 and released
+source preparation through POINT 61. Added `germline/skills/skill.build-thinking.md`,
+stamp `a9d72601`, explicitly awaiting his rule text; added one pointer each to portable
+`claude/CLAUDE.md` and `codex/AGENTS.md`. Existing Architecture Bias rules remain in place;
+no slash command was added. Name/purpose sweep found no same-name method; regime-arch
+and buffering retain their separate triggers. Review and full `deploy.sh --dry-run` pass:
+new shared file plus the two instruction updates, no germline ghosts/holds. Live target
+hashes and home-root AGENTS remain unchanged; no push, real deploy or fresh-reader proof.
+Checks/preview: `_staging/codex/germline-whole-design.2026-10-29/raw/` files named
+`CHECKS.build-thinking.2026-12-02.json` and `PREVIEW.build-thinking.2026-12-02.txt`.
+
+Home-root `~/AGENTS.md` is a regular, non-symlink file outside the inspected deploy routes.
+Its bytes equal the pre-change Claude instruction source after Claude Code/claude → Codex
+and CLAUDE → AGENTS substitutions. Its mtime matches the date of the documented August 26
+migration incident, but the writer/provenance is not proven. It retains stale `.Codex`
+paths; this task leaves it unchanged. Before adding the new pointer, portable Codex global
+plus ia-sync project instructions already totalled 311 lines; the inherited 120-line warning
+was surfaced, not used to authorize compression. Moving the existing three bias rules,
+adding a slash entry, and disposition of this unmanaged home file remain separate decisions.
+The expired November 12 host inbox RETURN was read as history and archived; no old task replayed.
+
 ## HOME — 2026-12-01 · Oraculum · pane-look global source import (POINT 49)
 
 Majkee authorized the relay-X3-tests head to hand pane-look to the germline engineer

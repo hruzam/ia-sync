@@ -1,0 +1,36 @@
+{
+  "base_commit": "2aac5152d293a69907b5ca42c19c83e3233a25ce",
+  "live_before": {
+    "/home/hruzam/.germline/skills/skill.build-thinking.md": null,
+    "/home/hruzam/.codex/AGENTS.md": "ca99cccc1ad4dbc8034e7f853d2edd9e0e1d4d53927b3e3e253fe4fda5deca4b",
+    "/home/hruzam/.claude/CLAUDE.md": "faa06faba6b1c38b655c0e3e59dde94da4ec87ae02d53634224f78798ee2dc2f",
+    "/home/hruzam/AGENTS.md": "163211ff28036c865740275c9b7b6f1bb1361d85c465910f4aa4417a002ab4c7"
+  },
+  "dry_run": {
+    "command": "bash deploy.sh --dry-run",
+    "exit_code": 0,
+    "log": "_staging/codex/germline-whole-design.2026-10-29/raw/PREVIEW.build-thinking.2026-12-02.txt"
+  },
+  "live_after": {
+    "/home/hruzam/.germline/skills/skill.build-thinking.md": null,
+    "/home/hruzam/.codex/AGENTS.md": "ca99cccc1ad4dbc8034e7f853d2edd9e0e1d4d53927b3e3e253fe4fda5deca4b",
+    "/home/hruzam/.claude/CLAUDE.md": "faa06faba6b1c38b655c0e3e59dde94da4ec87ae02d53634224f78798ee2dc2f",
+    "/home/hruzam/AGENTS.md": "163211ff28036c865740275c9b7b6f1bb1361d85c465910f4aa4417a002ab4c7"
+  },
+  "static_review": {
+    "yaml": "pass",
+    "unique_stamp": "a9d72601",
+    "pointers": "one per portable global instruction file",
+    "existing_instruction_bytes": "unchanged except added pointer paragraphs",
+    "whitespace": "pass",
+    "live_selected_files": "unchanged",
+    "fresh_runtime_uptake": "not tested; no real deploy released"
+  },
+  "home_root_agents": {
+    "type": "regular file, not symlink",
+    "deploy_route": "none in inspected deploy.sh/install-pkgs/zsh sources",
+    "text_relationship": "equals HEAD Claude instruction source with Claude Code/claude -> Codex and CLAUDE -> AGENTS substitutions",
+    "creator": "unproven; do not infer from matching date or transformed text",
+    "action": "unchanged; report ownership gap"
+  }
+}

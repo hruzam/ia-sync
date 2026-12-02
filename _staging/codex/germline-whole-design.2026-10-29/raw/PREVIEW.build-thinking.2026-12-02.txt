@@ -1,0 +1,52 @@
+=== ia-sync deploy started at Wed Dec  2 04:43:58 CET 2026 ===
+Machine: home
+*** DRY RUN — nothing will be written ***
+
+→ ~/.germline (global germline layer)
+.d..t...... skills/
+>f+++++++++ skills/skill.build-thinking.md
+  germline/ [dry] would deploy (itemised above)
+  ghosts: none
+
+→ ~/.claude
+  skills/ [dry] would deploy (itemised above)
+  agents/ [dry] would deploy (itemised above)
+  commands/ [dry] would deploy (itemised above)
+  hooks/ [dry] would deploy (itemised above)
+  [dry] same    settings.json
+  [dry] UPDATE  CLAUDE.md (backup would be taken)
+
+→ ~/.codex + ~/.agents/skills
+  [dry] UPDATE  Codex AGENTS.md (backup would be taken)
+  [dry] same    Codex profile houston.config.toml
+  [dry] same    Codex profile oraculum.config.toml
+  Codex agents/ [dry] would deploy (itemised above)
+  Codex skills/ [dry] would deploy (itemised above)
+
+→ ~/.gemini
+  agents/ [dry] would deploy (itemised above)
+  [dry] same    state.json
+  [dry] same    GEMINI.md
+  [dry] same    config/mcp_config.json
+  [dry] same    antigravity-cli/settings.json
+  [dry] same    antigravity-cli/keybindings.json
+
+→ ~/.majkee
+  ~/.majkee [dry] would deploy (itemised above) (additive; export/ is machine-local, untouched)
+
+→ ~/.nanorc
+  [dry] same    .nanorc
+
+→ ~/.config/zsh
+gen-temple-map: up to date
+  [dry] same    scheduled/harness.service → systemd user
+  [dry] same    scheduled/harness.timer → systemd user
+  [dry] would run systemctl --user daemon-reload
+  harness mail clone present: /home/hruzam/.local/share/harness/reposoma-mail
+  [dry] would enable --now harness.timer
+  [dry] same    config.home.zsh → config.zsh
+  [dry] same    zshrc.home → ~/.zshrc
+
+=== Deploy complete ===
+Next (out-of-repo installs deploy.sh can't do):
+  bash /home/hruzam/ia-sync/install-pkgs/run.sh update
