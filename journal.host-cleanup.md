@@ -10,6 +10,27 @@
 
 ---
 
+## HOME — 2026-12-02 · Oraculum · germline program loader (POINT 51)
+
+Majkee released one generic program loader through relay-X3-tests POINT 51, decision
+blocks 18–19. Added shared `germline/skills/skill.germline.md` plus its Python reader/tests,
+and thin hand-maintained Claude/Codex `germline` skill entries. Claude invokes `/germline`;
+Codex uses `$germline` or `/skills`. Neither wrapper chooses a model, delegates or deploys.
+Controller frontmatter now holds name, one-line description and stamp; pane-look stamp
+is `3b4ef2ab`, shared method stamp `5f768487`. Discovery reads only header bytes. Selected
+loading checks controller + deploy marker, prints the receipt and controller, and leaves
+execution authority with the task/controller. Missing deployment stops without fallback.
+
+Ten reader tests pass in temporary HOME trees; seven existing pane-look tests pass;
+both native skill files validate. Full deploy dry run exits 0 with no germline ghosts
+or holds; it includes the germline reader/method/controller/README and both skill legs,
+plus the full script's existing unrelated previews. No real deploy or push is released.
+Parked Part B is linked from the whole-design CACHE to
+`_staging/codex/germline-whole-design.2026-10-29/raw/LINK-CHECK.parked.2026-12-02.md`:
+build the outbound-link/contract-backlink checker only after test-places page promotion
+and a new POINT; trace-refs overlap is recorded, Houston cards untouched.
+This commit also preserves this seat's previously local POINT 49 deployment receipt below.
+
 ## HOME — 2026-12-01 · Oraculum · pane-look global source import (POINT 49)
 
 Majkee authorized the relay-X3-tests head to hand pane-look to the germline engineer
@@ -27,6 +48,17 @@ refreshes; no ghosts. Live germline file hashes/modes are unchanged. No real dep
 push, native skill/hook wiring or other-host test. Nablarva's pilot remains untouched for
 the head to retire after source custody is confirmed. Bus return:
 `~/unikuklatrix/nablarva/.dev/session/relay-X3-tests/_bus/49.germline-engineer.return.md`.
+
+Addendum 1, 17:19 UTC: Majkee explicitly authorized push and home-only deployment
+through subagent Astrobley (POINT 49 Addendum 1 / decision block 17). Astrobley pulled
+with `--no-rebase --ff-only` (already current), pushed `ebdee5f`, and verified origin
+main at `ebdee5fcda43ab3494f605510da31faf917bb471`. Fresh germline-only dry run and
+real deploy exit 0, no holds or ghosts: README plus four program files. Installed bytes
+and modes match the commit (script 0755, other files 0644); installed seven-test suite
+passes. Oraculum checked the receipts and independently compared all four installed
+files to Git. A1's 93 files and existing unrelated germline files were preserved.
+No other host was deployed. Full result: bus RETURN 49 Addendum 1; host-local command
+receipts: `/tmp/pane-look-addendum1-9l1xtt8f/` (temporary evidence, not portable custody).
 
 ## HOME — 2026-11-20 · Trajectory · late record of the 2026-11-14 Claude settings merge, open hygiene
 

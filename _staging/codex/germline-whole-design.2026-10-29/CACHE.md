@@ -38,6 +38,11 @@ locators are in the receipt; they are not transported by this repository.
 
 ## Threads to recover, not a duplicate task list
 
+2026-12-02: [Parked link-check requirement](raw/LINK-CHECK.parked.2026-12-02.md)
+preserves POINT 51 Part B: outbound links and contract backlinks, first consumer
+Nablarva `docs/test-places.md`. Build only after page promotion and a new POINT;
+the note records the trace-refs overlap and future Houston integration boundary.
+
 These are observations at collection time. Resolve present disposition from the named
 owner/source before acting; a row never grants permission or becomes STATUS.next.
 

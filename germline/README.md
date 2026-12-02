@@ -15,10 +15,18 @@ Edit the source, re-render; never edit a rendering. Precedent: `raw.vendor-neutr
   stamp above; code is identified by its source revision and verification evidence. First program:
   [pane-look](programs/pane-look/controller.md) (Majkee, 2026-12-01, relay-X3-tests POINT 49).
   Deployment copies the bundle; it does not invoke it, install dependencies or grant action authority.
+  Every controller starts with YAML frontmatter containing `name` (its directory slug), a one-line
+  `description` (what/when), and `stamp` (regenerated on every edit). Keep these fields as single-line
+  scalars; use a JSON-style double-quoted description for punctuation. Listing reads only that header.
+  [The shared germline loader](skills/skill.germline.md) supplies discovery and selected loading through
+  thin native skills: Claude `/germline [name]`, Codex `$germline [name]` or the `/skills` picker.
+  Its deterministic reader/tests live in `skills/germline/`. Keep each program's operative knowledge
+  beside its scripts in Git; session-only pointers are not a durable knowledge home.
 
 Scope: ~/ia-sync/germline/ is the reviewed global source; deploy.sh copies it to a real host-local ~/.germline/ (never a symlink), while <project>/.germline/ remains that project's separate scoped layer.
 Author here in ia-sync, commit, then deploy; live `~/.germline/` is a deploy target, not a source. Deploy is additive:
 a file removed at source lingers live until retired by hand (`deploy.sh` lists such ghosts).
 
-No index here by design (discovery bus = parked, own session). Design + open decisions:
+Program discovery is derived from controller frontmatter; no separate program index is maintained.
+Broader agent/skill discovery remains outside this loader. Historical design + open decisions:
 `~/ia-sync/.dev/session/invariance-autonomy/raw/master-brief.2026-09-23.md`.

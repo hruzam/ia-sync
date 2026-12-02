@@ -1,6 +1,10 @@
-# pane-look — look first, by position, read only
+---
+name: pane-look
+description: "Read one tmux pane by position before an authorized send; report identity, caret and screen stability without typing."
+stamp: 3b4ef2ab
+---
 
-stamp: de95cbe5
+# pane-look — look first, by position, read only
 
 **What.** `scripts/look.sh` reads one tmux pane and prints what is there, by position: the pane's identity, its
 tmux mode, the caret, the input row with the rows around it, and whether the screen has settled. It never types.
