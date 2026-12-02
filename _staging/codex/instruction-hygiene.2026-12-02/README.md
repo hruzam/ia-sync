@@ -51,3 +51,11 @@ Majkee's account, retaining the original hash/mtime evidence. Guard documentatio
 now attributes 200 to his community-opinion research; existing 120 rules are unchanged.
 The preceding POINT 75 state and original checks are historical; this addendum records
 its follow-up rather than claiming the entire sibling investigation remains pending.
+
+## Current disposition — POINT 80 released on home
+
+RELEASE-80.md supersedes earlier pending-release/120-rule/home-hook questions: Majkee
+adopted 200, authorized push/home deploy, and retired remote-task intake. Home is
+verified; office/monitor previews HOLD on older source versions and await their release.
+The remote data repository is preserved for a separate custody decision. CHECKS-80.json
+and PREVIEW/DEPLOY/AFTER-80 logs carry evidence; historical records above stay intact.

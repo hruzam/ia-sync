@@ -1,0 +1,80 @@
+{
+  "copied_files": [
+    {
+      "source": "claude/CLAUDE.md",
+      "target": ".claude/CLAUDE.md",
+      "identical": true,
+      "sha256": "6e69eeee8e28ecc6aa7088701501e2048cd512e94816a3430d9712a242efa6a4"
+    },
+    {
+      "source": "claude/skills/drop-brief/SKILL.md",
+      "target": ".claude/skills/drop-brief/SKILL.md",
+      "identical": true,
+      "sha256": "73985ffa0a68d69eefdd3a8dc592f71d103446672bfb76c93804088792dc9076"
+    },
+    {
+      "source": "claude/agents/atlas-ui.md",
+      "target": ".claude/agents/atlas-ui.md",
+      "identical": true,
+      "sha256": "8ae25ba242c3dca801b8b61ff2dea90931699adc62822996d57b0e5156452431"
+    },
+    {
+      "source": "claude/agents/eagle.md",
+      "target": ".claude/agents/eagle.md",
+      "identical": true,
+      "sha256": "3f119958a226509d8163dcd046c160c1e273c76171c94276cc6a417b318d75e2"
+    },
+    {
+      "source": "zsh/ai/temple-project-surface.zsh",
+      "target": ".config/zsh/ai/temple-project-surface.zsh",
+      "identical": true,
+      "sha256": "419f1340368ab4944a8b222360bdd0392a7099cb81eac2beae84891d459dfc2d"
+    }
+  ],
+  "settings_exact_authorized_change_only": true,
+  "remaining_settings_source_drift": [
+    "model"
+  ],
+  "hooks": {
+    "hooks": {}
+  },
+  "retired_skills_absent": true,
+  "backups_verified": true,
+  "backup_root": "/home/hruzam/.local/state/ia-sync/remote-retirement/point80-9qs2hh48",
+  "backup_mode": "0o700",
+  "remote_data_hashes_unchanged": true,
+  "remote_git_config_unchanged": true,
+  "remote_git_status": "## core...origin/core\n",
+  "tests": {
+    "migration": 7,
+    "instruction_guard": 12,
+    "claude_skill_yaml": "valid; native keys preserved",
+    "shell_syntax": "bash deploy and zsh project surface passed"
+  },
+  "interactive_shell": {
+    "command": "TERM=xterm-256color zsh -ic ... (PTY)",
+    "exit_code": 0,
+    "machine": "home",
+    "project_help": "function loaded; new explicit task brief wording observed",
+    "non_pty_attempt": "exit 0 with terminal/job-control/gitstatus warnings; rerun in PTY resolved those warnings"
+  },
+  "peer_previews": {
+    "office": {
+      "exit_code": 3,
+      "holds": [
+        "Claude global equals pre-build-thinking source"
+      ]
+    },
+    "monitor": {
+      "exit_code": 3,
+      "holds": [
+        "Claude global equals pre-build-thinking source",
+        "Atlas equals fcee387 source"
+      ]
+    }
+  },
+  "original_active_codex_skill_agent_inventory": {
+    "checked": 42,
+    "changed": []
+  }
+}

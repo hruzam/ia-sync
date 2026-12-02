@@ -1,0 +1,64 @@
+{
+  "hostname": "hruzam-120922",
+  "preview_exit": 3,
+  "preview": "=== ia-sync deploy started at Wed Dec  2 10:14:19 CET 2026 ===\nMachine: office\n*** DRY RUN \u2014 nothing will be written ***\nInstruction check (read-only; physical lines, default discovery estimate)\nWARN over budget: codex [live] /tmp/ia-sync-point80-preview-_38jhocy: 311/200 lines; /home/hruzam/.codex/AGENTS.md=115 + /tmp/ia-sync-point80-preview-_38jhocy/AGENTS.md=196\nWARN over budget: codex [source-global preview] /tmp/ia-sync-point80-preview-_38jhocy: 313/200 lines; /tmp/ia-sync-point80-preview-_38jhocy/codex/AGENTS.md=117 + /tmp/ia-sync-point80-preview-_38jhocy/AGENTS.md=196\nWARN over budget: claude [live] /tmp/ia-sync-point80-preview-_38jhocy: 230/200 lines; /home/hruzam/.claude/CLAUDE.md=33 + /tmp/ia-sync-point80-preview-_38jhocy/CLAUDE.md=1 + /tmp/ia-sync-point80-preview-_38jhocy/AGENTS.md=196\nWARN over budget: claude [source-global preview] /tmp/ia-sync-point80-preview-_38jhocy: 232/200 lines; /tmp/ia-sync-point80-preview-_38jhocy/claude/CLAUDE.md=35 + /tmp/ia-sync-point80-preview-_38jhocy/CLAUDE.md=1 + /tmp/ia-sync-point80-preview-_38jhocy/AGENTS.md=196\nCOUNT: codex [live] /home/hruzam/reposoma: 177/200 lines; /home/hruzam/.codex/AGENTS.md=115 + /home/hruzam/reposoma/AGENTS.md=62\nCOUNT: codex [source-global preview] /home/hruzam/reposoma: 179/200 lines; /tmp/ia-sync-point80-preview-_38jhocy/codex/AGENTS.md=117 + /home/hruzam/reposoma/AGENTS.md=62\nCOUNT: claude [live] /home/hruzam/reposoma: 96/200 lines; /home/hruzam/.claude/CLAUDE.md=33 + /home/hruzam/reposoma/CLAUDE.md=1 + /home/hruzam/reposoma/AGENTS.md=62\nCOUNT: claude [source-global preview] /home/hruzam/reposoma: 98/200 lines; /tmp/ia-sync-point80-preview-_38jhocy/claude/CLAUDE.md=35 + /home/hruzam/reposoma/CLAUDE.md=1 + /home/hruzam/reposoma/AGENTS.md=62\nCOUNT: codex [live] /home/hruzam/unikuklatrix/nablarva: 194/200 lines; /home/hruzam/.codex/AGENTS.md=115 + /home/hruzam/unikuklatrix/nablarva/AGENTS.md=79\nCOUNT: codex [source-global preview] /home/hruzam/unikuklatrix/nablarva: 196/200 lines; /tmp/ia-sync-point80-preview-_38jhocy/codex/AGENTS.md=117 + /home/hruzam/unikuklatrix/nablarva/AGENTS.md=79\nCOUNT: claude [live] /home/hruzam/unikuklatrix/nablarva: 112/200 lines; /home/hruzam/.claude/CLAUDE.md=33 + /home/hruzam/unikuklatrix/nablarva/AGENTS.md=79\nCOUNT: claude [source-global preview] /home/hruzam/unikuklatrix/nablarva: 114/200 lines; /tmp/ia-sync-point80-preview-_38jhocy/claude/CLAUDE.md=35 + /home/hruzam/unikuklatrix/nablarva/AGENTS.md=79\nLimits: no config/custom-mode, rule/agent/skill, inline-import or live-context proof; non-instruction imports are flagged, not read. No automatic repair.\nScope: POINT 80 remote-task retirement only\nHOLD: unreviewed live drift: /home/hruzam/.claude/CLAUDE.md\n",
+  "copies": [
+    {
+      "path": ".claude/CLAUDE.md",
+      "state": "HOLD unreviewed drift",
+      "sha256": "faa06faba6b1c38b655c0e3e59dde94da4ec87ae02d53634224f78798ee2dc2f"
+    },
+    {
+      "path": ".claude/skills/drop-brief/SKILL.md",
+      "state": "would update",
+      "sha256": "366f9dbf2fc6a526770347b42ee7ea6093d3480149d7b8e06beec5a1cd082bf7"
+    },
+    {
+      "path": ".claude/agents/atlas-ui.md",
+      "state": "would update",
+      "sha256": "2770f317fb0cc5e83c0fce1f76c69b7a2cd93c3ca6b5320f07ed92b22108092d"
+    },
+    {
+      "path": ".claude/agents/eagle.md",
+      "state": "would update",
+      "sha256": "ccf07197895114043f58b19043cadbb063d135fba28ec3d81dc2dffdd01cfae9"
+    },
+    {
+      "path": ".config/zsh/ai/temple-project-surface.zsh",
+      "state": "would update",
+      "sha256": "2544e11e1d4ffa1de6277db72e3d38a32a86dfd4ca4c12d42a81a92b9d8725ba"
+    }
+  ],
+  "skills": [
+    {
+      "path": ".claude/skills/remote-read/SKILL.md",
+      "state": "would archive"
+    },
+    {
+      "path": ".agents/skills/remote-read/SKILL.md",
+      "state": "absent"
+    },
+    {
+      "path": ".claude/skills/remote-write/SKILL.md",
+      "state": "would archive"
+    },
+    {
+      "path": ".agents/skills/remote-write/SKILL.md",
+      "state": "absent"
+    }
+  ],
+  "remote_directory_grant_present": true,
+  "hooks": {
+    "present": true,
+    "sha256": "d3eee6d9c7dbd9a2daf5df1dded872347603c6ea55518e74000c7db39896bbe8",
+    "events": [
+      "SessionStart",
+      "UserPromptSubmit",
+      "Stop"
+    ]
+  },
+  "peer_checkout_head": "22dbf629de357b046f37fb1190e6ef243cb80da6",
+  "temporary_snapshot_removed": true,
+  "logical_host": "office",
+  "claude_global_matches": "618ec58^:claude/CLAUDE.md (before build-thinking pointer, still 120)"
+}

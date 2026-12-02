@@ -1,0 +1,15 @@
+=== ia-sync deploy started at Wed Dec  2 10:13:36 CET 2026 ===
+Machine: home
+Scope: POINT 80 remote-task retirement only
+UPDATE /home/hruzam/.claude/CLAUDE.md: copy source
+UPDATE /home/hruzam/.claude/skills/drop-brief/SKILL.md: copy source
+UPDATE /home/hruzam/.claude/agents/atlas-ui.md: copy source
+UPDATE /home/hruzam/.claude/agents/eagle.md: copy source
+UPDATE /home/hruzam/.config/zsh/ai/temple-project-surface.zsh: copy source
+UPDATE /home/hruzam/.claude/settings.json: remove remote directory grant only
+UPDATE /home/hruzam/.codex/hooks.json: remove exact legacy home SessionStart handler
+ARCHIVE /home/hruzam/.claude/skills/remote-read/SKILL.md: archive retired skill outside discovery
+ARCHIVE /home/hruzam/.claude/skills/remote-write/SKILL.md: archive retired skill outside discovery
+9 planned changes; remote data repository is untouched
+BACKUP /home/hruzam/.local/state/ia-sync/remote-retirement/point80-9qs2hh48
+APPLIED; run preview again to verify idempotence

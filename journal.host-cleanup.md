@@ -186,7 +186,25 @@ The home data repository is clean: core HEAD equals live origin/core at
 memory, harvest, briefs and old substrate. No deletion, move, pull or remote removal.
 Names/sizes/hashes are in the private inventory
 `~/.local/state/ia-sync/remote-retirement-inventory/point80-before.json`.
-Home release receipt and peer previews follow in the same subsection after execution.
+Released: pushed `eb1f837`, `cc59dfd`, `301054f` and retirement source `d5a8936`
+to origin/main after `pull --no-rebase --ff-only`. Home's explicit retirement deploy
+exited 0, nine changes; second preview zero changes. Private pre-change backup:
+`~/.local/state/ia-sync/remote-retirement/point80-9qs2hh48/` (verified hashes/modes).
+Five copied targets match source bytes; settings differs only by its pre-existing
+model preference; hook file is `{"hooks": {}}`; both retired skills are outside discovery.
+All 31 data-file hashes and `.remote/.git/config` are unchanged. Fresh interactive
+PTY shell resolves home and prints the new project-help text, exit 0. No fresh model
+session or in-memory hook reload proof is claimed.
+
+Office and monitor previewed released source from temporary snapshots over SSH;
+no checkout pull or live deploy. Both return HOLD/3 on the older Claude global
+(hash matches `618ec58^`); monitor also has Atlas bytes from `fcee387`. Four other
+office copy targets / three monitor targets, the directory grant and two skills are
+identified for the eventual rollout. Superset office hooks unchanged; monitor hook
+absent. Reconcile these known old baselines and shared-method prerequisites before
+the operator-authorized peer rollout; the migration deliberately refuses blind drift.
+Receipts: `_staging/codex/instruction-hygiene.2026-12-02/RELEASE-80.md`, CHECKS-80.json,
+and home/office/monitor preview logs. Remote-data archival/deletion remains undecided.
 
 ## HOME — 2026-12-01 · Oraculum · pane-look global source import (POINT 49)
 
