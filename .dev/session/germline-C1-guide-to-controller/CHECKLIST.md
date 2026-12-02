@@ -1,5 +1,11 @@
 # A3 completion and roadmap coverage
 
+2026-12-02: this same unfinished package moved to **C1** at Majkee's direction.
+Historical A3 scope references retain their meaning. [Reconciliation intake](raw/RECONCILIATION.program-releases.2026-12-02.md)
+links G02 planning mechanics, G06 acceptance, POINTs 49/51, actual source/deployed state
+and local ia-sync Houston's `stretches` return for S01–S05/S08/S10. This input checks no
+scope; the fresh successor's S00 receipt and full reconciliation are still owed.
+
 Requested by Majkee for successive heads. This is an evidence index, not a second
 STATUS: it gives no live next action. Read STATUS.md for the current position.
 Check a scope only after its RUNBOOK done-when is verified; replace `pending` with

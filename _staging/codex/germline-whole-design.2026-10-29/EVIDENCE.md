@@ -44,7 +44,7 @@ Houston left source/deployed equality, whole-corpus correspondence, production d
 
 ## Continuation
 
-Continuation routing repaired on 2026-10-29: read [CONTINUITY.md](CONTINUITY.md) for the inherited understanding and [A3 STATUS](../../../.dev/session/germline-A3-guide-to-controller/STATUS.md) for the current phase, unfinished obligations and next action. A3 RUNBOOK/CHECKLIST preserves the HTML sequence. The sections below retain the research history and its limitations; their earlier proposed next steps are historical, not competing live instructions. The embedded-server notice remains a separately accounted research thread.
+Continuation routing repaired on 2026-10-29: read [CONTINUITY.md](CONTINUITY.md) for the inherited understanding and [C1 STATUS](../../../.dev/session/germline-C1-guide-to-controller/STATUS.md) for the current phase, unfinished obligations and next action. A3 RUNBOOK/CHECKLIST preserves the HTML sequence. The sections below retain the research history and its limitations; their earlier proposed next steps are historical, not competing live instructions. The embedded-server notice remains a separately accounted research thread.
 
 The HTML and this file are local staging material, not committed or transported. References into session beds are current research locators; promotion would require preserved provenance rather than unpinned prunable pointers. The older 2026-10-29 handoff/manifest remains unchanged and does not inventory this new directory.
 

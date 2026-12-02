@@ -1,0 +1,248 @@
+{
+  "status": "assessment only; no deployed source or behavior qualification",
+  "recorded_at": "2026-11-25T22:41:19.617230+01:00",
+  "repository": "/home/hruzam/ia-sync",
+  "head": "d9d43bba1f27b24026758eb6440d4354f6c830bf",
+  "host": {
+    "hostname": "hruzam",
+    "logical": "home",
+    "basis": "hostname and machines.json",
+    "tailscale_second_factor": "not established: daemon unavailable"
+  },
+  "cli": {
+    "version": "codex-cli 0.171.0",
+    "observations": [
+      "--version returned version plus read-only PATH-alias warning",
+      "--help exposes -p/--profile as a separate CODEX_HOME profile file layer",
+      "--help exposes --search for live web access"
+    ],
+    "qualification": "CLI help/version only; no model invocation"
+  },
+  "before_state": {
+    "deleted": [
+      ".dev/session/germline-A1-vi-agents/raw/007-researcher/EPOCH.role-and-inputs.2026-11-25.md"
+    ],
+    "untracked": [
+      ".dev/session/germline-A1-vi-agents/raw/004-epoch/EPOCH.role-and-inputs.2026-11-25.md"
+    ],
+    "disposition": "preserved"
+  },
+  "local_sources": [
+    {
+      "path": "claude/agents/epoch.md",
+      "sha256": "8178b64c41fdfbc5540c90977642e8799164698ed1d611ea94b80de3b8d70780",
+      "reading_depth": "full"
+    },
+    {
+      "path": "claude/agents/advisor-mid.md",
+      "sha256": "b809bf919beb959a322f166dcd0637d72b053a5811251e1ca9b126290e184c63",
+      "reading_depth": "full"
+    },
+    {
+      "path": "claude/agents/field.md",
+      "sha256": "41b7de804f31c42eeb623edbdab721c642bde93a2120d8bada8e4c6ec707c64b",
+      "reading_depth": "full"
+    },
+    {
+      "path": "claude/agents/vega.md",
+      "sha256": "1d0b6a6627efa4d6e5858ce44dad6c144569d60f850870f101a55f674646178d",
+      "reading_depth": "full"
+    },
+    {
+      "path": "claude/agents/mirror.md",
+      "sha256": "844121b89775215bc9624fdb7ba87a70f9b4720a4d0f18ad0ccb0d710a4dcccc",
+      "reading_depth": "full"
+    },
+    {
+      "path": "claude/agents/delta.md",
+      "sha256": "b8fb579d76e78c4edabea1e5ead44571558bc786364e01768a2e050e46b79b80",
+      "reading_depth": "full"
+    },
+    {
+      "path": "claude/agents/zenith.md",
+      "sha256": "5ba74fb32b3292c8bebe9adadd069c2469c317ea4ab3c4b711c25523d8b6f693",
+      "reading_depth": "full"
+    },
+    {
+      "path": "claude/agents/eagle.md",
+      "sha256": "ccf07197895114043f58b19043cadbb063d135fba28ec3d81dc2dffdd01cfae9",
+      "reading_depth": "full"
+    },
+    {
+      "path": "codex/agents/researcher.toml",
+      "sha256": "b25ca97fd1c7484635277fe96e4b57f7dc4218a63e767be678f981eb62c16dd8",
+      "reading_depth": "full; parsed as TOML"
+    },
+    {
+      "path": "codex/agents/challenger.toml",
+      "sha256": "511c42acb7c971c964e6920f2e33ca62f9733ed5e392a6499a7cecc30a6c36d4",
+      "reading_depth": "full"
+    },
+    {
+      "path": "codex/agents/architect.toml",
+      "sha256": "8219927c9bd7a34e64c884a840bda7c2df978dffd50b05397a6925413aa08d10",
+      "reading_depth": "full"
+    },
+    {
+      "path": "codex/agents/oraculum.toml",
+      "sha256": "427bba7b343235c637bfb8cc78e507571f5daf23bce5d52699b10f9a0925b3bc",
+      "reading_depth": "full"
+    },
+    {
+      "path": "codex/agents/houston.toml",
+      "sha256": "4d965e4212f1ddbc9d653294d3591300a8aa3762a33adf372598384b7d949b7e",
+      "reading_depth": "full"
+    },
+    {
+      "path": "codex/profiles/oraculum.config.toml",
+      "sha256": "ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d",
+      "reading_depth": "full; parsed as TOML"
+    },
+    {
+      "path": "codex/profiles/houston.config.toml",
+      "sha256": "15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49",
+      "reading_depth": "targeted; parsed as TOML"
+    },
+    {
+      "path": "germline/agents/oraculum/identity.md",
+      "sha256": "05c9a4bae5f6c071b0f71c1d331f4f64e3844ff8376ab02d911ee5f0c47242ca",
+      "reading_depth": "full"
+    },
+    {
+      "path": "germline/agents/oraculum/binding.codex.md",
+      "sha256": "0d7414e522624240e5d701b5cfe84a4607bc82f5427155310f91f6a67dec8c17",
+      "reading_depth": "full"
+    },
+    {
+      "path": "germline/README.md",
+      "sha256": "0b2aabb66223a34f10697d1dad7ea9a6b01d8be5a537580e66db46d2cecce4fe",
+      "reading_depth": "full"
+    },
+    {
+      "path": "codex/README.md",
+      "sha256": "8f65119bef3157d74331e9a645b57b46e15496b88ccabb27081bc1971e669b70",
+      "reading_depth": "full"
+    },
+    {
+      "path": "deploy.sh",
+      "sha256": "cd4d85aa3495ddd52c74c42efbffe95872916666372b0d60dacd08984fbec4e3",
+      "reading_depth": "targeted: germline and Codex legs/profile allowlist"
+    },
+    {
+      "path": "claude/skills/cmd-zen/SKILL.md",
+      "sha256": "876f99e601cc8cc6324517f60b109565c4c4c0beb97e6b7176d2ad6d2a6a364c",
+      "reading_depth": "full"
+    },
+    {
+      "path": "codex/skills/guide/SKILL.md",
+      "sha256": "d31ec392b80cf9565fb1374fd1860274d43ed0dd8bcd3e70f98562f53c87b2ce",
+      "reading_depth": "full"
+    },
+    {
+      "path": "codex/skills/codex-harness/SKILL.md",
+      "sha256": "9ffc84515873e5be202ad6f5ab3a06c50a0c265759a809dbddefe0fa0eb66e12",
+      "reading_depth": "targeted; live skill and its source-map/cross-runtime references read separately"
+    },
+    {
+      "path": ".dev/session/germline-A1-vi-agents/RUNBOOK.md",
+      "sha256": "f4ac291aa1c711dfb5dd66cd37672f3a6e16a206c162fe5ab9801aec4a1fbdba",
+      "reading_depth": "targeted: common workflow and relevant group sections; full-file retrieval had truncated display"
+    },
+    {
+      "path": ".dev/session/germline-A1-vi-agents/STATUS.md",
+      "sha256": "83922ad4c0ad0cc93caed2c67c13bb2a42b8c801396136a0b53ed77aeb739026",
+      "reading_depth": "full"
+    },
+    {
+      "path": ".dev/session/germline-A1-vi-agents/CACHE.md",
+      "sha256": "2131f57d5911c35606710e1c2be0bfdee156d214ae0f528a178dd9a24ae941e6",
+      "reading_depth": "full"
+    },
+    {
+      "path": ".dev/session/germline-A1-vi-agents/raw/004-epoch/BRIEF.md",
+      "sha256": "15b0f0b6693e11a1d30661d5439896a2136f245d0dd51ee115904d9f189f8457",
+      "reading_depth": "full"
+    },
+    {
+      "path": ".dev/session/germline-A1-vi-agents/raw/004-epoch/EPOCH.role-and-inputs.2026-11-25.md",
+      "sha256": "bfcecfcc26f30c04e51cd122c05174ce89fccf77e28c9661d88ae5ff75b39ff2",
+      "reading_depth": "full; pre-existing untracked move preserved"
+    }
+  ],
+  "official_sources": [
+    {
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+      "read_on": "2026-11-25",
+      "scope": "Permissions, custom-agent fields, inherited skills and feature reductions",
+      "access": "fresh official manual plus primary page opened through web tool",
+      "qualification": "documentation, not local behavior witness"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/config-file/config-advanced#profiles",
+      "read_on": "2026-11-25",
+      "scope": "Separate profile files, top-level keys and configuration precedence",
+      "access": "fresh official manual plus primary page opened through web tool",
+      "qualification": "documentation, not local behavior witness"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/config-file/config-reference",
+      "read_on": "2026-11-25",
+      "scope": "Native config controls and search/permissions distinctions",
+      "access": "fresh official manual plus primary page opened through web tool",
+      "qualification": "documentation, not local behavior witness"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/build-skills",
+      "read_on": "2026-11-25",
+      "scope": "Reusable methods, progressive loading and skill discovery",
+      "access": "fresh official manual plus primary page opened through web tool",
+      "qualification": "documentation, not local behavior witness"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/web-search",
+      "read_on": "2026-11-25",
+      "scope": "Live versus cached results and hosted search versus command networking",
+      "access": "fresh official manual plus primary page opened through web tool",
+      "qualification": "documentation, not local behavior witness"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/permissions",
+      "read_on": "2026-11-25",
+      "scope": "Parent permission profiles and legacy-setting incompatibility",
+      "access": "fresh official manual plus primary page opened through web tool",
+      "qualification": "documentation, not local behavior witness"
+    }
+  ],
+  "manual": {
+    "temporary_path": "/tmp/openai-docs-cache/codex-manual.md",
+    "sha256": "90aaa9937792796391baef93dcdb7f612471dbd391ba4c3f3043cc50300be641",
+    "helper_status": "local manual was updated",
+    "reading_depth": "targeted sections only; temporary cache is not durable evidence"
+  },
+  "not_exercised": [
+    "new main profile",
+    "researcher child behavior",
+    "delegation",
+    "write or delegation refusal",
+    "report-writing permissions",
+    "current model availability",
+    "cross-vendor relay",
+    "compaction",
+    "deployment",
+    "other hosts"
+  ],
+  "artifacts": [
+    {
+      "path": "ASSESSMENT.codex.2026-11-25.md",
+      "sha256": "12541a70cb144d4678dc748fdfc300e8296420d450b93d79edc20c4e13353381"
+    },
+    {
+      "path": "DRAFT.binding.codex.md",
+      "sha256": "fdc2743f9feed1e5f4c19e02fbd3a77ac150f40b5ae3198d5a3e702381064007"
+    },
+    {
+      "path": "DRAFT.method.evidence-research.md",
+      "sha256": "73a5ac233b13de91a656c6b0e436f0215e2686f2cb66491f9071293cdd411041"
+    }
+  ]
+}

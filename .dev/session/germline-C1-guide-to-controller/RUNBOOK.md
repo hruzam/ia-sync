@@ -1,4 +1,4 @@
-# RUNBOOK: germline-A3-guide-to-controller
+# RUNBOOK: germline-C1-guide-to-controller
 
 ```yaml
 goal: >
@@ -20,11 +20,18 @@ observations_read: none exist
 ```
 
 Prepared by Oraculum, direct main, at Majkee's request on 2026-10-29.
-The A-series name is Majkee's explicit selection. This hands the work to a fresh
+The original A-series name was Majkee's selection; on 2026-12-02 he assigned this same unfinished work to C1 (controllers). This hands the work to a fresh
 head; it assigns no continuing participation to this Oraculum incarnation.
 Initial STATUS is prepared on behalf of the logical successor seat, before activation.
 
 ## Why this session exists
+
+Relocation note, 2026-12-02: C1 is the same unfinished A3 gate, not a new execution
+release. Read [the reconciliation intake](raw/RECONCILIATION.program-releases.2026-12-02.md)
+for the accepted G02 planning contract, separately released POINTs 49/51 and local
+ia-sync Houston consultation. These are new S00/S01 inputs; they do not complete
+S03/S05/S08 or replace the caretaker/continuity specimens. Historical raw A3 labels
+and hashes retain their original meaning; ARCHIVE.md maps the old full identity.
 
 The whole-design HTML collected a useful sequence, but a preview alone does not
 carry work through successive sessions. Majkee asks for a longer RUNBOOK with
@@ -65,13 +72,13 @@ selected card; Houston is not the implementation verifier.
 ```text
 Work as Oraculum, logical seat oraculum (the germline-fold-head role), in /home/hruzam/ia-sync.
 Read applicable AGENTS.md instructions and resolve host, worktree and concurrent work.
-Read /home/hruzam/ia-sync/.dev/session/germline-A3-guide-to-controller/STATUS.md,
-then /home/hruzam/ia-sync/.dev/session/germline-A3-guide-to-controller/RUNBOOK.md
-and /home/hruzam/ia-sync/.dev/session/germline-A3-guide-to-controller/CHECKLIST.md.
+Read /home/hruzam/ia-sync/.dev/session/germline-C1-guide-to-controller/STATUS.md,
+then /home/hruzam/ia-sync/.dev/session/germline-C1-guide-to-controller/RUNBOOK.md
+and /home/hruzam/ia-sync/.dev/session/germline-C1-guide-to-controller/CHECKLIST.md.
 Use /home/hruzam/ia-sync/_staging/codex/germline-whole-design.2026-10-29/CONTINUITY.md
 for the inherited claims relevant to that task; expand only as needed to resolve a
 decision, source change, missing dependency or disagreement. The reader-design
-candidate at /home/hruzam/ia-sync/.dev/session/germline-A3-guide-to-controller/raw/reader-design/README.md
+candidate at /home/hruzam/ia-sync/.dev/session/germline-C1-guide-to-controller/raw/reader-design/README.md
 specifies this consumer behavior for S02/S07 evaluation; it is not installed policy.
 Reconcile the checkpoint with actual receipt contents and source revisions before acting.
 Carry the first incomplete dependency-ready scope through its verification edge,
@@ -91,9 +98,9 @@ action, actual in-flight state and a content-based recovery probe in STATUS.
 
 ```text
 Review the candidate package named by Oraculum in
-/home/hruzam/ia-sync/.dev/session/germline-A3-guide-to-controller/raw/FINAL.md.
-Read /home/hruzam/ia-sync/.dev/session/germline-A3-guide-to-controller/RUNBOOK.md
-and /home/hruzam/ia-sync/.dev/session/germline-A3-guide-to-controller/CHECKLIST.md.
+/home/hruzam/ia-sync/.dev/session/germline-C1-guide-to-controller/raw/FINAL.md.
+Read /home/hruzam/ia-sync/.dev/session/germline-C1-guide-to-controller/RUNBOOK.md
+and /home/hruzam/ia-sync/.dev/session/germline-C1-guide-to-controller/CHECKLIST.md.
 Read cited sources needed to check the claims; distinguish accepted decisions,
 proposals, old evidence, observations and uncertainty. Check the HTML-to-scope
 coverage, guide/source ownership, bounded program calls, late-return recovery,
@@ -246,7 +253,7 @@ contracts), explanatory shared guides, candidate design material and current tas
 state with their distinct authority. State explicitly when no approved project-wide
 architecture entrance exists. Do not substitute a staged preview for accepted
 architecture or change the shared Houston identity merely to force a `docs/` answer.
-Creating/placing enduring documentation remains the assigned A3 work, with its
+Creating/placing enduring documentation remains the assigned C1 work, with its
 review and promotion boundary. Ask for a different absolute home only if the
 operator intended an external location still unresolved after that bounded check.
 

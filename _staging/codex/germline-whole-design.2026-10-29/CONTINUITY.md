@@ -1,8 +1,14 @@
 # Germline whole-design — inherited understanding
 
+2026-12-02 routing update: the original A3 package is now **C1**, with the same
+unfinished gate. Historical A3 labels below refer to that lineage. Read
+[the C1 reconciliation intake](../../../.dev/session/germline-C1-guide-to-controller/raw/RECONCILIATION.program-releases.2026-12-02.md)
+before treating POINTs 49/51 as general framework acceptance; it also records the
+local ia-sync Houston consultation and actual source/deployed split.
+
 Oraculum synthesis, 2026-10-29. This is an attributed research handoff, not canon or
 another live progress register. Current phase, interruptions and next action belong
-to [A3 STATUS](../../../.dev/session/germline-A3-guide-to-controller/STATUS.md).
+to [C1 STATUS](../../../.dev/session/germline-C1-guide-to-controller/STATUS.md).
 The [HTML](index.html) is the visual model; [EVIDENCE](EVIDENCE.md) holds the research,
 consultations, corrections and source references behind this compact account.
 For participant/fork IDs, parked-thread retrieval cues and analytical hypotheses,
@@ -85,8 +91,8 @@ agent work may supersede old pending questions; inspect that evidence only when 
 
 ## Minimum re-entry and escalation to deeper sources
 
-Read current A3 STATUS and A3 RUNBOOK/CHECKLIST for the assigned work; select the
-relevant claims in this account. The [reader-design candidate](../../../.dev/session/germline-A3-guide-to-controller/raw/reader-design/README.md)
+Read current C1 STATUS and C1 RUNBOOK/CHECKLIST for the assigned work; select the
+relevant claims in this account. The [reader-design candidate](../../../.dev/session/germline-C1-guide-to-controller/raw/reader-design/README.md)
 makes task-conditioned expansion explicit; its controller/helper contracts are
 conditional reads, not three new mandatory startup documents.
 Reconcile relevant source changes against `raw/HANDOFF-SOURCES.json`; that snapshot
@@ -109,8 +115,8 @@ token/time saving until a real re-entry has been observed.
 | Earlier preview proposals and reasoning | `../g03-component-preview-templates.2026-10-27/`; dated HANDOFF and MANIFEST | Preserve cited originals; leave their owner's artifacts unchanged |
 | Accepted decisions and experimental receipts | Exact G05/G06/G07–G09/A1/A2/tool02 routes in A3 RUNBOOK | Pin cited evidence at preservation commits or promote exact needed evidence before pruning |
 | Houston discovery requirements | A1 `raw/HOUSTON.documentation-discovery.2026-10-29.md` | A3 S04 consumes it; A1 landing alone does not establish follow-through |
-| Current phase, pending obligations and next action | A3 STATUS → CHECKLIST and receipts | Sole doing-state; next head verifies and acknowledges custody |
-| Rediscovery outside this conversation | Central CS.germline-A3-continuity.2026-10-29.md → A3 STATUS | Follow card lifecycle; never make it a competing progress record |
+| Current phase, pending obligations and next action | C1 STATUS → CHECKLIST and receipts | Sole doing-state; next head verifies and acknowledges custody |
+| Rediscovery outside this conversation | Central CS.germline-A3-continuity.2026-10-29.md → C1 STATUS | Follow card lifecycle; never make it a competing progress record |
 
 At authoring these new documents are local and uncommitted. Repository HEAD does not
 preserve them, and a matching hash cannot recover deleted bytes. Before claiming

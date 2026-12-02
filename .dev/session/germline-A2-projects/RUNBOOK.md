@@ -12,7 +12,7 @@ observations_read: [.dev/observations/germline.scars.g06.flight.2026-10-22.md]
 
 ## One line across sittings
 
-One STATUS selects the project/group, phase, actual owner and next action. Each project group retains its own scope, acceptance and result links. A new conversation, model or agent does not create a new bed. Domain research and project canon stay with that project's owners. A0 remains broader intake; A1 remains agent production; A3 remains framework design.
+One STATUS selects the project/group, phase, actual owner and next action. Each project group retains its own scope, acceptance and result links. A new conversation, model or agent does not create a new bed. Domain research and project canon stay with that project's owners. A0 remains broader intake; A1 remains agent production; C1 (formerly A3) retains the framework-design handoff; see ../germline-C1-guide-to-controller/STATUS.md.
 
 Use the five-phase ladder: P1 inspect local instructions and existing harness/reuse; P2 research only unresolved vendor capabilities; P3 integrate a scoped strategy and obtain relevant independent review; P4 implement the authorized source changes; P5 independently verify the promised project/host/runtime behavior. Record reused/not-needed/deferred phases with reasons. The reference is [A1's established workflow](../germline-A1-vi-agents/RUNBOOK.md), not permission to copy its pending build scope.
 

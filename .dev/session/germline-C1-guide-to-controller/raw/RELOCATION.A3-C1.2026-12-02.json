@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-02",
+  "source_commit": "ee061dbba832f4acfb33801267827777c485a2bd",
+  "old_identity": "germline-A3-guide-to-controller",
+  "new_identity": "germline-C1-guide-to-controller",
+  "meaning": "Same unfinished design gate; relocation, not completion or new execution release",
+  "files_before": {
+    "STATUS.md": "6eb30d0de8c5c5005d7f62fa4d44265c3a4cfd51241b427fe8221deed8e563c8",
+    "CHECKLIST.md": "9f0d6d1463c9d9fa2e257ce1a8da4219d41fa3ebd79215e3ee92e59a07653f62",
+    "RUNBOOK.md": "c0f15d6a34b8e5adf9ca0fedcdf955254a0802d3b38a2870a4deee82203986a8",
+    "raw/RETURN.oraculum.A5-navigation.2026-10-30.md": "61d9fba97030b285e7d821bda956a6588ec3fba65e49994b7d6273d43cb27faa",
+    "raw/HANDOFF-SOURCES.json": "6f6349894581653e8ccf45acba53ce298a179ce4c1473a721dcbfc8623179a9c",
+    "raw/HANDOFF-CHECKS.md": "151a5f2fd33c82d90b921a1eb4df9693378dd1cf28c952957caac6d914701887",
+    "raw/CONTINUITY-CHECKS.json": "0cf7a696f8d5c10f9c8df0722200c57e541a273f2fd2a6b8f4bfa54daed2c1e7",
+    "raw/LAUNCH-CHECK.2026-10-30.json": "0ae52217ad9aea8ea60986ba3fe25f4a38b486beefb02675330c5182c528d25d",
+    "raw/RETURN.cartan.houston-doc-discovery.2026-10-29.md": "a82dad129986c2a683161d982edcd7d22f3dc8e6f05873d7842b634bce4c3b62",
+    "raw/RETURN.oraculum.crawler-feedback.2026-11-03.md": "4d2fb8a1ee816e3b1b53c3497914c72e106010ba1c9c951610eaac61b476140e",
+    "raw/reader-design/controller.md": "1f1d87ef22c6a2bf3e49f53f1e244a4b7954dfcec9a14ea1d5903b728b04682d",
+    "raw/reader-design/CHECKS.json": "5c69338b1805d79609396756cfe00d2228d27e865f947ead4dcd262e025c06f5",
+    "raw/reader-design/continuity-receipt.template.md": "52bdfa943a68008b5727e505db1dd18739d93b6d5bfb08d0184a66c8de26ea41",
+    "raw/reader-design/crawl-bots.md": "d5b587ec4e71a6f64671403c6989fb4a15284eee2ae302c62f9f9ae16476825d",
+    "raw/reader-design/README.md": "71c041d3eea922aa7e947c26d7737d45aa53ffaedfdf7790889891fcd9c8cbb4",
+    "raw/reader-design/REVIEW.md": "6b14215994fe0f1a714839a435fc4716cde34bb71f0300d639e9ff0a2697609c"
+  },
+  "verification": {
+    "checked_on": "2026-12-02",
+    "host": "home — hruzam",
+    "all_16_original_files_present": true,
+    "all_13_historical_raw_hashes_unchanged": true,
+    "changed_originals": [
+      "RUNBOOK.md",
+      "STATUS.md",
+      "CHECKLIST.md"
+    ],
+    "open_scopes": 11,
+    "old_directory_absent": true,
+    "status_and_cold_start_yaml": "parsed",
+    "cold_start_target_paths": "all exist",
+    "reconciliation_links": "all 10 targets exist",
+    "git_diff_check": "pass",
+    "runtime_source_changes_in_this_relocation": false,
+    "custody": "local, uncommitted; no cross-host receipt"
+  }
+}

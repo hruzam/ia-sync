@@ -1,12 +1,26 @@
 # Whole-design CACHE — threads, lineage and analytical inheritance
 
+2026-12-02 preflight comparison: Majkee requested capture-context explanation to head
+(%78), then harness-claude (%112). Both returned; [relay receipt and synthesis](raw/RELAY.capture-context.2026-12-02.md)
+links the sibling POINT/RETURN files and distinguishes checked code findings, attributed
+runtime evidence and candidate work. Optional metadata capture remains separate from
+prose CACHE recovery. Claude default dependency/shared-source ownership is not adopted;
+source defects and binding verification remain later scoped work. No implementation or
+new roster/goal/session was released by this exchange.
+
+2026-12-02: A3 was relocated to **C1** without completing its design gate. Historical
+A3 labels below remain lineage references. [C1 reconciliation intake](../../../.dev/session/germline-C1-guide-to-controller/raw/RECONCILIATION.program-releases.2026-12-02.md)
+connects G02 accepted planning mechanics, bounded pane-look/loader releases and local
+ia-sync Houston's findings; current position belongs to C1 STATUS. The C-line rename
+does not transfer G02's similarly labelled deferred C1(a–c) questions out of G03.
+
 Collected 2026-11-03 at Majkee's request. Oraculum integrated a read-only review by
 `/root/continuity_cache_reader` (requested Terra / medium). This is a research index,
 not canon, a launch card, a live queue or a shared cache implementation.
 
 Read this when a rationale is missing, a fork or participant matters, or a later team
 collects unfinished design material. Follow only the relevant source. [CONTINUITY](CONTINUITY.md)
-holds the compact design account; [A3 STATUS](../../../.dev/session/germline-A3-guide-to-controller/STATUS.md)
+holds the compact design account; [C1 STATUS](../../../.dev/session/germline-C1-guide-to-controller/STATUS.md)
 owns phase and next action; CS cards route re-entry. Original evidence governs over
 this cache. The [review receipt](raw/CACHE-REVIEW.2026-11-03.md) records coverage,
 conversation anchors and integration corrections. No raw transcript is copied here.
@@ -16,7 +30,7 @@ conversation anchors and integration corrections. No raw transcript is copied he
 Cleanup update, 2026-11-03: retired full identities now resolve through
 [ARCHIVE](../../../ARCHIVE.md), not old session symlinks. Historical source locators
 in the review receipt retain their original meaning and use that registry's mapping.
-The [myShell feedback intake](../../../.dev/session/germline-A3-guide-to-controller/raw/RETURN.oraculum.crawler-feedback.2026-11-03.md)
+The [myShell feedback intake](../../../.dev/session/germline-C1-guide-to-controller/raw/RETURN.oraculum.crawler-feedback.2026-11-03.md)
 records the received survey and candidate 03 fold.
 
 | Participant | Checked identifier / locator | Limit |
@@ -52,13 +66,13 @@ owner/source before acting; a row never grants permission or becomes STATUS.next
 | F2 direct-profile notice | Reported and deliberately parked: `--profile requires embedded mode`. A3 S10 retains the separate bounded technical-research brief. | Inspect the actual TUI/runtime behavior if this issue is selected; no diagnosis or architecture dependency is inherited. |
 | Shared understanding / C2C / cache | Observed intent includes respawns, progress and collateral changes, beyond metadata extraction. [CONTINUITY](CONTINUITY.md) and [EVIDENCE](EVIDENCE.md) preserve C2C/AKV limits; A3 S02/S06/S08 own design disposition. | A concrete consumer, invalidation rule and measured benefit; no assumption of accessible CLI KV state or selected vector/cache architecture. |
 | Class-map and composition | PHP was an analogy; name and packaging remain open. Meaning is identity, relationships and navigation. A3 S03/S05/S08 own guide → controller → function composition and caretaker specimen. | A specimen that exposes missing dependencies, routes, roles or return contracts; declared composition must be distinguished from observed execution. |
-| Crawlers and chaotic tails | Preserve bounded wandering, competing explanations and anomalies, not only pattern matching. A3 S06/S07 and the [reader-design candidate](../../../.dev/session/germline-A3-guide-to-controller/raw/reader-design/README.md) hold the candidate. | A named question with source/effect limits and a discriminator. Experiments do not establish general crawler reliability or helper savings. |
-| Crawler program option / feedback | Operator agreed crawlers are one possible germline program. myShell's G03/raw report is now received and [integrated](../../../.dev/session/germline-A3-guide-to-controller/raw/RETURN.oraculum.crawler-feedback.2026-11-03.md): useful real reconnaissance, full-context high-tier carriage, no measured economy. The [cleanup clearance](raw/CLEANUP-RELEASE.oraculum.2026-11-03.md) is historical preparation. | Use candidate 03 and the actual archive registry. Read full disposition/correction chains before classifying source state; future adoption and independent review remain separate. |
-| Documentation discovery | A [narrow office Houston-child discovery witness](../../../.dev/session/germline-A3-guide-to-controller/raw/RETURN.cartan.houston-doc-discovery.2026-10-29.md) exists. Broader main/Claude/home/compaction behavior, architecture placement and documentation custody remain separate A3 S04/S10 concerns. | Verify actual source availability and witness scope; do not revive old snapshots as current topology or erase the completed narrow witness. |
+| Crawlers and chaotic tails | Preserve bounded wandering, competing explanations and anomalies, not only pattern matching. A3 S06/S07 and the [reader-design candidate](../../../.dev/session/germline-C1-guide-to-controller/raw/reader-design/README.md) hold the candidate. | A named question with source/effect limits and a discriminator. Experiments do not establish general crawler reliability or helper savings. |
+| Crawler program option / feedback | Operator agreed crawlers are one possible germline program. myShell's G03/raw report is now received and [integrated](../../../.dev/session/germline-C1-guide-to-controller/raw/RETURN.oraculum.crawler-feedback.2026-11-03.md): useful real reconnaissance, full-context high-tier carriage, no measured economy. The [cleanup clearance](raw/CLEANUP-RELEASE.oraculum.2026-11-03.md) is historical preparation. | Use candidate 03 and the actual archive registry. Read full disposition/correction chains before classifying source state; future adoption and independent review remain separate. |
+| Documentation discovery | A [narrow office Houston-child discovery witness](../../../.dev/session/germline-C1-guide-to-controller/raw/RETURN.cartan.houston-doc-discovery.2026-10-29.md) exists. Broader main/Claude/home/compaction behavior, architecture placement and documentation custody remain separate A3 S04/S10 concerns. | Verify actual source availability and witness scope; do not revive old snapshots as current topology or erase the completed narrow witness. |
 | Continuity / therapy / receipts | Reflection was recorded, without a gavel; the candidate consumer triad is explicit: safe inheritance, required verification, invalidation. A3 S00 owns actual receiving-head uptake and S10 reuse disposition. | Inspect actual receiver receipts and recovery effort. A template or polished handoff does not prove successful uptake. |
 | Gavel presentation | Observed user preference: explain the decision, evidence, costs, benefits, consequences and alternatives; recommend a choice before asking for the gavel. | Apply when a consequential decision is genuinely owed. Give measured cost, a labelled estimate or unknown; do not invent monetary totals or turn routine work into permission requests. |
 
-Most obligations already have durable homes in [A3 CHECKLIST](../../../.dev/session/germline-A3-guide-to-controller/CHECKLIST.md).
+Most obligations already have durable homes in [A3 CHECKLIST](../../../.dev/session/germline-C1-guide-to-controller/CHECKLIST.md).
 This cache adds routes and reasons, not a second completion ledger. Newly finished work
 must not remain an apparent debt merely because this dated collection has not been reread.
 

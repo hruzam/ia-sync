@@ -32,6 +32,16 @@ For this identity, use the dedicated VIST manifest's exact `origin`→`readable`
 
 ## Resolve a historical address
 
+**Living work relocated, 2026-12-02:** `germline-A3-guide-to-controller` →
+[`germline-C1-guide-to-controller`](.dev/session/germline-C1-guide-to-controller/STATUS.md).
+Majkee reassigned the same unfinished design package to the C (controllers) line.
+For any old A3 full path, substitute that exact slug and retain the suffix. This is
+not retirement, result acceptance or a new execution release. No compatibility symlink
+was created; original raw evidence and hashes remain unchanged. The
+[relocation inventory](.dev/session/germline-C1-guide-to-controller/raw/RELOCATION.A3-C1.2026-12-02.json)
+records origin hashes; current position lives only in C1 STATUS. The old full identity
+remains reserved for this history, even if the A3 number is reused with another slug.
+
 The [source manifest](.dev/records/germline/2026-11-03/MANIFEST.json) maps each `origin` to its `readable` location, file hashes and compressed copy. Given an old `.dev/session/<original-full-slug>/<suffix>`, find the exact slug above or in the manifest and use `.dev/records/germline/2026-11-03/<original-full-slug>/<suffix>`. The suffix and original identity stay unchanged. Never resolve by number alone or substitute a newer session with the same number.
 
 For a relative link in a historical document, resolve it against that document's original location first, then apply the same mapping if it names a retired package. Links to still-live packages retain their live location. Frozen reports, dispatches, scores, fixtures and historical messages keep their original bytes; their old links may therefore need this lookup instead of being directly clickable. This registry grants no authority to replay an archived command or script.
@@ -51,8 +61,8 @@ To recover a cold copy, choose the exact full slug, verify its archive SHA-256 a
 - [Scars and attributed receipt lessons](.dev/observations/README.md): relevant material for reincarnation and long sequential work; preserve source, limits and invalidation conditions.
 - [A1 CACHE](.dev/session/germline-A1-vi-agents/CACHE.md): reusable agent-production experience.
 - [A2 projects](.dev/session/germline-A2-projects/RUNBOOK.md): continuing project preparation with the original lab setup as closed group 001.
-- [Whole-design understanding](_staging/codex/germline-whole-design.2026-10-29/CONTINUITY.md) and [CACHE](_staging/codex/germline-whole-design.2026-10-29/CACHE.md): attributed coordinator knowledge; A3 owns design state.
+- [Whole-design understanding](_staging/codex/germline-whole-design.2026-10-29/CONTINUITY.md) and [CACHE](_staging/codex/germline-whole-design.2026-10-29/CACHE.md): attributed coordinator knowledge; C1 (formerly A3) owns design state.
 - [Experiment evaluation](_staging/codex/germline-reader-experiments.2026-11-03/EVALUATION.md): A4/A5/A9 findings, corrections and acceptance limits.
 - [Crawler experience](.dev/session/germline-03-foundation-audit/raw/REPORT.myShell.crawler-experience.2026-11-03.md): historical survey, model/effort evidence and qualifications.
 
-G03, A3 and G09 retain their own obligations. G00's obsolete next action still needs owner disposition. G01 remains historical witness material and A0 broader intake. This registry is navigation and preservation information, not a second task queue or a GUIDE promotion.
+G03, C1 (formerly A3) and G09 retain their own obligations. G00's obsolete next action still needs owner disposition. G01 remains historical witness material and A0 broader intake. This registry is navigation and preservation information, not a second task queue or a GUIDE promotion.

@@ -7,8 +7,8 @@ Archivalia registry — retired identities, reusable evidence and recovery: [ARC
 
 - `monitor-01-integration` · gate: Majkee accepts monitor's agreed repository layout, shell integration and computer access after independent verification, with remaining limitations explicitly recorded. · `/home/hruzam/ia-sync/.dev/session/monitor-01-integration/STATUS.md`
 
-- `germline-A3-guide-to-controller` · gate: Majkee accepts the independently reviewed guide-to-program fold package, with every whole-design roadmap item accounted for, reading and continuity contracts demonstrated on paper, and explicit destinations and release conditions for documentation, agent routing and later implementation. ·
-  `/home/hruzam/ia-sync/.dev/session/germline-A3-guide-to-controller/STATUS.md`
+- `germline-C1-guide-to-controller` · gate: Majkee accepts the independently reviewed guide-to-program fold package, with every whole-design roadmap item accounted for, reading and continuity contracts demonstrated on paper, and explicit destinations and release conditions for documentation, agent routing and later implementation. ·
+  `/home/hruzam/ia-sync/.dev/session/germline-C1-guide-to-controller/STATUS.md`
 
 - `germline-A2-projects` · gate: Majkee accepts the selected project's bounded preparation and evidence, with its limits and outstanding obligations explicit. · `/home/hruzam/ia-sync/.dev/session/germline-A2-projects/STATUS.md`
 

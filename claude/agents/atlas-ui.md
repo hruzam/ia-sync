@@ -6,7 +6,7 @@ description: >
   + raw.settings primitives, confirms before writing. Writes global builds onto the surgical
   table (`~/ia-sync/claude/…`) — the cross-machine composer that `deploy.sh` spreads to both
   machines — never the live `~/.claude/` directly. Can spawn @Zenith for targeted harness doc lookups.
-model: claude-opus-4-8
+model: opus
 effort: high
 tools: Read, Grep, Glob, Write, Edit, Agent, Bash
 color: purple

@@ -66,6 +66,32 @@ convention instead.
 | launcher | `zsh/ai/claude.zsh` `_supervisor` + `zsh/ai/keyboard.zsh` alias `ai-supervisor` + `zsh/ai/keys.zsh` | `_metaterminal` / PARTITION 13 |
 | deploy | `deploy.sh` dry-run, then deploy | SYNC_DISCIPLINE.md |
 
+## Sitting roles and gates (Majkee, 2026-11-24)
+
+| role | who | owns |
+|---|---|---|
+| head · integrator · A1 STATUS pen (by explicit handover from Cartan) | @atlas-ui (Claude) | `germline/agents/supervisor/identity.md`, `binding.claude.md`, `claude/agents/supervisor.md`, zsh launcher |
+| countersignature · qualified opposer · Codex-half author | @Cartan (Codex) | `codex/agents/supervisor.toml`, `germline/agents/supervisor/binding.codex.md` (his turf — Claude seats point, never edit; HANDSHAKE "Ownership is by surface") |
+| gavel · git · deploy | Majkee (or a @Delta he releases) | commit, push, `deploy.sh` — atlas-ui never runs write-side git or deploy (its identity) |
+
+Exchange: each brief is a file in `raw/006-supervisor/exchange/`
+(`<from>-<to>.<shape>.<topic>.<YYYY-MM-DD>.md`). The pane poke only rings the bell. Shapes are
+from HANDSHAKE.md: RETURN for Codex-half authoring and CHALLENGE for opposition. A RETURN or
+CHALLENGE counts as delivered only when the reply file exists. Silence is not progress.
+(The relay room path in HANDSHAKE.md, `session/rellays-calude-codex/`, is stale. The live room is
+`.dev/session/rellays-claude-codex/`, and this group keeps its exchange bed-local by A1's raw/<group-id>/ rule.)
+
+Mandatory CHALLENGE gates. Cartan's reply file is required before each one passes:
+1. **End of P1:** disposition for constraints 4–5 (tunnel-codex.zsh, codex-harness "supervisor", metaterminal).
+2. **End of P3:** the authority contract (constraint 2). Majkee then accepts it before any
+   full-permission launcher exists.
+3. **P5:** cross-audit. Cartan audits the Claude half and atlas-ui audits the Codex half. Neither
+   half accepts itself.
+
+Entry correction owed at handover: A1 STATUS still says the 005 Oraculum changes are
+"uncommitted / office-local". That is stale. Office and home were verified at the same HEAD with
+clean trees on those paths on 2026-11-24.
+
 Scoped acceptance: Majkee accepts a supervisor seat with a reviewed cross-vendor authority
 contract, native Claude and Codex entries plus attachable launcher, dry-run-verified deploy and
 fresh-session witnesses on both runtimes (or named deferrals).
