@@ -23,6 +23,11 @@ Cross-boundary note: three hosts are now weekly publishers of the stale-cards ma
 reposoma `core` (was office-only by design); the weekly file is idempotent so the race is safe.
 Houston not escalated — operator's direct instruction.
 
+Follow-up (same day, Atlas): systemd user-linger for `hruzam` enabled on home and monitor
+(both were `Linger=no`); office was already lingering. Without linger the user manager — and
+thus the weekly timer — only runs during an active login; now all three fire unattended.
+Enabled via `loginctl enable-linger` (no sudo); office left as-is.
+
 ## HOME — 2026-12-02 · Oraculum · germline program loader (POINT 51)
 
 Majkee released one generic program loader through relay-X3-tests POINT 51, decision
