@@ -206,6 +206,27 @@ the operator-authorized peer rollout; the migration deliberately refuses blind d
 Receipts: `_staging/codex/instruction-hygiene.2026-12-02/RELEASE-80.md`, CHECKS-80.json,
 and home/office/monitor preview logs. Remote-data archival/deletion remains undecided.
 
+### POINT 83 — preserve Majkee's office rewrite in main
+
+Majkee decision 44 identifies office's unpublished `22dbf629de357b046f37fb1190e6ef243cb80da6`
+as his own multihost rewrite. Fetched that object read-only from office and merged it
+into home main with both histories retained (no rebase/cherry-pick). The one content
+conflict is resolved to his exact skill bytes: he already uses `.agents/skills`,
+retires `sync.sh`, and orders source-first work. No extra cc59dfd edits are needed.
+His three-host handling, receiver gates/marker checks, rollback guidance and reaffirmed
+review date remain. Both project skill validators and diff checks pass.
+
+Claude twin was checked and left unchanged: its native paths, retired-sync and
+source-first statements are already corrected. Its older consumed-marker handling
+and broad backup claim warrant a separate consistency pass; both twins also retain
+an office-only timer claim that predates the all-host timer change. POINT 83 says keep
+his other wording, so these adjacent issues are reported, not silently rewritten.
+
+After push, codex-rag receives the merged tip and POINT 81 office-only continuation;
+monitor already completed POINT 81. Office's Superset hook and timer stay. This seat
+makes no office live/checkout change. Receipt and exact queued line belong to
+relay-X3-tests `_bus/83.germline-lead.return.md`; queue acceptance is not execution proof.
+
 ## HOME — 2026-12-01 · Oraculum · pane-look global source import (POINT 49)
 
 Majkee authorized the relay-X3-tests head to hand pane-look to the germline engineer
