@@ -83,6 +83,18 @@ was surfaced, not used to authorize compression. Moving the existing three bias 
 adding a slash entry, and disposition of this unmanaged home file remain separate decisions.
 The expired November 12 host inbox RETURN was read as history and archived; no old task replayed.
 
+POINT 61 content addendum: Majkee supplied
+`~/reposoma/.majkee/projects/unikuklatrix_nablarva/05_WAY_OF_THINKING.md` and accepted
+the global wording, free of Nablarva-only assumptions. Populated the shared method:
+four questions and reusable research request; departures from established practice
+require reasons/evidence; standing lenses are context-dependent questions. The worked
+message-layer example and 01–03 references remain in the unchanged operator document.
+Stamp regenerated to `d781608a`. No existing Architecture Bias rules moved and no slash
+entry added. Static review and germline-only dry run pass; source document and live
+instruction/method hashes remain unchanged. No push/deploy or fresh-runtime proof.
+Evidence: matching `CHECKS.build-thinking-content.2026-12-02.json` and
+`PREVIEW.build-thinking-content.2026-12-02.txt` beside the earlier POINT 61 checks.
+
 ## HOME — 2026-12-01 · Oraculum · pane-look global source import (POINT 49)
 
 Majkee authorized the relay-X3-tests head to hand pane-look to the germline engineer
