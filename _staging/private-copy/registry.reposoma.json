@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "machines_file": "ia-sync/machines.json",
+  "hosts": {
+    "home": {
+      "ssh": "hruzam",
+      "project": "reposoma"
+    },
+    "office": {
+      "ssh": "office",
+      "project": "reposoma"
+    },
+    "monitor": {
+      "ssh": "hruzam-mntr",
+      "project": "reposoma"
+    }
+  },
+  "entries": [
+    {
+      "id": "majkee-vault",
+      "base": "project",
+      "path": ".majkee",
+      "approved_by": null,
+      "operator_only": true
+    }
+  ]
+}
