@@ -117,8 +117,14 @@ def _validate(registry):
                 raise Refused("REGISTRY") from None
             _need(len(_relative(children["requires"], "REGISTRY").parts) == 1, "REGISTRY")
         links = row.get("link_targets", [])
-        _need(isinstance(links, list) and all(isinstance(p, str) and p.startswith("/") and p.isprintable() and len(p) <= 4096 and ".." not in PurePosixPath(p).parts for p in links), "REGISTRY")
+        _need(isinstance(links, list) and all(_plain_absolute(p) and p.isprintable() and len(p) <= 4096 and ".." not in PurePosixPath(p).parts for p in links), "REGISTRY")
     return registry
+
+
+def _plain_absolute(value):
+    """An absolute path in its one canonical spelling. `//x` is refused: POSIX allows it as a second root, Linux
+    reads it as `/x`, and lexical checks would see another path (RETURN 102, F1). `/a//b`, `/a/./b` and `/a/b/` too."""
+    return isinstance(value, str) and value.startswith("/") and not value.startswith("//") and os.path.normpath(value) == value
 
 
 def _entry(registry, identifier):
@@ -154,7 +160,10 @@ def _deny(path, endpoint, lift=None):
     its root. A `.majkee` below the root, `.git`, `.hlm`, protected folders and credential names stay denied.
     Link targets are always checked without a lift.
     """
-    path = Path(os.path.normpath(str(path)))
+    path = os.path.normpath(str(path))
+    if path.startswith("//"):  # normpath keeps exactly two leading slashes; on Linux that is `/` (RETURN 102, F1)
+        path = "/" + path.lstrip("/")
+    path = Path(path)
     lifted = range(0)
     if lift is not None:
         base, root = (Path(os.path.normpath(str(p))) for p in lift)

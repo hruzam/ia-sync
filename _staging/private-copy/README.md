@@ -7,8 +7,12 @@ SSH. Git never carries them. Python 3, standard library only.
 **One engine, a registry per project.** The engine holds no project facts. Each project keeps one registry file (paths
 and approvals only) inside its own checkout, and every command names it with `--registry`.
 
-**Where it lives.** Built in `~/ia-sync/_staging/private-copy/` (deploy-inert, uncommitted). The engine's final home
-is pending the germline lead.
+**Where it lives.** `~/ia-sync/_staging/private-copy/`: committed to ia-sync, deploy-inert, not promoted. Promotion
+waits for the Codex audit (G7). The engine's final home is pending the germline lead.
+
+**What it is for.** Write-once cargo that agents copy, row by approved row. It never replaces a file, so it cannot carry
+folders that are edited. Those (the vaults `.majkee/` and `.hlm/`, decisionRag's notes) go by `rsync` from home:
+`/germline private-rsync` (Majkee, block 53).
 
 **Authority.** Every row ships unapproved. The first real copy of a row to another host needs Majkee's word for that
 row, that host and that direction.
@@ -59,8 +63,9 @@ Paths only, never contents. Registries may be public.
               "link_targets": ["/home/hruzam/relaytest-bin/codex"]}]}
 ```
 
-An operator-only row (the proposed reposoma row, in reposoma's own registry):
-`{"id": "majkee-vault", "base": "project", "path": ".majkee", "operator_only": true, "approved_by": null}`.
+An operator-only row looks like this (a syntax example; no such row exists):
+`{"id": "<id>", "base": "project", "path": "<folder>/.majkee", "operator_only": true, "approved_by": null}`.
+Reposoma's registry, `registry.reposoma.json`, has its hosts and no rows: its `majkee-vault` row was retired by block 53.
 
 - **`machines_file`**: `~/ia-sync/machines.json`, relative to the account home. Host names and Tailscale node ids
   come from there; the registry does not repeat them.
@@ -72,7 +77,10 @@ An operator-only row (the proposed reposoma row, in reposoma's own registry):
   - **`children`** (optional) copies only the child folders whose names match `pattern` and that hold the `requires`
     file. Nothing locks a folder for its whole life: choose quiet, finished ones.
   - **`link_targets`** (optional): a symlink inside the cargo travels as a link, unfollowed, only if its literal
-    target is listed here.
+    target is listed here. Each listed target is an absolute path in its one canonical spelling: no leading `//`,
+    no `//`, `/./` or trailing `/` inside, or the registry is refused. `//x` is the same folder as `/x` on Linux, but
+    a lexical check reads it as another path (Codex audit G7, F1). The deny check also reads a leading `//` as `/`,
+    at both ends.
   - **`operator_only`** (optional, `true`/`false`): only Majkee runs this row, from a terminal (see OPERATOR). A row
     whose `path` has a `.majkee` component must have `"operator_only": true`, or the registry is refused.
 
@@ -115,34 +123,12 @@ An `operator_only` row runs only from a terminal, with the row id typed by hand.
   module and calls `build_plan(operator_confirmed=True)` also skips it, and the other host then lifts the deny too.
   Keeping agents out of `.majkee` copies still rests on agent discipline. Do not describe this gate as more than that.
 
-### Before the first `.majkee` copy
+### The vaults do not travel by this tool
 
-**Steps 1–3 are done.** L22′ (nablarva `.dev/session/flag.md`; Majkee, 2026-12-02, decision blocks 34–37) opened
-`.majkee/` to the team and took it out of Git. Home holds the canonical copy: **edit it on home only.**
-
-1. **Gavel:** L22′, recorded in `flag.md`. It supersedes L22 for `.majkee/` and `.hlm/`.
-2. **Collect and back up:** every host's `.majkee/` was collected to home, home winning, and checked for loss
-   (POINT 67).
-3. **Untrack:** reposoma `85db401` (ignored, untracked). Office and monitor were checked, pulled, erased and refilled
-   from home's live vault (POINT 71, dev-cartan). The untrack-pull hazard is behind us.
-
-Still open before the first run (counts taken on home, 2026-12-02, before the HELP below was added; names not
-printed):
-
-4. **Modes.** 0 folders off `0700`; 1 file off `0600`/`0700`, so `MODE` until tightened: `chmod -R go-rwx .majkee`.
-   Every new file written under umask `022` is `0644`, so this recurs; the HELP tells Majkee to run it before each run.
-5. **File names and size.** 0 deny-list names below the root. 402 nodes (138 folders, 243 files, 21 links) and
-   8,153,599 file bytes: inside `LIMIT`.
-6. **Links.** All 21 links are relative and resolve to folders inside the vault. `link_targets` takes absolute
-   targets only, and a link target is checked without the lift, so a target inside `.majkee` is `DENIED`. The first
-   run therefore stops with `LINK`. Carrying them needs a code change (a relative link that resolves inside the row
-   root travels as a link), or Majkee removes them. His word; not built.
-7. **Engine and registry on the target.** The engine is uncommitted in `_staging/`, on home only (`TRANSPORT` on the
-   target). The registry must sit inside reposoma at one path, with the same content, on every host. That path is
-   not chosen (`REGISTRY`).
-8. **Approve the row** (`approved_by`) on his recorded word, in the registry on every host.
-
-Majkee's own help: `~/reposoma/.majkee/helpers/private-copy/HELP.md`. Pointer: `/guide private-copy`.
+Majkee chose `rsync` for `.majkee/` and `.hlm/` (block 53): they are edited on home, and this engine stops on every
+edited file (`CONFLICT`). Their 21 relative folder links (`LINK`) and new `0644` notes (`MODE`) were blockers here, and
+are moot there. The engine keeps its operator-only gate and its `.majkee` lift for a possible future row; no such row
+exists. Majkee's help: `~/reposoma/.majkee/helpers/private-copy/HELP.md`. Pointer: `/guide private-copy`.
 
 ## On the target
 

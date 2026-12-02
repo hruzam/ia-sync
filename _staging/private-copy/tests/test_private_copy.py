@@ -1066,5 +1066,64 @@ class MajkeeVault(Base):
                 self.assertRefused("DENIED", self.plan, reg, "guarded", operator_confirmed=True)
 
 
+# --- F1 (RETURN 102): a double-root link target `//…` must not slip past the deny list ------------------------------
+
+def no_validation():
+    """Simulate a registry check that let a bad target through, to prove each end's own deny check still holds."""
+    return mock.patch.object(pc, "_validate", side_effect=lambda reg: reg)
+
+
+class DoubleRoot(Base):
+    def setUp(self):
+        super().setUp()
+        put(self.src.home / "cargo" / "note.txt")
+        self.protected = self.src.home / ".codex"
+        mkdirs(self.protected)
+        self.double = "/" + str(self.protected)  # `//…`: on Linux the same folder as `/…`
+
+    def test_link_targets_must_be_spelled_canonically(self):
+        for target in (self.double, "/opt//tool", "/opt/./tool", "/opt/tool/"):
+            with self.subTest(target=target):
+                self.assertRefused("REGISTRY", pc._validate, registry(row(link_targets=[target])))
+        self.assertIs(type(pc._validate(registry(row(link_targets=["/opt/tool"])))), dict)
+
+    def test_a_double_root_link_to_a_protected_folder_is_refused_at_plan(self):
+        os.symlink(self.double, self.src.home / "cargo" / "pointer")
+        self.assertRefused("REGISTRY", self.plan, registry(row(link_targets=[self.double])))
+        self.assertRefused("LINK", self.plan, registry(row(link_targets=[str(self.protected)])))
+        self.assertFalse((self.dst.home / "cargo").exists())
+
+    def test_the_deny_check_reads_a_double_root_as_the_root_at_both_ends(self):
+        for end in (self.src, self.dst):
+            for folder in (".claude", ".codex", ".ssh", ".local/share/nablarva/sandbox-home"):
+                with self.subTest(end=end.logical, folder=folder):
+                    self.assertRefused("DENIED", pc._deny, Path("/" + str(end.home / folder)), end)
+                    self.assertRefused("DENIED", pc._deny, Path("/" + str(end.home / folder / "x")), end)
+
+    def test_with_the_registry_check_bypassed_the_sender_still_denies(self):
+        os.symlink(self.double, self.src.home / "cargo" / "pointer")
+        with no_validation():
+            self.assertRefused("DENIED", self.plan, registry(row(link_targets=[self.double])))
+
+    def test_with_the_registry_check_bypassed_the_receiver_still_denies_and_writes_nothing(self):
+        allowed = SANDBOX_LINKS[0]
+        os.symlink(allowed, self.src.home / "cargo" / "pointer")
+        plan = self.plan(registry(row(link_targets=[allowed])))
+        hostile = "/" + str(self.dst.home / ".codex")
+        mkdirs(self.dst.home / ".codex")
+        bad = registry(row(link_targets=[hostile]))
+        for node in plan["nodes"]:
+            if node["kind"] == "symlink":
+                node["target"] = hostile
+        plan["registry"] = pc._digest(pc._canonical(bad))
+        packet = pc.encode_transfer(plan, apply=True)
+        before = snapshot(self.dst.home)
+        self.assertRefused("REGISTRY", pc.receive_transfer, packet, bad, self.dst)
+        with no_validation():
+            self.assertRefused("DENIED", pc.receive_transfer, packet, bad, self.dst)
+        self.assertEqual(snapshot(self.dst.home), before)
+        self.assertFalse((self.dst.home / "cargo").exists())
+
+
 if __name__ == "__main__":
     unittest.main()

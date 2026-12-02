@@ -15,13 +15,5 @@
       "project": "reposoma"
     }
   },
-  "entries": [
-    {
-      "id": "majkee-vault",
-      "base": "project",
-      "path": ".majkee",
-      "approved_by": null,
-      "operator_only": true
-    }
-  ]
+  "entries": []
 }
