@@ -227,6 +227,47 @@ monitor already completed POINT 81. Office's Superset hook and timer stay. This 
 makes no office live/checkout change. Receipt and exact queued line belong to
 relay-X3-tests `_bus/83.germline-lead.return.md`; queue acceptance is not execution proof.
 
+### POINT 95 — private custody copies to office
+
+Majkee decision blocks 51–52 released three home-only Nablarva folders for a private
+office custody copy through a subagent. Astrobley copied the rescued-cache, continuity
+and session-window folders to the dated destinations named in POINT 95, with rsync
+dry runs first and no existing destination overwritten. Total: 84 payload files,
+187,383 bytes, plus three manifests; office checksum counts 60/17/7 OK, zero failures.
+Directories are 0700 and files 0600. Cartan independently verified checksums, complete
+inventories, hashes and permissions. Original home sources remain unchanged; manifests
+were generated outside them in private staging. No payload travels through Git.
+Private evidence: `~/.local/state/ia-sync/point95-x_d9s65r/`; aggregate custody return:
+`~/unikuklatrix/nablarva/.dev/session/relay-X3-tests/_bus/95.germline-lead.return.md`.
+This is a dated custody snapshot, not ongoing synchronization. No completion poke.
+
+### POINT 105 — private-rsync release and A11 custody
+
+Majkee blocks 51/53/54 released the reviewed rsync controller. Committed only that
+path as `328953c`, pushed plain, then Astrobley deployed germline-only on monitor,
+home and office: preview/deploy/selected loader all exit 0, controller stamp
+`f24c7b2e`, all 22 files match source. Review preserved failing exit codes through
+the counts pipeline and warned against aside reuse. Synthetic backup/link/space/
+permission/no-delete checks pass. Office and monitor aside folders are 0700.
+A11's two new office custody snapshots contain 26 payload files, 142,044 bytes;
+checksums 9/17 OK, zero failures, modes 0700/0600. Originals unchanged. Cartan
+independently checked custody and all three deployed loaders. Reposoma pointer
+guide alone committed/pushed as `49af7bd`. No private-copy engine promotion or
+real vault synchronization. Aggregate receipt: relay-X3-tests
+`_bus/105.germline-lead.return.md`; private evidence:
+`~/.local/state/ia-sync/point105-ukwg0qh0/`. This journal change is not in either
+path-only release commit. No completion poke.
+
+### POINT 109 — two dangling converter aliases retired on home
+
+Majkee blocks 53/56 released G8. Astrobley confirmed `~/.local/bin/ctr` and `tcr`
+were dangling symlinks, with no recreation route in deploy.sh or the inspected
+operational source. Saved their exact `ls -l` listing before unlinking only those
+two links: `~/.local/state/nablarva/g8-aliases-2026-12-02/listing.txt` (directory
+0700, file 0600). Cartan independently verified the listing hash and both paths'
+absence. Undo is recreation from the private listing/metadata. No deploy, peer
+change or commit. Receipt: relay-X3-tests `_bus/109.germline-lead.return.md`.
+
 ## HOME — 2026-12-01 · Oraculum · pane-look global source import (POINT 49)
 
 Majkee authorized the relay-X3-tests head to hand pane-look to the germline engineer
