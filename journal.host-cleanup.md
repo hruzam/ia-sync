@@ -10,6 +10,19 @@
 
 ---
 
+## HOME — 2026-12-02 · Atlas · harness.timer enabled on home + monitor (SCHEDULED_ENABLE_HOSTS)
+
+At Majkee's direction, changed `deploy.sh` `SCHEDULED_ENABLE_HOSTS` from `"office"` to
+`"office home monitor"` (commit 9e21587). Deploy on home created the harness mail clone
+(`~/.local/share/harness/reposoma-mail`, 205f8be) and enabled the weekly `harness.timer`
+(next Mon 09:07). Verify-real-trigger (0009 L5): `harness.service` fired, exit 0, found this
+week's stale-cards mail (W49) already on origin/core → nothing written, no push — the
+idempotent guard is confirmed. Monitor enables on its next `deploy.sh --zsh-only` (units +
+clone + enable run inside `deploy_zsh`; full `deploy.sh` stays excluded per the monitor guide).
+Cross-boundary note: three hosts are now weekly publishers of the stale-cards mail into
+reposoma `core` (was office-only by design); the weekly file is idempotent so the race is safe.
+Houston not escalated — operator's direct instruction.
+
 ## HOME — 2026-12-02 · Oraculum · germline program loader (POINT 51)
 
 Majkee released one generic program loader through relay-X3-tests POINT 51, decision
@@ -30,6 +43,17 @@ Parked Part B is linked from the whole-design CACHE to
 build the outbound-link/contract-backlink checker only after test-places page promotion
 and a new POINT; trace-refs overlap is recorded, Houston cards untouched.
 This commit also preserves this seat's previously local POINT 49 deployment receipt below.
+
+
+Continuity addendum, Cartan, 2026-12-02: at Majkee's direction moved the same unfinished
+A3 design package to `.dev/session/germline-C1-guide-to-controller/`. All sixteen
+original files are accounted for; historical raw evidence is unchanged. Repaired live
+routes and the existing cold-start card, recorded the old identity in ARCHIVE.md, and
+retained all eleven open scopes. Local ia-sync Houston's consult returned `stretches`:
+reconcile G02 accepted planning with the bounded POINT 49/51 releases before general
+adoption. Intake and provenance: C1 `raw/RECONCILIATION.program-releases.2026-12-02.md`
+and `raw/RELOCATION.A3-C1.2026-12-02.json`. This relocation is local and uncommitted;
+no new source/runtime change, commit, push or deployment accompanies it.
 
 ## HOME — 2026-12-01 · Oraculum · pane-look global source import (POINT 49)
 
