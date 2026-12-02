@@ -95,6 +95,15 @@ instruction/method hashes remain unchanged. No push/deploy or fresh-runtime proo
 Evidence: matching `CHECKS.build-thinking-content.2026-12-02.json` and
 `PREVIEW.build-thinking-content.2026-12-02.txt` beside the earlier POINT 61 checks.
 
+Release addendum, 04:54 CET: Majkee authorized push and home deployment through a Luna
+subagent. Pulled/current, then pushed 618ec58 and 07127c1; remote main confirmed 07127c1.
+Germline-only and Codex-only deploys succeeded; Claude CLAUDE.md deployed using the
+unchanged backup_live/copy_file helpers after a scoped preview. Full deploy was avoided
+because it would change an unrelated live Claude model setting; that setting is preserved.
+Parent verified all three installed files match source (0644), stamp d781608a and marker
+07127c1. Home-root AGENTS and existing inbox/archive state are preserved. No other host
+or fresh-reader trial. Durable receipt: whole-design raw/RELEASE.build-thinking.2026-12-02.md.
+
 ## HOME — 2026-12-01 · Oraculum · pane-look global source import (POINT 49)
 
 Majkee authorized the relay-X3-tests head to hand pane-look to the germline engineer
