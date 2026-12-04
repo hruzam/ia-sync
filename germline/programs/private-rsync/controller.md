@@ -1,7 +1,7 @@
 ---
 name: private-rsync
 description: "Copy an edited private, Git-ignored folder from home to office or monitor with rsync: dry run first, home wins, old copies kept aside, nothing deleted."
-stamp: f24c7b2e
+stamp: 5da9aa3f
 ---
 
 # private-rsync — an edited private folder, from home to one host
@@ -17,7 +17,7 @@ Source: `~/ia-sync/germline/programs/private-rsync/`. Deployed: `~/.germline/pro
 Origin: Majkee, relay-X3-tests decision block 53 ("yes rsync": A1 = A5), 2026-12-02. Tested in POINT 101.
 
 **When, and when not.**
-- **Use it for folders that are edited:** the vaults `.majkee/` and `.hlm/`, and decisionRag's `.dev/_experiences/`
+- **Use it for folders that are edited:** the vault `.majkee/`, and decisionRag's `.dev/_experiences/`
   and game-bed `raw/`.
 - **Not for write-once cargo that agents copy under an approved registry:** that is the private-copy engine
   (`~/ia-sync/_staging/private-copy/`, not promoted). It refuses to replace a file, so it cannot carry edits.
@@ -37,7 +37,6 @@ Origin: Majkee, relay-X3-tests decision block 53 ("yes rsync": A1 = A5), 2026-12
 | Folder | `SRC` on home | `DST`, relative to the target's home | `LABEL` |
 |---|---|---|---|
 | `.majkee` | `~/reposoma/.majkee/` | `reposoma/.majkee/` | `majkee` |
-| `.hlm` | `~/unikuklatrix/nablarva/.hlm/` | `unikuklatrix/nablarva/.hlm/` | `hlm` |
 | experiences | `~/unikuklatrix/nablarva/.dev/_experiences/` | `unikuklatrix/nablarva/.dev/_experiences/` | `experiences` |
 | game raw | `~/unikuklatrix/nablarva/.dev/session/preference-prediction-X0-first-game/raw/` | the same, without `~/` | `game-raw` |
 
