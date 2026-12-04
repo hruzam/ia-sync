@@ -10,6 +10,10 @@
 #   exit 0 = allow · exit 2 + stderr = deny (stderr is shown to the agent).
 # Economy fence, NOT a security boundary — it stops the habit, not a determined adversary.
 # Fails closed: unparseable input or missing jq = deny.
+# Carrier communication exception (POINT 123): only the standalone command
+# codex queue --thread <id-or-name> --message <one single- or double-quoted argument>.
+# Double-quoted values are literal (escape $). Other codex shapes, extra arguments,
+# redirects and compound commands remain denied.
 #
 # Origin: CS.oraculum-bash-whitelist-hook.2026-10-07 · built by atlas-ui 2026-10-08.
 # Pattern note: ~/ia-sync/claude/hooks/README.md (adopt by pointer, do not copy the list).
@@ -118,6 +122,16 @@ for seg in "${SEGS[@]}"; do
   fi
 
   case "$cmd" in
+    codex)
+      # Check the ORIGINAL text: masking has discarded quoting and redirect structure.
+      # No eval or execution. Double-quoted values must be literal (escape $), so
+      # "$@" / array expansion cannot turn one quoted word into several arguments.
+      thread_word='[[:alnum:]_][[:alnum:]_.:@/-]*'
+      thread_single="'[^']+'"; thread_double='"([^"\\$`]|\\.)+"'
+      message_single="'[^']*'"; message_double='"([^"\\$`]|\\.)*"'
+      queue_shape="^[[:blank:]]*codex[[:blank:]]+queue[[:blank:]]+--thread[[:blank:]]+($thread_word|$thread_single|$thread_double)[[:blank:]]+--message[[:blank:]]+($message_single|$message_double)[[:blank:]]*$"
+      [[ $CMD =~ $queue_shape ]] || deny 'codex: only codex queue --thread <id-or-name> --message <one quoted literal argument>; no extra arguments, expansions, redirects or compound commands'
+      ;;
     git)
       a=1
       while :; do

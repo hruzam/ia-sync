@@ -45,7 +45,7 @@ User-level seats (`~/.claude/agents/`) are unaffected. Probe evidence: CS card
 
 | script | seat | purpose |
 |---|---|---|
-| `oraculum-bash-whitelist.sh` | oraculum | bookkeeping-only Bash (git · inspect · hashes · tunnel helper) |
+| `oraculum-bash-whitelist.sh` | oraculum | bookkeeping Bash (git · inspect · hashes · tunnel helper), plus standalone `codex queue --thread <id-or-name> --message <one quoted argument>` only (literal values; escape `$` in double quotes); no extra arguments or redirects |
 | `guard-destructive.sh` | houston (moot — no Bash tool) | deny-list: `rm -rf /…` (any absolute path) · `DROP TABLE` · `mkfs` · `dd of=/dev` · forced artisan migrations |
 
 `guard-destructive.sh` folded from live 2026-10-08 with its input read fixed (it read a never-set env
