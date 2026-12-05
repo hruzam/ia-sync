@@ -130,7 +130,7 @@ class Look(unittest.TestCase):
         pane = self.start("tick")
         result = self.look(pane)
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertIn("settled: NO (screen changed within 1 s)", result.stdout.splitlines())
+        self.assertIn("settled: NO (screen or caret changed within 1 s)", result.stdout.splitlines())
 
     def test_a_missing_pane_exits_non_zero_with_one_line(self):
         pane = self.start()

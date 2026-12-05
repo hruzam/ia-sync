@@ -1,7 +1,7 @@
 ---
 name: pane-look
 description: "Read one tmux pane by position before an authorized send; report identity, caret and screen stability without typing."
-stamp: 3b4ef2ab
+stamp: f1ce0c5b
 ---
 
 # pane-look — look first, by position, read only
@@ -37,13 +37,21 @@ it never authorizes typing.** The seat decides by the checklist, and owns what i
 1. `looked <UTC time>`.
 2. The identity line: window name, pane id, program, `dead`, `in_mode`, caret `x`/`y`, height. Check it against the
    roster (checklist rows 1–2): the window and id you mean, the program `claude` or `codex`, and `in_mode=0`.
-3. **Settled.** `settled: yes` means two reads 1 s apart were equal (row 7). `settled: NO` means the screen moved:
+3. **Settled.** `settled: yes` means two screen reads 1 s apart and their caret/mode/width observations were equal (row 7). `settled: NO` means the screen moved:
    the seat is busy or still drawing, so type nothing.
 4. **The input row**, marked `>` at `cursor_y`, with the rows around it. Its bytes are made visible by `cat -v`, where
    `^[[2m` is dim. The input row is the caret's row, never a `❯` or `›` seen elsewhere on screen (rule zero).
    - **Empty** means nothing after the prompt, or only dim text, with the caret right after the prompt (Claude: x=2).
    - **A dialog** shows `❯ 1.` rows. A line typed there answers the dialog.
-5. The plain text of the input row.
+5. The plain text of that same captured row, then a bounded classification:
+   - `input row: empty after prompt — check surrounding rows`;
+   - `input row: suggestion only (dim) — treat as empty`: prompt at column zero, caret x=0–2,
+     all visible tail text faint (SGR 2), no unknown style, and stable screen/caret outside copy mode;
+   - `input row: text present or uncertain — do not treat as empty`: all other cases, including
+     non-dim text with the caret moved to the start, mixed styling, numbered dialog-like rows, and a full-width row.
+   This classification is only a row observation. Confirm the input layout, wrapped rows and absence
+   of a dialog with the checklist before treating a dim row as a suggestion. An identically styled
+   draft at the start is indistinguishable; a dim row alone never authorizes sending.
 
 **What it does not judge** (the seat does, by the checklist):
 - busy or idle beyond "settled" (row 6);
@@ -63,8 +71,19 @@ Tests additionally require Python 3 and a writable temporary directory with a sh
 The test runner resolves tmux through PATH and uses Python's temporary-directory selection (`TMPDIR` supported).
 The synthetic prompt tests do not establish current Claude/Codex UI compatibility on every host/version.
 
-**Tests** (7, on a private server, about 5 s), from the repo root:
+**Tests** (baseline suite on a private server), from the repo root:
 
 ```sh
 PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s germline/programs/pane-look/tests
 ```
+
+The suggestion regression suite uses an explicitly supplied **existing test server** socket, owns only
+its uniquely named synthetic session, and never starts a real CLI. Under the wake-X0 POINT 07 release:
+
+```sh
+PANE_LOOK_TEST_SOCKET=/tmp/tmux-1000/sandbox-server PYTHONDONTWRITEBYTECODE=1 \
+  python3 -m unittest discover -s germline/programs/pane-look/tests -p test_suggestions.py
+```
+
+A native input-buffer/suggestion signal, wrap-aware classification and stronger snapshot consistency
+are deferred to a later coder task (wake-X0 POINT 07). No other delivery program is changed here.

@@ -1,6 +1,6 @@
 # Look first — before one authorized line into a living agent pane
 
-stamp: 75cf1269
+stamp: 51df8c77
 
 Origin: Nablarva relay-X3-tests, `raw/look-first.checklist.2026-11-29.md`, compiled by
 Flight from two POINT 09 returns and Majkee's caret check. One contributing reader
@@ -29,6 +29,9 @@ A pane can show a picture of another pane, or its own earlier state, in a transc
   Exit 0 means a report was produced, not clearance to act.
 - The originating checklist did not witness live dialog/copy-mode/suggestion cases.
   Preserve that evidence limit. Synthetic tests exercise the reader, not all vendor UIs.
+- The script's `suggestion only (dim)` label supplies two signals, not clearance: confirm the layout,
+  wrapped rows and absence of a dialog yourself. Unsupported styling or non-dim text at a start-position
+  caret stays uncertain. A full-width row is conservatively uncertain.
 - Dim styling can conceal a draft; footer text and layout can change by version or mode.
   If identity, emptiness, idle state or the layout is ambiguous, stop.
 - Self-set pane titles and labels are not native session identifiers. Establish identity
