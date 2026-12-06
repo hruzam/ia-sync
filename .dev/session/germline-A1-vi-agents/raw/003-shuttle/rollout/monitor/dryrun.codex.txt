@@ -1,0 +1,30 @@
+=== ia-sync deploy started at Sun Dec  6 09:04:48 CET 2026 ===
+Machine: monitor
+*** DRY RUN — nothing will be written ***
+Instruction check (read-only; physical lines, default discovery estimate)
+WARN over budget: codex [live] /home/hruzam/ia-sync: 313/200 lines; /home/hruzam/.codex/AGENTS.md=117 + /home/hruzam/ia-sync/AGENTS.md=196
+WARN over budget: codex [source-global preview] /home/hruzam/ia-sync: 313/200 lines; /home/hruzam/ia-sync/codex/AGENTS.md=117 + /home/hruzam/ia-sync/AGENTS.md=196
+WARN over budget: claude [live] /home/hruzam/ia-sync: 232/200 lines; /home/hruzam/.claude/CLAUDE.md=35 + /home/hruzam/ia-sync/CLAUDE.md=1 + /home/hruzam/ia-sync/AGENTS.md=196
+COUNT: codex [live] /home/hruzam/reposoma: 179/200 lines; /home/hruzam/.codex/AGENTS.md=117 + /home/hruzam/reposoma/AGENTS.md=62
+COUNT: codex [source-global preview] /home/hruzam/reposoma: 179/200 lines; /home/hruzam/ia-sync/codex/AGENTS.md=117 + /home/hruzam/reposoma/AGENTS.md=62
+COUNT: claude [live] /home/hruzam/reposoma: 98/200 lines; /home/hruzam/.claude/CLAUDE.md=35 + /home/hruzam/reposoma/CLAUDE.md=1 + /home/hruzam/reposoma/AGENTS.md=62
+COUNT: codex [live] /home/hruzam/unikuklatrix/nablarva: 200/200 lines; /home/hruzam/.codex/AGENTS.md=117 + /home/hruzam/unikuklatrix/nablarva/AGENTS.md=83
+COUNT: codex [source-global preview] /home/hruzam/unikuklatrix/nablarva: 200/200 lines; /home/hruzam/ia-sync/codex/AGENTS.md=117 + /home/hruzam/unikuklatrix/nablarva/AGENTS.md=83
+COUNT: claude [live] /home/hruzam/unikuklatrix/nablarva: 118/200 lines; /home/hruzam/.claude/CLAUDE.md=35 + /home/hruzam/unikuklatrix/nablarva/AGENTS.md=83
+Limits: no config/custom-mode, rule/agent/skill, inline-import or live-context proof; non-instruction imports are flagged, not read. No automatic repair.
+Scope: Codex portable surface only
+
+→ ~/.codex + ~/.agents/skills
+  [dry] UPDATE  Codex AGENTS.md (backup would be taken)
+  [dry] same    Codex profile houston.config.toml
+  [dry] same    Codex profile oraculum.config.toml
+  Codex agents/ [dry] would deploy (itemised above)
+.d..t...... codex-harness/references/
+>f.st...... codex-harness/references/cross-runtime-roles.md
+.d..t...... medusa/
+>f.st...... medusa/SKILL.md
+.d..t...... octopus/
+>f.st...... octopus/SKILL.md
+  Codex skills/ [dry] would deploy (itemised above)
+
+=== Codex deploy complete ===

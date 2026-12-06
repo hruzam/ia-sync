@@ -1,0 +1,34 @@
+# Normalized terminal transcript: CRLF to LF, ANSI color and trailing blanks removed.
+# Original SHA256: 1c70b063832265c36fa46881960f246bdcfeeb03f2ea00b124becec3d93c9de0
+# Raw host-local custody on home: /home/hruzam/.local/state/ia-sync/flight-rollout-integration-20261206/shell/home.ROOT.shell-tty.raw.txt
+
+Script started on 2026-12-06 09:18:21+01:00 [COMMAND="env -u MACHINE_NAME TERM=xterm-256color zsh -ic 'print -r -- "$MACHINE_NAME"; whence fo rb-board'" <not executed on terminal>]
+gemini-line PARKED 2026-07-24 — see reposoma maintenance/codex-line/ (override: GEMINI_LINE_FORCE=1)
+rest='offline, last seen 49d ago'
+rest='active; direct 192.168.0.53:41641, tx 114440 rx 148248'
+rest='idle, tx 384928 rx 736104'
+  ts 100.110.27.60     4/4 peers online  — ts-ls for details
+REMINDERS
+  - finde where living these:
+  ```bash
+  imst
+  php8 -d memory_limit=512M artisan migrate:status --pending
+  ```
+ACTUALITIES
+
+  **ia-sync**
+  - tunnel codex untight (home)
+  - stenographing ***= throught all sessions =*** (office/home workflow)
+    open: ` nano /home/hruzam/reposoma/raw.vendor-neutral-agents/ptyra/skill.stenograph.md`
+  - build framework PTY-ZELLIJ-TMUX (office)
+  - answear on web building questions (hard-architecture->nabla, soft-tailor->houston)
+
+BASE COMMANDS
+  alt+k or palette-help — show the command palette
+[SUBSTRATES] Loaded. Available functions:
+[switcher] Loaded. Commands: fo, im, psd, ltp, lrv, sess, project_help
+home
+fo
+_rb_board
+
+Script done on 2026-12-06 09:18:21+01:00 [COMMAND_EXIT_CODE="0"]

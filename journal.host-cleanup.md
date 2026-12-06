@@ -10,6 +10,40 @@
 
 ---
 
+## HOME — 2026-12-06 · Cartan/Atlas · shared Flight and three-host Octopus rollout
+
+Majkee released one shared germline Flight head for Claude and Codex (Cartan as Codex
+resident), common plan/work cards and native readers. Octopus is the sole plan name
+on both vendors; Medusa is the work name. No extra profile, global agent or daemon.
+Source commits2f4ca4a/d7b36ed/13708a0, naming80b2f6b and transportb08d995 are published.
+Caller patches published in reposoma2448a07 and Nablarva61a964f; prior foreign work
+remains with its owner. Earlier failures and exact fixture limits remain in RESULT.
+
+Monitor→home→office rollout is verified: all42 installed hashes match the15-path source
+manifest (14 targets per host, README source-only). Monitor/office ran germline-only,
+Codex-only and five exact Claude/help copies with per-run tar backups; home already
+matched and was reverified. Fresh Claude skill/command registries list Octopus/Medusa
+and omit Runbook. Actual Codex source/card reads and tty shells pass. Full plan/work
+and independent-child/parser qualification remains at the documented home revisions;
+no TUI/long-session/performance equivalence is inferred. No credentials transferred.
+
+Old active ~/.claude/skills/runbook is archived outside discovery on all three, with
+matching before-hashes. Monitor/office state dirs are flight-rollout-20261206T080402Z
+and flight-rollout-20261206T082104Z (office B-20261206T082932Z); home naming custody is
+octopus-naming-20261206T071130Z, under each host’s ~/.local/state/ia-sync/. Unrelated
+settings/auth/config, live-only skills, shell/services/timers and other owners’ work
+were preserved; only Codex’s own monitor token refresh occurred. Tailnet shell mail
+and office registry/zram mail remain outside this task.
+
+Observed outside this rollout: home/office fresh tty startup prints rest= lines.
+D tailscale.zsh:87 redeclares local rest inside the loop; this is a tailnet-owner
+follow-up, recorded without changing the shell or assigning a cause to this rollout.
+
+Evidence: .dev/session/germline-A1-vi-agents/raw/003-shuttle/rollout/RESULT.md.
+Final receipt publication uses a clean worktree; older uncommitted journal entries
+remain physically present and unstaged. Home main stays at reviewed sourceC rather
+than clearing another owner’s dirty journal to pull unrelated concurrent commits.
+
 ## OFFICE — 2026-12-06 · Claude · tailnet outage: node-key expiry on office + home
 
 Symptom: `tso` from office reached no peer; home could not reach office. Admin console

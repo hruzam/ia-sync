@@ -1,0 +1,15 @@
+{
+  "issued_utc": "2026-12-06T08:02:09.588262+00:00",
+  "host": "monitor",
+  "hostname": "hruzam-mntr",
+  "node_id": "n7msXDoqQ621CNTRL",
+  "source_commit": "b08d9957879dfc84c3908c6c3e3ee440a211631a",
+  "expected_pre_head": "0b9297f5b11ec77c478865153c6be3a0cbdb97d0",
+  "deploy_script_sha256": "add228e025caceb5c2eb95e9ea55217752945e68a5d8f3dfc1df60a06eaae57a",
+  "reposoma_tip": "2448a079fcd7d34359690783205ddcc767cbb597",
+  "nablarva_tip": "61a964fca5006d0ebce124f508e99e389b29f697",
+  "released_stage": "A: identity/snapshot, ff pulls, scoped/full dry-runs and trace map only",
+  "live_deploy_released": false,
+  "authority": "rollout/AUTHORITY.md",
+  "scope": "rollout/SCOPE.md"
+}

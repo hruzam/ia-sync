@@ -1,0 +1,70 @@
+# B.after office — 2026-12-06T08:30:04Z — target  live_sha256|ABSENT  mode type size  source_sha256(HEAD worktree)  equals_source
+/home/hruzam/.germline/agents/flight/binding.claude.md  bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6  644 regular file 3371  bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6  yes
+/home/hruzam/.germline/agents/flight/binding.codex.md  83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5  644 regular file 4348  83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5  yes
+/home/hruzam/.germline/agents/flight/identity.md  cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237  644 regular file 4866  cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237  yes
+/home/hruzam/.germline/agents/flight/cards/plan.md  5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715  644 regular file 4537  5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715  yes
+/home/hruzam/.germline/agents/flight/cards/work.md  8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567  644 regular file 4607  8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567  yes
+/home/hruzam/.germline/programs/pane-look/checklist.md  c9c86cdbc25924527ab3cdd0b2cb0672c487b7cfb7cb795f61971f3ad56ba13a  644 regular file 4162  c9c86cdbc25924527ab3cdd0b2cb0672c487b7cfb7cb795f61971f3ad56ba13a  yes
+/home/hruzam/.germline/programs/pane-look/controller.md  88b4eecf02e803f0df1b4bc1ca39015a71f36dfaa79712d6a6795a9e9c969be6  644 regular file 5429  88b4eecf02e803f0df1b4bc1ca39015a71f36dfaa79712d6a6795a9e9c969be6  yes
+/home/hruzam/.germline/programs/pane-look/scripts/look.sh  16853fa6d388c4f675b6885d590e1d85c4fe591d0620f3e0bafc3e03a3ced69c  755 regular file 4508  16853fa6d388c4f675b6885d590e1d85c4fe591d0620f3e0bafc3e03a3ced69c  yes
+/home/hruzam/.germline/programs/pane-look/tests/test_look.py  0f9f6d7d4cd110a5aa4b151079f486b3593a2349eff001c56424f7be8baebabc  644 regular file 8929  0f9f6d7d4cd110a5aa4b151079f486b3593a2349eff001c56424f7be8baebabc  yes
+/home/hruzam/.germline/programs/pane-look/tests/test_suggestions.py  2ad2bb9fbc4c421f238049a2b02f87c42df6ea0d182a02cc111ba70b3eebf332  644 regular file 4596  2ad2bb9fbc4c421f238049a2b02f87c42df6ea0d182a02cc111ba70b3eebf332  yes
+/home/hruzam/.codex/AGENTS.md  46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3  644 regular file 7491  46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3  yes
+/home/hruzam/.codex/houston.config.toml  15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49  644 regular file 2544  15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49  yes
+/home/hruzam/.codex/oraculum.config.toml  ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d  600 regular file 2370  ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d  yes
+/home/hruzam/.agents/skills/codex-harness/references/cross-runtime-roles.md  1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43  644 regular file 4854  1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43  yes
+/home/hruzam/.agents/skills/medusa/SKILL.md  251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835  644 regular file 726  251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835  yes
+/home/hruzam/.agents/skills/octopus/SKILL.md  c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341  644 regular file 710  c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341  yes
+/home/hruzam/.claude/agents/flight.md  200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f  644 regular file 3320  200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f  yes
+/home/hruzam/.claude/skills/octopus/SKILL.md  7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67  644 regular file 1170  7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67  yes
+/home/hruzam/.claude/skills/medusa/SKILL.md  f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6  644 regular file 1001  f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6  yes
+/home/hruzam/.claude/skills/track-run/SKILL.md  b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358  644 regular file 4352  b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358  yes
+/home/hruzam/.config/zsh/session/help/ovitmugen/HELP.md  b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f  644 regular file 4991  b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f  yes
+/home/hruzam/.claude/skills/runbook/SKILL.md  7425ab0cadc0d925db41058cf6f5542451ac69a52b872c980fd1661f19d57a48  644 regular file 6679  NOSRC  no
+## bak-2026-12-06 + marker (sha256 size mode mtime)
+/home/hruzam/.codex/AGENTS.md.bak-2026-12-06 2a750d044155172461679e707786422b17c3287f9728258d20dffd7abdba95bc 7509 644 mtime=2026-12-06 08:06:16.038586308 +0100
+/home/hruzam/.codex/houston.config.toml.bak-2026-12-06 15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49 2544 644 mtime=2026-12-06 08:06:16.052342247 +0100
+/home/hruzam/.codex/oraculum.config.toml.bak-2026-12-06 ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d 2370 600 mtime=2026-12-06 08:06:16.064736295 +0100
+/home/hruzam/.local/state/ia-sync/germline.deployed f58a1410e0d4ca79294ec5d38e9e2b92615f7d36d2fd5592fb8d9ac8d5d81f0c 71 644 mtime=2026-12-06 09:29:39.091052136 +0100
+marker: deployed 2026-12-06T09:29:39+01:00 from /home/hruzam/ia-sync (78ac7ac)
+## new .bak files dated today other than -2026-12-06: 0
+## protected (sha256 size mode mtime)
+/home/hruzam/.claude/settings.json 5e05ff2763f13f2d73684961476cceed1d68baeb9cd80dc612386d4873aee1a4 1892 -rw-r--r-- mtime=2026-12-06 08:16:46.480998054 +0100
+/home/hruzam/.claude/.credentials.json 12b8625a7d38efe48e4e1bdf84b6e4e9510277e0aebf11a8991dc38b375fcf3e 9125 -rw------- mtime=2026-12-06 08:06:17.736442826 +0100
+/home/hruzam/.codex/auth.json 524fbc1383ab7a8cc1fb912d0c133a3e8e81769c658c64e14c1fee5e03df7a55 4120 -rw------- mtime=2026-12-02 14:35:13.480522073 +0100
+/home/hruzam/.codex/config.toml d1aa3a17d079f7e45463b2867e5a192084e550fd422672ea4b50eb2921ee1020 2029 -rw------- mtime=2026-11-21 11:13:01.563020279 +0100
+/home/hruzam/.gemini/settings.json 8676dcc94a48d2b07f9eacae91e848477243cc0120790fac1d07dfd06a64e8ce 226 -rw-r--r-- mtime=2026-08-20 23:38:21.673237967 +0200
+## dir modes
+755 directory /home/hruzam/.germline/agents/flight
+755 directory /home/hruzam/.germline/agents/flight/cards
+700 directory /home/hruzam/.claude/skills/octopus
+700 directory /home/hruzam/.claude/skills/medusa
+755 directory /home/hruzam/.claude/skills/runbook
+## tar diff vs live (changed members)
+home/hruzam/.agents/skills/codex-harness/references/cross-runtime-roles.md: Mod time differs
+home/hruzam/.agents/skills/codex-harness/references/cross-runtime-roles.md: Size differs
+home/hruzam/.agents/skills/medusa/SKILL.md: Mod time differs
+home/hruzam/.agents/skills/medusa/SKILL.md: Size differs
+home/hruzam/.agents/skills/octopus/SKILL.md: Mod time differs
+home/hruzam/.agents/skills/octopus/SKILL.md: Size differs
+home/hruzam/.claude/agents/flight.md: Mod time differs
+home/hruzam/.claude/agents/flight.md: Size differs
+home/hruzam/.claude/skills/track-run/SKILL.md: Contents differ
+home/hruzam/.claude/skills/track-run/SKILL.md: Mod time differs
+home/hruzam/.codex/AGENTS.md: Mod time differs
+home/hruzam/.codex/AGENTS.md: Size differs
+home/hruzam/.codex/houston.config.toml: Mod time differs
+home/hruzam/.codex/oraculum.config.toml: Mod time differs
+home/hruzam/.config/zsh/session/help/ovitmugen/HELP.md: Contents differ
+home/hruzam/.config/zsh/session/help/ovitmugen/HELP.md: Mod time differs
+home/hruzam/.local/state/ia-sync/germline.deployed: Contents differ
+home/hruzam/.local/state/ia-sync/germline.deployed: Mod time differs
+## new files under backed-up trees not in tar
+home/hruzam/.germline/agents/flight
+home/hruzam/.germline/agents/flight/binding.claude.md
+home/hruzam/.germline/agents/flight/binding.codex.md
+home/hruzam/.germline/agents/flight/cards
+home/hruzam/.germline/agents/flight/cards/plan.md
+home/hruzam/.germline/agents/flight/cards/work.md
+home/hruzam/.germline/agents/flight/identity.md
+# end 2026-12-06T08:30:04Z

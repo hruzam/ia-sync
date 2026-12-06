@@ -114,3 +114,20 @@ Cycle22 pointer remained unsubmitted across the accidental operator interruption
 - Home default tmux, Atlas %102. Idle settled empty composer at07:05:20Z. One literal pointer, exact wrapped read-back at07:05:46Z, one Enter at07:05:56Z; active spinner/input cleared at07:05:57Z.
 - Pointer: `Read /home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/_bus/28.cartan-harness.point.md`
 - Operator had to step in: no. Cycle27 used the existing codex-rag native thread.
+
+## p30–p32 rollout delivery
+
+- p30 Atlas %102: idle empty look07:33:06Z; exact wrapped read-back07:33:29Z; one Enter about07:33:40Z, active receipt07:33:41Z. Pointer `_bus/30.cartan-harness.point.md`.
+- p31 Atlas %102: idle dim suggestion-only look07:43:12Z; exact wrapped read-back07:43:57Z; one Enter about07:44:09Z, active receipt07:44:10Z. Pointer `_bus/31.cartan-harness.point.md`.
+- p32 Atlas %102: idle settled empty look08:02:13Z; exact wrapped read-back08:02:24Z; one Enter before08:02:38Z, input cleared/active receipt08:02:38Z. Pointer `_bus/32.cartan-harness.point.md`.
+- All pointers refer to this group’s absolute file path. No operator delivery intervention.
+
+## p33 and p35
+
+- p33 Atlas %102: idle settled dim suggestion-only08:08:05Z; exact wrapped read-back08:08:33Z; one Enter before08:08:46Z, active receipt08:08:46Z. Pointer `_bus/33.cartan-harness.point.md`.
+- p35 Atlas %102: idle settled empty08:19:13Z; exact wrapped read-back08:19:30Z; one Enter before08:19:41Z, active receipt08:19:41Z. Pointer `_bus/35.cartan-harness.point.md`.
+- No operator delivery intervention. Cycle34 used the existing codex-rag native thread and a short file pointer.
+
+## p36
+
+- Atlas %102: idle settled empty08:26:52Z; exact wrapped read-back08:27:05Z; one Enter before08:27:22Z, active receipt08:27:22Z. Pointer `_bus/36.cartan-harness.point.md`. No operator delivery intervention.

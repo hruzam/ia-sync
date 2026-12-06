@@ -1,0 +1,32 @@
+# Normalized terminal transcript: CRLF to LF, ANSI color and trailing blanks removed.
+# Original SHA256: 33f68eee78fe3d2b23469942c7f3bfa2f7d2156e6da099ad5e2646ee746573eb
+# Raw host-local custody on home: /home/hruzam/.local/state/ia-sync/flight-rollout-integration-20261206/shell/office.ROOT.shell-tty.raw.txt
+
+[config] @office loaded
+gemini-line PARKED 2026-07-24 — see reposoma maintenance/codex-line/ (override: GEMINI_LINE_FORCE=1)
+[SUBSTRATES] Loaded. Available functions:
+rest='offline, last seen 49d ago'
+rest=-
+rest='active; direct 192.168.0.6:41641, tx 942900 rx 613940'
+  ts 100.126.182.111   3/4 peers online  — ts-ls for details
+REMINDERS
+  - finde where living these:
+  ```bash
+  imst
+  php8 -d memory_limit=512M artisan migrate:status --pending
+  ```
+ACTUALITIES
+
+  **ia-sync**
+  - tunnel codex untight (home)
+  - stenographing ***= throught all sessions =*** (office/home workflow)
+    open: ` nano /home/hruzam/reposoma/raw.vendor-neutral-agents/ptyra/skill.stenograph.md`
+  - build framework PTY-ZELLIJ-TMUX (office)
+  - answear on web building questions (hard-architecture->nabla, soft-tailor->houston)
+
+BASE COMMANDS
+  alt+k or palette-help — show the command palette
+[switcher] Loaded. Commands: fo, im, psd, ltp, lrv, sess, project_help
+office
+fo
+_rb_board

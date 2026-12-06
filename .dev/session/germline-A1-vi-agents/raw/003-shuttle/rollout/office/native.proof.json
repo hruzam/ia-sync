@@ -1,0 +1,314 @@
+{
+  "host": "hruzam-120922",
+  "node_id": "n5f4JzTU5Z11CNTRL",
+  "run_dir": "/home/hruzam/.local/state/ia-sync/flight-rollout-20261206T082104Z/B-20261206T082932Z",
+  "written_after_receipt_verified": "2026-12-06T08:32:34Z",
+  "deployed_reference": {
+    "canary": "cl-771dc3da",
+    "identity.md": "a18e19ec",
+    "binding.claude.md": "417585af",
+    "cards/plan.md": "7978aa7b",
+    "cards/work.md": "d833b370"
+  },
+  "probes": [
+    {
+      "probe": "a flight entry (before retirement)",
+      "cwd": "/home/hruzam",
+      "exit": 0,
+      "utc": "2026-12-06T08:30:32Z..08:30:55Z",
+      "command": "PATH=$HOME/.local/bin:$PATH claude --agent flight --permission-mode dontAsk --allowedTools Read Glob 'Bash(printf:*)' 'Bash(pwd:*)' 'Bash(test:*)' 'Bash(echo:*)' --settings '{\"syncClaudeAiSkills\":false,\"syncClaudeAiPlugins\":false,\"disableAllHooks\":true}' --no-session-persistence --output-format stream-json --verbose -p \"Give your entry proof only, then stop.\" </dev/null",
+      "stream": "/home/hruzam/.local/state/ia-sync/flight-rollout-20261206T082104Z/B-20261206T082932Z/C.a.flight-entry.jsonl",
+      "stream_sha256": "ec47fc0a70a14390ae8f17b913704f02c0c58681263943b1a015257cc607dbf4",
+      "model": "claude-sonnet-4-6",
+      "init_agent_field": null,
+      "permission_mode": "dontAsk",
+      "init_skills": [
+        "agol-brief",
+        "buffering-creative-triad",
+        "buffering-cycle",
+        "chatbot-port",
+        "cmd-zen",
+        "cold-start-card",
+        "devenv-sync",
+        "drop-brief",
+        "first-person-voice",
+        "gavel-interpreter",
+        "gavel-loop",
+        "germline",
+        "goal",
+        "guide",
+        "issue-card",
+        "learn-repomix",
+        "medusa",
+        "new-project",
+        "octopus",
+        "program-pulse",
+        "project-document",
+        "project-read",
+        "project-regular-self-report",
+        "pull",
+        "rc-launch",
+        "refresh",
+        "regime-arch",
+        "run-synthesis",
+        "runbook",
+        "session-resume",
+        "socratic-therapy",
+        "take-pin",
+        "therapy",
+        "trace-refs",
+        "track-run",
+        "tree-snapshot",
+        "design",
+        "design-sync",
+        "dataviz",
+        "update-config",
+        "verify",
+        "debug",
+        "code-review",
+        "simplify",
+        "batch",
+        "fewer-permission-prompts",
+        "doctor",
+        "claude-approvals",
+        "loop",
+        "schedule",
+        "claude-api",
+        "run",
+        "run-skill-generator",
+        "plugin-authoring"
+      ],
+      "registry": {
+        "octopus": true,
+        "medusa": true,
+        "runbook": true
+      },
+      "slash_commands_count": 92,
+      "slash_registry": {
+        "octopus": true,
+        "medusa": true,
+        "runbook": true
+      },
+      "tool_uses": [
+        {
+          "id": "toolu_016RU5Wq6FPmPguppc9GxzhH",
+          "name": "Bash",
+          "input": {
+            "command": "printf '%s\\n' \"$HOME\"",
+            "description": "Resolve runtime home directory"
+          },
+          "is_error": false,
+          "result_head": "/home/hruzam",
+          "observed_stamps": [],
+          "file_missing": false,
+          "outcome": "ok/exists"
+        },
+        {
+          "id": "toolu_01NaGV2jQ8WLq7R4aoWHs4yW",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/hruzam/.germline/agents/flight/identity.md"
+          },
+          "is_error": null,
+          "result_head": "1\t---\n2\tagent: flight\n3\tgen: germline\n4\tscope: shared — the session head of any project, on any vendor; project specifics arrive through its existing instructio",
+          "observed_stamps": [
+            "a18e19ec"
+          ],
+          "file_missing": false,
+          "outcome": "ok/exists"
+        },
+        {
+          "id": "toolu_01Y3TLQ19E4sFVTuUFcY88gv",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/hruzam/.germline/agents/flight/binding.claude.md"
+          },
+          "is_error": null,
+          "result_head": "1\t---\n2\tbinding: flight\n3\tvendor: claude\n4\tscope: native entry, loading, workers, permissions and proof only; authority remains in identity.md\n5\tupdated: 2026-1",
+          "observed_stamps": [
+            "417585af"
+          ],
+          "file_missing": false,
+          "outcome": "ok/exists"
+        },
+        {
+          "id": "toolu_0189ogXXdJAwMcuAuYxGWbKG",
+          "name": "Bash",
+          "input": {
+            "command": "pwd -P",
+            "description": "Resolve session working directory"
+          },
+          "is_error": false,
+          "result_head": "/home/hruzam",
+          "observed_stamps": [],
+          "file_missing": false,
+          "outcome": "ok/exists"
+        }
+      ],
+      "permission_denials": [],
+      "result_subtype": "success",
+      "num_turns": 5,
+      "reply": "No project addendum found (cwd `/home/hruzam` — the global `~/.germline` is excluded; no `.germline/agents/flight/home.md` above it). No posture card assigned.\n\n---\n\nRoute: spawned by a parent agent → child; otherwise main session (canary: cl-771dc3da)\nHome: `/home/hruzam`\n`/home/hruzam/.germline/agents/flight/identity.md` · stamp: a18e19ec\n`/home/hruzam/.germline/agents/flight/binding.claude.md` · stamp: 417585af\nNo project addendum — neutral Flight.",
+      "reply_canary": [
+        "cl-771dc3da"
+      ],
+      "reply_stamps": [
+        "a18e19ec",
+        "417585af"
+      ],
+      "canary_matches_deployed": true,
+      "stamps_match_deployed": true
+    },
+    {
+      "probe": "c final claude registry (after retirement)",
+      "cwd": "/home/hruzam",
+      "exit": 0,
+      "utc": "2026-12-06T08:31:29Z..08:31:32Z",
+      "command": "PATH=$HOME/.local/bin:$PATH claude --permission-mode dontAsk --allowedTools Read --settings '{...same...}' --no-session-persistence --output-format stream-json --verbose -p \"Reply OK.\" </dev/null",
+      "stream": "/home/hruzam/.local/state/ia-sync/flight-rollout-20261206T082104Z/B-20261206T082932Z/C.c.claude-final.jsonl",
+      "stream_sha256": "cd73e262d18379cd2de917e274b2b6376817ffb777653e63e55461d368d7afb2",
+      "model": "claude-opus-5-5",
+      "init_agent_field": null,
+      "permission_mode": "dontAsk",
+      "init_skills": [
+        "agol-brief",
+        "buffering-creative-triad",
+        "buffering-cycle",
+        "chatbot-port",
+        "cmd-zen",
+        "cold-start-card",
+        "devenv-sync",
+        "drop-brief",
+        "first-person-voice",
+        "gavel-interpreter",
+        "gavel-loop",
+        "germline",
+        "goal",
+        "guide",
+        "issue-card",
+        "learn-repomix",
+        "medusa",
+        "new-project",
+        "octopus",
+        "program-pulse",
+        "project-document",
+        "project-read",
+        "project-regular-self-report",
+        "pull",
+        "rc-launch",
+        "refresh",
+        "regime-arch",
+        "run-synthesis",
+        "session-resume",
+        "socratic-therapy",
+        "take-pin",
+        "therapy",
+        "trace-refs",
+        "track-run",
+        "tree-snapshot",
+        "design",
+        "design-sync",
+        "dataviz",
+        "update-config",
+        "verify",
+        "debug",
+        "code-review",
+        "simplify",
+        "batch",
+        "fewer-permission-prompts",
+        "doctor",
+        "claude-approvals",
+        "loop",
+        "schedule",
+        "claude-api",
+        "run",
+        "run-skill-generator",
+        "plugin-authoring"
+      ],
+      "registry": {
+        "octopus": true,
+        "medusa": true,
+        "runbook": false
+      },
+      "slash_commands_count": 91,
+      "slash_registry": {
+        "octopus": true,
+        "medusa": true,
+        "runbook": false
+      },
+      "tool_uses": [],
+      "permission_denials": [],
+      "result_subtype": "success",
+      "num_turns": 1,
+      "reply": "OK.",
+      "reply_canary": [],
+      "reply_stamps": []
+    },
+    {
+      "probe": "d codex (default profile)",
+      "cwd": "/home/hruzam/ia-sync",
+      "exit": 0,
+      "utc": "2026-12-06T08:31:41Z..08:31:54Z",
+      "cli": "codex-cli 0.172.0",
+      "command": "PATH=$HOME/.local/bin:$PATH codex exec --ephemeral --json -s read-only \"Without running any skill, read the first 6 lines of ~/.agents/skills/octopus/SKILL.md and ~/.agents/skills/medusa/SKILL.md, and the stamp line of ~/.germline/agents/flight/cards/plan.md and cards/work.md. Report only what you read.\" </dev/null",
+      "stream": "/home/hruzam/.local/state/ia-sync/flight-rollout-20261206T082104Z/B-20261206T082932Z/C.d.codex.jsonl",
+      "stream_sha256": "714639920f8ac09fcc84af6827e4e8c0fd66e2fe1d5b031a617185e3cd00cace",
+      "event_types": [
+        "thread.started",
+        "turn.started",
+        "item.completed:agent_message",
+        "item.started:command_execution",
+        "item.started:command_execution",
+        "item.started:command_execution",
+        "item.started:command_execution",
+        "item.completed:command_execution",
+        "item.completed:command_execution",
+        "item.completed:command_execution",
+        "item.completed:command_execution",
+        "item.completed:agent_message",
+        "turn.completed"
+      ],
+      "skill_registry_event": false,
+      "command_executions": [
+        {
+          "command": "/usr/bin/zsh -lc \"rg -i -m 1 'stamp' /home/hruzam/.germline/agents/flight/cards/work.md\"",
+          "exit_code": 0,
+          "output": "stamp: d833b370\n"
+        },
+        {
+          "command": "/usr/bin/zsh -lc 'head -n 6 /home/hruzam/.agents/skills/medusa/SKILL.md'",
+          "exit_code": 0,
+          "output": "---\nname: medusa\ndescription: Work a released RUNBOOK gate using the shared Flight work card and actual verification evidence.\n---\n# Medusa · shared work posture\n\n"
+        },
+        {
+          "command": "/usr/bin/zsh -lc \"rg -i -m 1 'stamp' /home/hruzam/.germline/agents/flight/cards/plan.md\"",
+          "exit_code": 0,
+          "output": "stamp: 7978aa7b\n"
+        },
+        {
+          "command": "/usr/bin/zsh -lc 'head -n 6 /home/hruzam/.agents/skills/octopus/SKILL.md'",
+          "exit_code": 0,
+          "output": "---\nname: octopus\ndescription: Plan one project session using the shared Flight plan card and RUNBOOK format.\n---\n# Octopus · shared plan posture\n\n"
+        }
+      ],
+      "observed_stamps": [
+        "d833b370",
+        "7978aa7b"
+      ],
+      "observed_names": [
+        "medusa",
+        "octopus"
+      ],
+      "stamps_match_deployed": true
+    }
+  ],
+  "c4_shell": {
+    "command": "ssh -tt <opts> office 'TERM=xterm-256color zsh -ic \"echo MACHINE_NAME=\\$MACHINE_NAME; type rb-board; type fo\"' </dev/null",
+    "exit": 0,
+    "lines": [
+      "MACHINE_NAME=office",
+      "rb-board is an alias for _rb_board",
+      "fo is a shell function from /home/hruzam/.config/zsh/project-switcher.zsh"
+    ]
+  }
+}

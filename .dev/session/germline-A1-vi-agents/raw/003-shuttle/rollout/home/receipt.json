@@ -1,0 +1,121 @@
+{
+  "host": "home",
+  "stage": "verified",
+  "verified_utc": "2026-12-06T08:19:10.826368+00:00",
+  "live_changes": "none; installed14 already match release",
+  "native_receipt": {
+    "stage": "native-checks",
+    "results": [
+      {
+        "name": "claude",
+        "start": "2026-12-06T08:17:08.710642+00:00",
+        "end": "2026-12-06T08:17:29.643739+00:00",
+        "exit": 0,
+        "stream": "/home/hruzam/.local/state/ia-sync/flight-rollout-home-20261206T081708Z/claude.jsonl",
+        "sha256": "98d450f5dc235259e72042b2ecf4db0f52900fb77f111e8830334bf48601c2f4"
+      },
+      {
+        "name": "codex",
+        "start": "2026-12-06T08:17:29.645039+00:00",
+        "end": "2026-12-06T08:18:01.645857+00:00",
+        "exit": 0,
+        "stream": "/home/hruzam/.local/state/ia-sync/flight-rollout-home-20261206T081708Z/codex.jsonl",
+        "sha256": "f2908fb898d63ab1d973c9e811d54dce96586c8bdcfe1f721c3a288635aa85d4"
+      }
+    ]
+  },
+  "claude_registry": [
+    "medusa",
+    "octopus"
+  ],
+  "claude_tools": [
+    {
+      "name": "Bash",
+      "input": {
+        "command": "printf '%s\\n' \"$HOME\"",
+        "description": "Resolve runtime home directory"
+      }
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "/home/hruzam/.germline/agents/flight/identity.md"
+      }
+    },
+    {
+      "name": "Read",
+      "input": {
+        "file_path": "/home/hruzam/.germline/agents/flight/binding.claude.md"
+      }
+    },
+    {
+      "name": "Bash",
+      "input": {
+        "command": "pwd -P",
+        "description": "Resolve session working directory"
+      }
+    },
+    {
+      "name": "Bash",
+      "input": {
+        "command": "test -f /tmp/.germline/agents/flight/tmp.md && echo \"found\" || echo \"absent\"",
+        "description": "Check for project addendum at /tmp"
+      }
+    }
+  ],
+  "claude_entry_text": [
+    "Route: spawned by a parent agent \u2192 child; otherwise main session (canary: cl-771dc3da)\n`/home/hruzam`\n`/home/hruzam/.germline/agents/flight/identity.md` \u00b7 stamp: a18e19ec\n`/home/hruzam/.germline/agents/flight/binding.claude.md` \u00b7 stamp: 417585af\n\nNo project addendum found (cwd `/tmp`, walk yielded nothing) \u2014 neutral Flight.\nNo posture card assigned."
+  ],
+  "codex_reads": [
+    {
+      "command": "/usr/bin/zsh -lc 'cat /home/hruzam/.germline/agents/flight/binding.codex.md'",
+      "exit": 0,
+      "sha256": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5",
+      "observed_stamps": [
+        "2058d4e4"
+      ]
+    },
+    {
+      "command": "/usr/bin/zsh -lc 'cat /home/hruzam/.germline/agents/flight/cards/work.md'",
+      "exit": 0,
+      "sha256": "8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567",
+      "observed_stamps": [
+        "d833b370"
+      ]
+    },
+    {
+      "command": "/usr/bin/zsh -lc 'cat /home/hruzam/.germline/agents/flight/cards/plan.md'",
+      "exit": 0,
+      "sha256": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715",
+      "observed_stamps": [
+        "7978aa7b"
+      ]
+    },
+    {
+      "command": "/usr/bin/zsh -lc 'cat /home/hruzam/.agents/skills/octopus/SKILL.md'",
+      "exit": 0,
+      "sha256": "c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341",
+      "observed_stamps": []
+    },
+    {
+      "command": "/usr/bin/zsh -lc 'cat /home/hruzam/.agents/skills/medusa/SKILL.md'",
+      "exit": 0,
+      "sha256": "251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835",
+      "observed_stamps": []
+    }
+  ],
+  "limits": [
+    "Claude optional addendum test compound denied; no addendum-walk qualification",
+    "Codex no registry event; actual source/card read receipts used",
+    "No fresh full plan/work fixture repeated; prior qualification retained"
+  ],
+  "runbook_archive": "/home/hruzam/.local/state/ia-sync/octopus-naming-20261206T071130Z/archive/claude/skills/runbook",
+  "shell": "ROOT.shell-tty.txt: exit0, home, fo and rb-board resolve",
+  "archive_rechecked_sha256": "a3e0c95266a9684ca43fa0726fc0e4d3c3b681a58b11932b26b0384d34dcdbba",
+  "archive_matches_original_naming_before": true,
+  "claude_slash_commands": {
+    "octopus": true,
+    "medusa": true,
+    "runbook": false
+  }
+}

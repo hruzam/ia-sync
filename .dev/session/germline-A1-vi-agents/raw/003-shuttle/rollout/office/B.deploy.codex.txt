@@ -1,0 +1,15 @@
+=== ia-sync deploy started at Sun Dec  6 09:29:43 CET 2026 ===
+Machine: office
+Scope: Codex portable surface only
+
+→ ~/.codex + ~/.agents/skills
+  backup kept: AGENTS.md.bak-2026-12-06 (earlier state today preserved)
+  Codex AGENTS.md deployed
+  backup kept: houston.config.toml.bak-2026-12-06 (earlier state today preserved)
+  Codex profile houston.config.toml deployed
+  backup kept: oraculum.config.toml.bak-2026-12-06 (earlier state today preserved)
+  Codex profile oraculum.config.toml deployed
+  Codex agents/ deployed
+  Codex skills/ deployed
+
+=== Codex deploy complete ===

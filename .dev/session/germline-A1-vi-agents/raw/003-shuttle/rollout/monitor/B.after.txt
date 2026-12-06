@@ -1,0 +1,47 @@
+# B.after monitor — 2026-12-06T08:11:08Z marker=6b8f733e
+# target	live_sha256	source_sha256	equals_C	mode type size	link
+/home/hruzam/.germline/agents/flight/binding.claude.md	bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6	bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6	yes	644 regular file 3371	nolink
+/home/hruzam/.germline/agents/flight/binding.codex.md	83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5	83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5	yes	644 regular file 4348	nolink
+/home/hruzam/.germline/agents/flight/identity.md	cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237	cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237	yes	644 regular file 4866	nolink
+/home/hruzam/.germline/agents/flight/cards/plan.md	5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715	5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715	yes	644 regular file 4537	nolink
+/home/hruzam/.germline/agents/flight/cards/work.md	8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567	8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567	yes	644 regular file 4607	nolink
+/home/hruzam/.germline/programs/pane-look/checklist.md	c9c86cdbc25924527ab3cdd0b2cb0672c487b7cfb7cb795f61971f3ad56ba13a	c9c86cdbc25924527ab3cdd0b2cb0672c487b7cfb7cb795f61971f3ad56ba13a	yes	644 regular file 4162	nolink
+/home/hruzam/.germline/programs/pane-look/controller.md	88b4eecf02e803f0df1b4bc1ca39015a71f36dfaa79712d6a6795a9e9c969be6	88b4eecf02e803f0df1b4bc1ca39015a71f36dfaa79712d6a6795a9e9c969be6	yes	644 regular file 5429	nolink
+/home/hruzam/.germline/programs/pane-look/scripts/look.sh	16853fa6d388c4f675b6885d590e1d85c4fe591d0620f3e0bafc3e03a3ced69c	16853fa6d388c4f675b6885d590e1d85c4fe591d0620f3e0bafc3e03a3ced69c	yes	755 regular file 4508	nolink
+/home/hruzam/.germline/programs/pane-look/tests/test_look.py	0f9f6d7d4cd110a5aa4b151079f486b3593a2349eff001c56424f7be8baebabc	0f9f6d7d4cd110a5aa4b151079f486b3593a2349eff001c56424f7be8baebabc	yes	644 regular file 8929	nolink
+/home/hruzam/.germline/programs/pane-look/tests/test_suggestions.py	2ad2bb9fbc4c421f238049a2b02f87c42df6ea0d182a02cc111ba70b3eebf332	2ad2bb9fbc4c421f238049a2b02f87c42df6ea0d182a02cc111ba70b3eebf332	yes	644 regular file 4596	nolink
+/home/hruzam/.codex/AGENTS.md	46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3	46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3	yes	644 regular file 7491	nolink
+/home/hruzam/.codex/houston.config.toml	15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49	15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49	yes	644 regular file 2544	nolink
+/home/hruzam/.codex/oraculum.config.toml	ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d	ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d	yes	644 regular file 2370	nolink
+/home/hruzam/.agents/skills/codex-harness/references/cross-runtime-roles.md	1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43	1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43	yes	644 regular file 4854	nolink
+/home/hruzam/.agents/skills/medusa/SKILL.md	251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835	251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835	yes	644 regular file 726	nolink
+/home/hruzam/.agents/skills/octopus/SKILL.md	c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341	c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341	yes	644 regular file 710	nolink
+/home/hruzam/.claude/agents/flight.md	200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f	200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f	yes	644 regular file 3320	nolink
+/home/hruzam/.claude/skills/octopus/SKILL.md	7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67	7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67	yes	644 regular file 1170	nolink
+/home/hruzam/.claude/skills/medusa/SKILL.md	f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6	f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6	yes	644 regular file 1001	nolink
+/home/hruzam/.claude/skills/track-run/SKILL.md	b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358	b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358	yes	644 regular file 4352	nolink
+/home/hruzam/.config/zsh/session/help/ovitmugen/HELP.md	b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f	b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f	yes	644 regular file 4991	nolink
+## retire target (untouched in B)
+/home/hruzam/.claude/skills/runbook/SKILL.md	7425ab0cadc0d925db41058cf6f5542451ac69a52b872c980fd1661f19d57a48
+## protected
+/home/hruzam/.claude/settings.json	adeb36e043a5b8981655963267c5834bd0e1024565a339583f0ab589750e72aa	1261 B 644 mtime=2026-12-02 10:24:33.769616733 +0100
+/home/hruzam/.claude/.credentials.json	13797ab974d42504037ec533dc93732f3bd258e00663f798cfdd3f6d3fd338c8	6826 B 600 mtime=2026-12-06 01:55:44.069637672 +0100
+/home/hruzam/.codex/auth.json	a1ebc168459942f78b6567b8eaf2bf0e9865f7c8da51faf24ee78e77b2f9042c	4255 B 600 mtime=2026-11-12 03:34:26.170051771 +0100
+/home/hruzam/.codex/config.toml	77066a03beaf3dc90887022f0e9be267ac1f05b7bebc60aedc49d60ec7eb29e9	424 B 600 mtime=2026-11-18 19:30:00.824326577 +0100
+/home/hruzam/.gemini/settings.json	ABSENT
+## deploy.sh side-effect backups in ~/.codex
+-rw-r--r-- 1 hruzam hruzam 7389 2026-11-18 11:23:19.274522494 +0100 /home/hruzam/.codex/AGENTS.md.bak-2026-11-18
+-rw-r--r-- 1 hruzam hruzam 7389 2026-11-25 19:49:40.569875281 +0100 /home/hruzam/.codex/AGENTS.md.bak-2026-11-25
+-rw-r--r-- 1 hruzam hruzam 7389 2026-12-02 10:24:33.784616819 +0100 /home/hruzam/.codex/AGENTS.md.bak-2026-12-02
+-rw-r--r-- 1 hruzam hruzam 7509 2026-12-06 09:10:43.531327567 +0100 /home/hruzam/.codex/AGENTS.md.bak-2026-12-06
+-rw-r--r-- 1 hruzam hruzam 2544 2026-11-18 11:23:19.283522564 +0100 /home/hruzam/.codex/houston.config.toml.bak-2026-11-18
+-rw-r--r-- 1 hruzam hruzam 2544 2026-11-25 19:49:40.576875320 +0100 /home/hruzam/.codex/houston.config.toml.bak-2026-11-25
+-rw-r--r-- 1 hruzam hruzam 2544 2026-12-02 10:24:33.792616865 +0100 /home/hruzam/.codex/houston.config.toml.bak-2026-12-02
+-rw-r--r-- 1 hruzam hruzam 2544 2026-12-06 09:10:43.540327625 +0100 /home/hruzam/.codex/houston.config.toml.bak-2026-12-06
+-rw-r--r-- 1 hruzam hruzam 2370 2026-11-18 11:23:19.292522636 +0100 /home/hruzam/.codex/oraculum.config.toml.bak-2026-11-18
+-rw-r--r-- 1 hruzam hruzam 2370 2026-11-25 19:49:40.584875365 +0100 /home/hruzam/.codex/oraculum.config.toml.bak-2026-11-25
+-rw-r--r-- 1 hruzam hruzam 2370 2026-12-02 10:24:33.800616910 +0100 /home/hruzam/.codex/oraculum.config.toml.bak-2026-12-02
+-rw-r--r-- 1 hruzam hruzam 2370 2026-12-06 09:10:43.548327676 +0100 /home/hruzam/.codex/oraculum.config.toml.bak-2026-12-06
+/home/hruzam/.codex/AGENTS.md.bak-2026-12-06	2a750d044155172461679e707786422b17c3287f9728258d20dffd7abdba95bc
+/home/hruzam/.codex/houston.config.toml.bak-2026-12-06	15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49
+/home/hruzam/.codex/oraculum.config.toml.bak-2026-12-06	ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d

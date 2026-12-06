@@ -1,0 +1,19 @@
+{
+  "issued_utc": "2026-12-06T08:17:55.647395+00:00",
+  "host": "office",
+  "hostname": "hruzam-120922",
+  "node_id": "n5f4JzTU5Z11CNTRL",
+  "source_payload_commit": "b08d9957879dfc84c3908c6c3e3ee440a211631a",
+  "reviewed_current_descendant": "78ac7ac6b20fef11e4b75f80cc8ee334bd0fbd1b",
+  "reviewed_descendant_delta": [
+    "journal.host-cleanup.md",
+    "zsh/system/tailscale.zsh",
+    "_mail/home/inbox/office.tailnet-key-reminder-deploy.2026-12-06.md"
+  ],
+  "source_manifest": "SOURCE.octopus.json",
+  "deploy_script_sha256": "add228e025caceb5c2eb95e9ea55217752945e68a5d8f3dfc1df60a06eaae57a",
+  "reposoma_tip": "2448a079fcd7d34359690783205ddcc767cbb597",
+  "nablarva_tip": "61a964fca5006d0ebce124f508e99e389b29f697",
+  "released_stage": "A only; becomes released after root sends cycle35 pointer confirming home verified",
+  "live_deploy_released": false
+}

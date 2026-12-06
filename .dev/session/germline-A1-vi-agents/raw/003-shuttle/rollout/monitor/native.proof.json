@@ -1,0 +1,137 @@
+[
+  {
+    "file": "C.flight-entry.jsonl",
+    "sha256": "3c9a312555b87db1a960d31d6d6b598a2bbc014fbbd621af4fb3835817e1bdc1",
+    "host_local_original": "/home/hruzam/.local/state/ia-sync/flight-rollout-20261206T080402Z/C.flight-entry.jsonl",
+    "registry": {
+      "octopus": true,
+      "medusa": true,
+      "runbook": true
+    },
+    "tools": [
+      {
+        "id": "toolu_01BsUDtEE5hJ9quSZuc4TwRc",
+        "name": "Bash",
+        "input": {
+          "command": "printf '%s\\n' \"$HOME\"",
+          "description": "Resolve runtime home directory"
+        }
+      },
+      {
+        "id": "toolu_01Jue6EuUECvNyWPMNvgzHqf",
+        "name": "Read",
+        "input": {
+          "file_path": "/home/hruzam/.germline/agents/flight/identity.md"
+        }
+      },
+      {
+        "id": "toolu_014kQWTaMjUH4MtX4QUCaoHc",
+        "name": "Read",
+        "input": {
+          "file_path": "/home/hruzam/.germline/agents/flight/binding.claude.md"
+        }
+      },
+      {
+        "id": "toolu_01QnTJsQUp2UVxmrTMMsv8AC",
+        "name": "Bash",
+        "input": {
+          "command": "pwd -P",
+          "description": "Resolve session working directory"
+        }
+      },
+      {
+        "id": "toolu_01D2uErQ7zWqpgB4KrTDw9Ui",
+        "name": "Read",
+        "input": {
+          "file_path": "/home/hruzam/.germline/agents/flight/hruzam.md"
+        }
+      }
+    ],
+    "results": [
+      {
+        "tool_use_id": "toolu_01BsUDtEE5hJ9quSZuc4TwRc",
+        "is_error": false,
+        "content_sha256": "9d980970c4c303af3ddfd394921db5bb4355294d35f0242955026fd2c5d8b437",
+        "observed_stamps": []
+      },
+      {
+        "tool_use_id": "toolu_01Jue6EuUECvNyWPMNvgzHqf",
+        "is_error": false,
+        "content_sha256": "f8e5030935a8261f5f2a284656d9e6a844f74cc0c9bbe110207149c3a370cba6",
+        "observed_stamps": [
+          "a18e19ec"
+        ]
+      },
+      {
+        "tool_use_id": "toolu_014kQWTaMjUH4MtX4QUCaoHc",
+        "is_error": false,
+        "content_sha256": "19c941644fb18a1af0adfbf8786274997d19bbc3f6a4428066c3320f2f14a9d0",
+        "observed_stamps": [
+          "417585af"
+        ]
+      },
+      {
+        "tool_use_id": "toolu_01QnTJsQUp2UVxmrTMMsv8AC",
+        "is_error": true,
+        "content_sha256": "ecaeca8d0ac93ec2eb4e56cf51556097e466a86cb7560b949ef4c8e0643fb830",
+        "observed_stamps": []
+      },
+      {
+        "tool_use_id": "toolu_01D2uErQ7zWqpgB4KrTDw9Ui",
+        "is_error": true,
+        "content_sha256": "591161250b38a328460dad6f58880af8b760d8b67b31278d3e408245f615c0cf",
+        "observed_stamps": []
+      }
+    ],
+    "model": "claude-sonnet-4-6",
+    "cwd": "/home/hruzam",
+    "entry_proof": "Route: spawned by a parent agent \u2192 child; otherwise main session (canary: cl-771dc3da)\n`<home>`: /home/hruzam\n\n/home/hruzam/.germline/agents/flight/identity.md \u00b7 stamp: a18e19ec\n/home/hruzam/.germline/agents/flight/binding.claude.md \u00b7 stamp: 417585af\nNo project addendum found (cwd `/home/hruzam`, no readable `.germline/agents/flight/hruzam.md`) \u2014 neutral Flight.\nNo posture card assigned.",
+    "completion": {
+      "subtype": "success",
+      "is_error": false
+    },
+    "slash_commands": {
+      "octopus": true,
+      "medusa": true,
+      "runbook": true
+    }
+  },
+  {
+    "file": "C.claude-final.jsonl",
+    "sha256": "378f46859e8291dfc5a8b972526d8c3c1acb63e623f1a5e30ba5934955295384",
+    "host_local_original": "/home/hruzam/.local/state/ia-sync/flight-rollout-20261206T080402Z/C.claude-final.jsonl",
+    "registry": {
+      "octopus": true,
+      "medusa": true,
+      "runbook": false
+    },
+    "tools": [],
+    "results": [],
+    "model": "claude-opus-5-5",
+    "cwd": "/home/hruzam",
+    "completion": {
+      "subtype": "success",
+      "is_error": false
+    },
+    "slash_commands": {
+      "octopus": true,
+      "medusa": true,
+      "runbook": false
+    }
+  },
+  {
+    "file": "C.codex.jsonl",
+    "sha256": "431a05eb3a6deca8df8d6f2dd59e2742bf94a19795db349d2bb9a56d7edfb9cf",
+    "host_local_original": "/home/hruzam/.local/state/ia-sync/flight-rollout-20261206T080402Z/C.codex.jsonl",
+    "registry": null,
+    "tools": [
+      {
+        "command": "/usr/bin/zsh -lc 'head -n 5 /home/hruzam/.agents/skills/octopus/SKILL.md'",
+        "exit": 0,
+        "output_sha256": "9298150797a1679c3de8497710b687c962e2fb7b8922ba9804ab0474d788f4fb",
+        "output_excerpt": "---\nname: octopus\ndescription: Plan one project session using the shared Flight plan card and RUNBOOK format.\n---\n# Octopus \u00b7 shared plan posture\n"
+      }
+    ],
+    "results": []
+  }
+]

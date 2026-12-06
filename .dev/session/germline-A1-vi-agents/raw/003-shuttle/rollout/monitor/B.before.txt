@@ -1,0 +1,74 @@
+# B.before monitor — 2026-12-06T08:10:36Z marker=6b8f733e
+# path	sha256	mode type size	link
+/home/hruzam/.germline/agents/flight/binding.claude.md	ABSENT
+/home/hruzam/.germline/agents/flight/binding.codex.md	ABSENT
+/home/hruzam/.germline/agents/flight/identity.md	ABSENT
+/home/hruzam/.germline/agents/flight/cards/plan.md	ABSENT
+/home/hruzam/.germline/agents/flight/cards/work.md	ABSENT
+/home/hruzam/.germline/programs/pane-look/checklist.md	6343a532c259ced62752f3ed48a062908b85885ac0e68e295e6a85658c9faafa	644 regular file 3884	nolink
+/home/hruzam/.germline/programs/pane-look/controller.md	51036598a7e7d422288a83a6077b77241752da193c3c76c0041827ef891f0333	644 regular file 3985	nolink
+/home/hruzam/.germline/programs/pane-look/scripts/look.sh	40e89e1b3128e5905493cde12a1fc86d968dc3f15e249d5047be808024e3dfc7	755 regular file 2388	nolink
+/home/hruzam/.germline/programs/pane-look/tests/test_look.py	28da460f86babe288436c57e29922484b2e4bd1c836007dad2da955b9caafcde	644 regular file 8920	nolink
+/home/hruzam/.germline/programs/pane-look/tests/test_suggestions.py	ABSENT
+/home/hruzam/.codex/AGENTS.md	2a750d044155172461679e707786422b17c3287f9728258d20dffd7abdba95bc	644 regular file 7509	nolink
+/home/hruzam/.codex/houston.config.toml	15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49	644 regular file 2544	nolink
+/home/hruzam/.codex/oraculum.config.toml	ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d	644 regular file 2370	nolink
+/home/hruzam/.agents/skills/codex-harness/references/cross-runtime-roles.md	ce6da2001b70752039f0aaaa77fd0352419f5fb4b01c8a81f8587fa84cc7cb82	644 regular file 5041	nolink
+/home/hruzam/.agents/skills/medusa/SKILL.md	b1f6604b1bdfd2226a6eaebda4ed6dffd2f921dd0f959eed9ed36270cb686cc2	644 regular file 5043	nolink
+/home/hruzam/.agents/skills/octopus/SKILL.md	2a393eea2ecb8492b627cb17331f37c11489fc4b191c908d85606b2cb0b7589d	644 regular file 5219	nolink
+/home/hruzam/.claude/agents/flight.md	06a33a556033fba9958a7cec93c422b5d1a48371bd4231c698252665c227c0c3	644 regular file 9741	nolink
+/home/hruzam/.claude/skills/octopus/SKILL.md	ABSENT
+/home/hruzam/.claude/skills/medusa/SKILL.md	ABSENT
+/home/hruzam/.claude/skills/track-run/SKILL.md	d2001ebfa1ee73eadb31cad351544641b3886386bb367596490cbe96131aadd6	644 regular file 4352	nolink
+/home/hruzam/.config/zsh/session/help/ovitmugen/HELP.md	524a7166b18e24985f19930ceb1850e1c31b240b1ca62644824a774e2d7cdb17	644 regular file 4991	nolink
+/home/hruzam/.claude/skills/runbook/SKILL.md	7425ab0cadc0d925db41058cf6f5542451ac69a52b872c980fd1661f19d57a48	644 regular file 6679	nolink
+/home/hruzam/.germline/agents/flight	ABSENT
+/home/hruzam/.claude/skills/octopus	ABSENT
+/home/hruzam/.claude/skills/medusa	ABSENT
+/home/hruzam/.claude/skills/runbook	-	755 directory 16	nolink
+## protected
+/home/hruzam/.claude/settings.json	adeb36e043a5b8981655963267c5834bd0e1024565a339583f0ab589750e72aa	1261 B 644 mtime=2026-12-02 10:24:33.769616733 +0100
+/home/hruzam/.claude/.credentials.json	13797ab974d42504037ec533dc93732f3bd258e00663f798cfdd3f6d3fd338c8	6826 B 600 mtime=2026-12-06 01:55:44.069637672 +0100
+/home/hruzam/.codex/auth.json	a1ebc168459942f78b6567b8eaf2bf0e9865f7c8da51faf24ee78e77b2f9042c	4255 B 600 mtime=2026-11-12 03:34:26.170051771 +0100
+/home/hruzam/.codex/config.toml	77066a03beaf3dc90887022f0e9be267ac1f05b7bebc60aedc49d60ec7eb29e9	424 B 600 mtime=2026-11-18 19:30:00.824326577 +0100
+/home/hruzam/.gemini/settings.json	ABSENT
+## ls ~/.claude/skills
+total 0
+drwxr-xr-x 1 hruzam hruzam 816 Dec  4 18:26 .
+drwxr-xr-x 1 hruzam hruzam 860 Dec  6 01:55 ..
+drwxr-xr-x 1 hruzam hruzam 120 Dec  4 18:26 .trash
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 agol-brief
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 buffering-creative-triad
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 buffering-cycle
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 chatbot-port
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 cmd-zen
+drwxr-xr-x 1 hruzam hruzam  16 Dec  2 03:18 cold-start-card
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 devenv-sync
+drwxr-xr-x 1 hruzam hruzam  16 Dec  2 10:23 drop-brief
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 first-person-voice
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 gavel-interpreter
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 gavel-loop
+drwxr-xr-x 1 hruzam hruzam  16 Dec  2 03:18 germline
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 goal
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 guide
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 issue-card
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 learn-repomix
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 new-project
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 program-pulse
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 project-document
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 project-read
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 project-regular-self-report
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 pull
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 rc-launch
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 refresh
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 regime-arch
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 run-synthesis
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 runbook
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 session-resume
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 socratic-therapy
+drwxr-xr-x 1 hruzam hruzam 308 Nov 12 06:08 synced
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 take-pin
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 therapy
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 trace-refs
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 track-run
+drwxr-xr-x 1 hruzam hruzam  16 Nov 12 03:52 tree-snapshot

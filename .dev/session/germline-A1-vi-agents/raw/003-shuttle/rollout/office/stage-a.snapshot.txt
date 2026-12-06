@@ -1,0 +1,394 @@
+# A.snapshot office — written 2026-12-06T08:21:04Z
+hostname hruzam-120922
+tailscale_self_id n5f4JzTU5Z11CNTRL
+machines_json_entry {"logical":"office","tailscale_id":"n5f4JzTU5Z11CNTRL","tailscale_ip":"100.126.182.111"}
+receipt_dir /home/hruzam/.local/state/ia-sync/flight-rollout-20261206T082104Z
+
+## repo /home/hruzam/ia-sync
+HEAD 78ac7ac6b20fef11e4b75f80cc8ee334bd0fbd1b
+branch main
+upstream origin/main
+upstream_ref_local 78ac7ac6b20fef11e4b75f80cc8ee334bd0fbd1b
+index_sha256 375500b906db9c89c73ab5abdbaaa8088c1b33e1e727635b226ccdbe633b5e21
+-- status --porcelain=v1
+-- diff --cached --name-only
+-- dirty/untracked file sha256
+## repo /home/hruzam/reposoma
+HEAD 916e1d7af8eef68e2147653d995147640517f36b
+branch core
+upstream origin/core
+upstream_ref_local 916e1d7af8eef68e2147653d995147640517f36b
+index_sha256 5dc7583e69a5eb635779858036d77cc7fdaecd9bb9f6ad0e9947b5757585380b
+-- status --porcelain=v1
+-- diff --cached --name-only
+-- dirty/untracked file sha256
+## repo /home/hruzam/unikuklatrix/nablarva
+HEAD 13c1be4015de9e61fc2b49c239c39e8ba77e94eb
+branch core
+upstream origin/core
+upstream_ref_local 13c1be4015de9e61fc2b49c239c39e8ba77e94eb
+index_sha256 f9b1333bea01b981451c2be3f80f38505374b5719cd6eef875e5298daa5cd218
+-- status --porcelain=v1
+-- diff --cached --name-only
+-- dirty/untracked file sha256
+
+## live targets (path  sha256|ABSENT|-  mode type size [-> link])
+/home/hruzam/.germline	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/CHATBOT.md	388467d66aeebee34c0b5adcc3e543e9dc714aea228cef6e3caaeba045dee76f	-rw-r--r-- regular file 2548
+/home/hruzam/.germline/README.md	05ab981f5e4a7f6cdee676158bd0794e9c85289b3302f19243e33be0b334155c	-rw-r--r-- regular file 3039
+/home/hruzam/.germline/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/agents/houston	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/agents/houston/binding.claude.md	2e8bc57ca97d5d8dd7b1b2f147ee78c147a23503ae8e5dc9915ac3b4124568e0	-rw-r--r-- regular file 6617
+/home/hruzam/.germline/agents/houston/binding.codex.md	f171589645e42d93fac515e70240296f54d7d9fe6c4a390e273489ebd1491915	-rw-r--r-- regular file 8021
+/home/hruzam/.germline/agents/houston/cards	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/agents/houston/cards/audit.md	6f8c092909e471bb2a95e37f3b698fa03aae2b07b083a2286b0fc3810cba2c1f	-rw-r--r-- regular file 2311
+/home/hruzam/.germline/agents/houston/cards/consult.md	9b0aa73106497ccda4b92605bea4972e6df2ebed75765d3b9bdf14ac82dd117c	-rw-r--r-- regular file 2983
+/home/hruzam/.germline/agents/houston/cards/sitting.md	34fe2073bb8022e0750d4f41c4e8abbe7bb954dd4ae400d1664e1749569978b3	-rw-r--r-- regular file 1570
+/home/hruzam/.germline/agents/houston/identity.md	d7c8837a0a6fdbece78f0500107deb684b36ec0135bd7a0e6462158ef7be94e6	-rw-r--r-- regular file 10396
+/home/hruzam/.germline/agents/oraculum	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/agents/oraculum/binding.claude.md	2b99c5845b6b87998f157dc39d54e4f6012ad7a66960e24464465f65d45bbf25	-rw-r--r-- regular file 2772
+/home/hruzam/.germline/agents/oraculum/binding.codex.md	0d7414e522624240e5d701b5cfe84a4607bc82f5427155310f91f6a67dec8c17	-rw-r--r-- regular file 4340
+/home/hruzam/.germline/agents/oraculum/identity.md	05c9a4bae5f6c071b0f71c1d331f4f64e3844ff8376ab02d911ee5f0c47242ca	-rw-r--r-- regular file 7056
+/home/hruzam/.germline/programs	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/programs/pane-look	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/programs/pane-look/checklist.md	c9c86cdbc25924527ab3cdd0b2cb0672c487b7cfb7cb795f61971f3ad56ba13a	-rw-r--r-- regular file 4162
+/home/hruzam/.germline/programs/pane-look/controller.md	88b4eecf02e803f0df1b4bc1ca39015a71f36dfaa79712d6a6795a9e9c969be6	-rw-r--r-- regular file 5429
+/home/hruzam/.germline/programs/pane-look/scripts	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/programs/pane-look/scripts/look.sh	16853fa6d388c4f675b6885d590e1d85c4fe591d0620f3e0bafc3e03a3ced69c	-rwxr-xr-x regular file 4508
+/home/hruzam/.germline/programs/pane-look/tests	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/programs/pane-look/tests/test_look.py	0f9f6d7d4cd110a5aa4b151079f486b3593a2349eff001c56424f7be8baebabc	-rw-r--r-- regular file 8929
+/home/hruzam/.germline/programs/pane-look/tests/test_suggestions.py	2ad2bb9fbc4c421f238049a2b02f87c42df6ea0d182a02cc111ba70b3eebf332	-rw-r--r-- regular file 4596
+/home/hruzam/.germline/programs/private-rsync	-	drwx------ directory 4096
+/home/hruzam/.germline/programs/private-rsync/controller.md	009172667ec886ee6eecd5f6c24db460852c7cd916823fc56f6cf0913fb9c317	-rw------- regular file 5842
+/home/hruzam/.germline/skills	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/skills/germline	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/skills/germline/scripts	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/skills/germline/scripts/load.py	a7e7017c657fdb8e44a296f43e9c3bc1ca1334d0e87bac8e6e276fb2f2365c57	-rw-r--r-- regular file 4105
+/home/hruzam/.germline/skills/germline/tests	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/skills/germline/tests/test_load.py	0131f644e01794c006b77d8d0960b37b67ae564ef6555ee2b69943eb9e195424	-rw-r--r-- regular file 5707
+/home/hruzam/.germline/skills/skill.buffering-cycle.md	e3a2e697fe12b6bf9c5a81e76e404c3fb3c98918927dfe9b720c6e17200e2511	-rw-r--r-- regular file 1914
+/home/hruzam/.germline/skills/skill.build-thinking.md	046664c28989ae8f1940f0ead2686277e6aae598c835de3c32a2006b3f6c21c0	-rw-r--r-- regular file 4954
+/home/hruzam/.germline/skills/skill.germline.md	21c8f45dacfbbce326fc18c87d0f34b7983761376abe1e8affeda36ef5356a58	-rw-r--r-- regular file 2503
+/home/hruzam/.germline/tunnel	-	drwxr-xr-x directory 4096
+/home/hruzam/.germline/tunnel/tunnel.preamble.md	f84e51ebe25022802319595e5f8cc3f48d362310af4a77a30e54e68067832ca3	-rw-r--r-- regular file 793
+/home/hruzam/.codex/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/agents/architect.toml	8219927c9bd7a34e64c884a840bda7c2df978dffd50b05397a6925413aa08d10	-rw-r--r-- regular file 1447
+/home/hruzam/.codex/agents/astrobley.toml	c49f7d32465d324ac478668b1ba63a88df2f383fafb9b639cd88c37ce4474467	-rw-r--r-- regular file 2690
+/home/hruzam/.codex/agents/challenger.toml	511c42acb7c971c964e6920f2e33ca62f9733ed5e392a6499a7cecc30a6c36d4	-rw-r--r-- regular file 1072
+/home/hruzam/.codex/agents/harness_builder.toml	adddc6c2609231165c9e9a023e4867bbdc697782ac3ef15a522b369e510da0fc	-rw-r--r-- regular file 2012
+/home/hruzam/.codex/agents/houston.toml	4d965e4212f1ddbc9d653294d3591300a8aa3762a33adf372598384b7d949b7e	-rw-r--r-- regular file 2623
+/home/hruzam/.codex/agents/implementer.toml	bb431c1c0bc5fda7e385c62a2e371df39c75155a9e21f476b6ed5c3fdd2792c7	-rw-r--r-- regular file 1463
+/home/hruzam/.codex/agents/oraculum.toml	427bba7b343235c637bfb8cc78e507571f5daf23bce5d52699b10f9a0925b3bc	-rw-r--r-- regular file 1528
+/home/hruzam/.codex/agents/researcher.toml	b25ca97fd1c7484635277fe96e4b57f7dc4218a63e767be678f981eb62c16dd8	-rw-r--r-- regular file 1384
+/home/hruzam/.codex/agents/verifier.toml	7d3294ad8c6d0f572170f22229248767f197a7ce084e7ec90f1729cd1e3b0d30	-rw-r--r-- regular file 1479
+/home/hruzam/.agents/skills	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/buffering	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/buffering/SKILL.md	bac87c0bbc340e98ba7ead7ba10f548cbc1a1e40e5ea56fca946c6be72314931	-rw-r--r-- regular file 4019
+/home/hruzam/.agents/skills/buffering/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/buffering/agents/openai.yaml	9e1c8e9fbdb37da23475f8c3027a9645776b837a72c2c8e0db5885ff13867745	-rw-r--r-- regular file 241
+/home/hruzam/.agents/skills/chatbot-port	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/chatbot-port/SKILL.md	a2d6ca2562d0da1381fea11d84e4cfbaa6c6a2b55c8bc4e29885dc416ec89303	-rw-r--r-- regular file 6099
+/home/hruzam/.agents/skills/chatbot-port/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/chatbot-port/agents/openai.yaml	a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94	-rw-r--r-- regular file 43
+/home/hruzam/.agents/skills/codex-harness	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/codex-harness/SKILL.md	9ffc84515873e5be202ad6f5ab3a06c50a0c265759a809dbddefe0fa0eb66e12	-rw-r--r-- regular file 3629
+/home/hruzam/.agents/skills/codex-harness/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/codex-harness/agents/openai.yaml	d38513cd32a73fcdce1504a1a123ae79435747c2741c02b26dd3889eed0d32b8	-rw-r--r-- regular file 217
+/home/hruzam/.agents/skills/codex-harness/references	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/codex-harness/references/cross-runtime-roles.md	ce6da2001b70752039f0aaaa77fd0352419f5fb4b01c8a81f8587fa84cc7cb82	-rw-r--r-- regular file 5041
+/home/hruzam/.agents/skills/codex-harness/references/source-map.md	2e5a72838d5d4ed65e081eab713fb47d5ef19c1dbecef09f5cc113a4e4d65b5f	-rw-r--r-- regular file 1942
+/home/hruzam/.agents/skills/cold-start-card	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/cold-start-card/SKILL.md	425c22f2c376efc01fb205520e8bb13024f1598ca1e6244b541a7bbbd86514d2	-rw-r--r-- regular file 7315
+/home/hruzam/.agents/skills/cold-start-card/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/cold-start-card/agents/openai.yaml	f63f5ff7d68ad0a2d53df27b1e89d8825b5eeb54d656b15c2a30f6b3399af66b	-rw-r--r-- regular file 217
+/home/hruzam/.agents/skills/cold-start-card/scripts	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/cold-start-card/scripts/capture-context.sh	cfd56ed08029f875d04e0210ba3e61095f84a8fc8e541ffef097733d83d6ead5	-rwxr-xr-x regular file 158
+/home/hruzam/.agents/skills/cold-start-card/scripts/capture_context.py	0f9ddce10a6d05bb61a32b9582038bb6a284209029c46169a2502824f56d90ae	-rwxr-xr-x regular file 7245
+/home/hruzam/.agents/skills/csharp	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/csharp/SKILL.md	619a238eeacd9cd50a78d19cc294b5592526fe8cd7171929bd9b22a98c464849	-rw-r--r-- regular file 4663
+/home/hruzam/.agents/skills/csharp/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/csharp/agents/openai.yaml	a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94	-rw-r--r-- regular file 43
+/home/hruzam/.agents/skills/germline	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/germline/SKILL.md	cb2d04bd9a131698cc511595740438249985f591867f99b3b4288e6e1eb443c8	-rw-r--r-- regular file 693
+/home/hruzam/.agents/skills/guide	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/guide/SKILL.md	d31ec392b80cf9565fb1374fd1860274d43ed0dd8bcd3e70f98562f53c87b2ce	-rw-r--r-- regular file 2673
+/home/hruzam/.agents/skills/issue-card	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/issue-card/SKILL.md	dcbab864dfa70023fe98ead57596e64aab407c8e95824b39798dddaedbd497b5	-rw-r--r-- regular file 5997
+/home/hruzam/.agents/skills/issue-card/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/issue-card/agents/openai.yaml	4d5caaf25891369d85a9b8dd03ccff21d7f45a27ddcaf8ccd2a60d5103c9302c	-rw-r--r-- regular file 260
+/home/hruzam/.agents/skills/medusa	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/medusa/SKILL.md	b1f6604b1bdfd2226a6eaebda4ed6dffd2f921dd0f959eed9ed36270cb686cc2	-rw-r--r-- regular file 5043
+/home/hruzam/.agents/skills/octopus	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/octopus/SKILL.md	2a393eea2ecb8492b627cb17331f37c11489fc4b191c908d85606b2cb0b7589d	-rw-r--r-- regular file 5219
+/home/hruzam/.agents/skills/polyp	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/polyp/SKILL.md	b18c5cc7e2486820b2a9867b5c8571f80c251f89af5b2858833ecf3f1a80ca16	-rw-r--r-- regular file 3774
+/home/hruzam/.agents/skills/reposoma-surgical-coding	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/reposoma-surgical-coding/SKILL.md	bec8fd38bc673e2fd95c57123a30feb8612092176efad20e264804649f57b677	-rw-r--r-- regular file 2447
+/home/hruzam/.agents/skills/therapy	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/therapy/SKILL.md	030f8f19afcaa514d4c37001b8d628a74c50fbdf46562f8d2dfb96e09f2e0192	-rw-r--r-- regular file 5319
+/home/hruzam/.agents/skills/therapy/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.agents/skills/therapy/agents/openai.yaml	4668b960dcba44be6dfe75370419bc6c6835ca55a151f312a4a167d573a8d4f1	-rw-r--r-- regular file 241
+/home/hruzam/.codex/skills	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/.codex-system-skills.marker	b080e58a2843c71016c3d57acde113ce70b7a41fd73537b669a07f5a73787ad9	-rw-r--r-- regular file 17
+/home/hruzam/.codex/skills/.system/create-statusline	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/create-statusline/SKILL.md	9c7325cd6cae5cfdee1496388344655bb29d68f955f7054c2321997a92c527f9	-rw-r--r-- regular file 2781
+/home/hruzam/.codex/skills/.system/create-statusline/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/create-statusline/agents/openai.yaml	a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94	-rw-r--r-- regular file 43
+/home/hruzam/.codex/skills/.system/create-statusline/assets	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/create-statusline/assets/statusline.py	3061f8818b600429d757a788c20cac839082cc4f4688564b80875c757208497b	-rw-r--r-- regular file 3329
+/home/hruzam/.codex/skills/.system/create-statusline/references	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/create-statusline/references/statusline.d.ts	d0cd96502c569bec877f8f8fe0982cc60159d47c04299da1565b865be572d3f0	-rw-r--r-- regular file 5391
+/home/hruzam/.codex/skills/.system/imagegen	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/imagegen/LICENSE.txt	4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9	-rw-r--r-- regular file 10776
+/home/hruzam/.codex/skills/.system/imagegen/SKILL.md	681ddb4ad6d06a2acc78a3535b583f8d0c1ea800ecda3d56370d3310fd2cd4ba	-rw-r--r-- regular file 19201
+/home/hruzam/.codex/skills/.system/imagegen/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/imagegen/agents/openai.yaml	9ca574af14580dc7a2a3dc37a1796d17f93cb8850be66501f0799ef8603e9dc0	-rw-r--r-- regular file 275
+/home/hruzam/.codex/skills/.system/imagegen/assets	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/imagegen/assets/imagegen-small.svg	cff5f34f57ff60b3ee92eaedd17b15e96dd4b9e776df3e78936c9e00d42be294	-rw-r--r-- regular file 2889
+/home/hruzam/.codex/skills/.system/imagegen/assets/imagegen.png	95952f644064eb9e890f98d8db07216347186526e4c41ad66d3420629eb86e20	-rw-r--r-- regular file 1711
+/home/hruzam/.codex/skills/.system/imagegen/references	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/imagegen/references/cli.md	ecfc2e09261a0feb3482517a5fa0ff410cb7d1958e3cbd2ac6b61586f5b81405	-rw-r--r-- regular file 9655
+/home/hruzam/.codex/skills/.system/imagegen/references/codex-network.md	c88298ca4481f6116a16fa7987434fc977f8b311c1bbc0c3d862ffd0c5981148	-rw-r--r-- regular file 1779
+/home/hruzam/.codex/skills/.system/imagegen/references/image-api.md	dc975d7af8a4888967251a0276014b4a71ea30455294944b762256373ce3e569	-rw-r--r-- regular file 6072
+/home/hruzam/.codex/skills/.system/imagegen/references/prompting.md	b210b051c775860267080941eba968212bf0ac7fce581d75c5dcc217d8293f8b	-rw-r--r-- regular file 8282
+/home/hruzam/.codex/skills/.system/imagegen/references/sample-prompts.md	70474177d151855b175c6133de2aae1d90b7f146b0dab50ec830972c47d72183	-rw-r--r-- regular file 17617
+/home/hruzam/.codex/skills/.system/imagegen/scripts	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/imagegen/scripts/image_gen.py	b4345cf835e5b593b97df6bb2b70bda493b8a97eee4cabbc99b2fa57dba9b448	-rw-r--r-- regular file 34667
+/home/hruzam/.codex/skills/.system/imagegen/scripts/remove_chroma_key.py	a5893c4bd04b21abced33731ea89d2ac428e81d92a0368eb18ffbe4fda5253e2	-rw-r--r-- regular file 13905
+/home/hruzam/.codex/skills/.system/openai-docs	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/openai-docs/LICENSE.txt	4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9	-rw-r--r-- regular file 10776
+/home/hruzam/.codex/skills/.system/openai-docs/SKILL.md	7dcd7d5ea2817d4069562a506b4381bb8b1b45f7d6ebe0e316bcaf36a341e2ac	-rw-r--r-- regular file 3064
+/home/hruzam/.codex/skills/.system/openai-docs/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/openai-docs/agents/openai.yaml	50c24c61ca46129bd3f555c37a0e4da6ad179eea2debf9176a5deba23d8a9869	-rw-r--r-- regular file 361
+/home/hruzam/.codex/skills/.system/openai-docs/assets	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/openai-docs/assets/openai-small.svg	45be1f0757eb18889eefb1e7db79668ef46a275dc4e0e78e8df5ebd7f6cdeadc	-rw-r--r-- regular file 1091
+/home/hruzam/.codex/skills/.system/openai-docs/assets/openai.png	156cc84d7332bfe95b310350bd470b690d22aa33d65340cc6c2e06022946194c	-rw-r--r-- regular file 1429
+/home/hruzam/.codex/skills/.system/openai-docs/references	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/openai-docs/references/codex-self-knowledge.md	8c8fb00e6e5cb1977924f5164684a6095427fa828bbc765225f17d9aeb79a912	-rw-r--r-- regular file 7417
+/home/hruzam/.codex/skills/.system/openai-docs/references/latest-model.md	428937a72a78f230f679836f8e893c78acc1e7a8942d75b9bbbaea23409eba13	-rw-r--r-- regular file 1578
+/home/hruzam/.codex/skills/.system/openai-docs/references/mcp-diagnostics.md	49bbd2f73df7bbd7f86c80425dea4da2d301c22046080399a36bfc0ca49509e9	-rw-r--r-- regular file 2318
+/home/hruzam/.codex/skills/.system/openai-docs/references/model-migration.md	55d44c50193c4d99d8418b580fd05a738db89f8d53165675fc23ae357347d32c	-rw-r--r-- regular file 6244
+/home/hruzam/.codex/skills/.system/openai-docs/references/model-selection.md	ba2d164abbca30435a460a0bc3a7d82398dce2bdf092705c98ba55b3f3af38a8	-rw-r--r-- regular file 1344
+/home/hruzam/.codex/skills/.system/openai-docs/references/official-docs.md	7962f2dce55089b93bde4115bb89fd42f20993c1597a2b13edd4956f463875b9	-rw-r--r-- regular file 3337
+/home/hruzam/.codex/skills/.system/openai-docs/references/prompting-guide.md	5c791edd5bfc9363cb4251ac3ccd3b1dbac3bb2a6654f78606a9d2357c97c172	-rw-r--r-- regular file 10128
+/home/hruzam/.codex/skills/.system/openai-docs/references/upgrade-guide.md	3849b20a1a85c319febf6452a7540a7a2c651ac281853b025f87ff15d610fd08	-rw-r--r-- regular file 1833
+/home/hruzam/.codex/skills/.system/openai-docs/references/upgrading-to-gpt-6-astra.md	cacacdfe0b516f7420af51df10dfa0829bf67c4a670544d58992f6ce4ac22583	-rw-r--r-- regular file 19676
+/home/hruzam/.codex/skills/.system/openai-docs/scripts	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/openai-docs/scripts/fetch-codex-manual.mjs	1ea0ca869e3fdf06e83a9972fc4c602b0505a96b22e4b0d9629656f5b545e5ff	-rw-r--r-- regular file 15668
+/home/hruzam/.codex/skills/.system/openai-docs/scripts/resolve-latest-model-info	7354dbb030ca0736dd633a7ca1b930cf640abd40370725dea3a458cb51d49523	-rw-r--r-- regular file 1038
+/home/hruzam/.codex/skills/.system/openai-docs/scripts/resolve-latest-model-info.cjs	589b89515ab63fff87efde0b9c76eb72e674582aebc3afbc29ceae09abddafe3	-rw-r--r-- regular file 3916
+/home/hruzam/.codex/skills/.system/review-agent	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/review-agent/SKILL.md	07079efd0dc76f05fade424e5dfb048dce1de2df7626e1a4f56292a4f3f92228	-rw-r--r-- regular file 2661
+/home/hruzam/.codex/skills/.system/review-agent/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/review-agent/agents/openai.yaml	4d867a46d15e36ac880176484aae160f59855340c6059b2ea6ab9fbc9af084de	-rw-r--r-- regular file 252
+/home/hruzam/.codex/skills/.system/skill-creator	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/skill-creator/SKILL.md	6656e54755638e8efcf275a472b9672eaa8a9a1b9e59dc210e275b03b59e1e66	-rw-r--r-- regular file 15311
+/home/hruzam/.codex/skills/.system/skill-creator/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/skill-creator/agents/openai.yaml	d07d21b93fcf3d4dc8d9a3399c05fc226a49a333a96d3e1c68b451b8dd9eade6	-rw-r--r-- regular file 183
+/home/hruzam/.codex/skills/.system/skill-creator/assets	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/skill-creator/assets/skill-creator-small.svg	6591bf8ea9bb9435890dbdea299e0d2bd05f3aa893a335d26e4c535e93c8e7fb	-rw-r--r-- regular file 1319
+/home/hruzam/.codex/skills/.system/skill-creator/assets/skill-creator.png	a4024b0306ddb05847e1012879d37aaf1e658205199da596f5145ed7a88d9162	-rw-r--r-- regular file 1563
+/home/hruzam/.codex/skills/.system/skill-creator/license.txt	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	-rw-r--r-- regular file 11358
+/home/hruzam/.codex/skills/.system/skill-creator/references	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/skill-creator/references/openai_yaml.md	ffac39318e408108141d40f820968e59f70434a891694f9bf1d25be8237b150c	-rw-r--r-- regular file 2356
+/home/hruzam/.codex/skills/.system/skill-creator/scripts	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/skill-creator/scripts/generate_openai_yaml.py	816df12072d74faf924d802a6599a139997e1441e90bfe4869ec304f2e5e2851	-rw-r--r-- regular file 6669
+/home/hruzam/.codex/skills/.system/skill-creator/scripts/init_skill.py	bf0656a5f9d8d8cdecf0245eaf27e1df8e0e9b6d40ccdda814eb8e3d5f6992c8	-rw-r--r-- regular file 10314
+/home/hruzam/.codex/skills/.system/skill-creator/scripts/quick_validate.py	ee6dba90f44d37171c5a6edb8095979c54919ff6822c1a907afca2e78c48738c	-rw-r--r-- regular file 4249
+/home/hruzam/.codex/skills/.system/skill-installer	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/skill-installer/LICENSE.txt	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	-rw-r--r-- regular file 11358
+/home/hruzam/.codex/skills/.system/skill-installer/SKILL.md	d68b77e5bbb34dedab89d134da52855f140fc4b4299b80104f534e3b9e98f8ee	-rw-r--r-- regular file 3367
+/home/hruzam/.codex/skills/.system/skill-installer/agents	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/skill-installer/agents/openai.yaml	5ce223d8b1070b82c42298538f1b8d376f788eb9e7a42a987e8c094070d73f0e	-rw-r--r-- regular file 221
+/home/hruzam/.codex/skills/.system/skill-installer/assets	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/skill-installer/assets/skill-installer-small.svg	3928703ff00dc1a681e7a22401843b7edcbd4b2051651ce4c43b75f7e140504e	-rw-r--r-- regular file 923
+/home/hruzam/.codex/skills/.system/skill-installer/assets/skill-installer.png	d0a230b1a79b71b858b7c215a0fbb0768d6459c14ea4ef80c61592629bf0e605	-rw-r--r-- regular file 1086
+/home/hruzam/.codex/skills/.system/skill-installer/scripts	-	drwxr-xr-x directory 4096
+/home/hruzam/.codex/skills/.system/skill-installer/scripts/github_utils.py	61c1bbe2ae217433b4b6f9f09f21aca4df52c12598068343ade719f706e4859b	-rw-r--r-- regular file 659
+/home/hruzam/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py	38f311b75664bb063808f982c600271ebc4b560830f491705190f88a94e3e781	-rw-r--r-- regular file 11917
+/home/hruzam/.codex/skills/.system/skill-installer/scripts/list-skills.py	9d6dfb2abf3afeee7f027a89fb1626b918a973da18f4eb6c25681286301beb41	-rw-r--r-- regular file 2948
+/home/hruzam/.codex/AGENTS.md	2a750d044155172461679e707786422b17c3287f9728258d20dffd7abdba95bc	-rw-r--r-- regular file 7509
+/home/hruzam/.codex/houston.config.toml	15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49	-rw-r--r-- regular file 2544
+/home/hruzam/.codex/oraculum.config.toml	ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d	-rw------- regular file 2370
+/home/hruzam/.claude/agents/flight.md	06a33a556033fba9958a7cec93c422b5d1a48371bd4231c698252665c227c0c3	-rw-r--r-- regular file 9741
+/home/hruzam/.claude/skills/octopus	ABSENT
+/home/hruzam/.claude/skills/medusa	ABSENT
+/home/hruzam/.claude/skills/track-run	-	drwxr-xr-x directory 4096
+/home/hruzam/.claude/skills/track-run/SKILL.md	d2001ebfa1ee73eadb31cad351544641b3886386bb367596490cbe96131aadd6	-rw-r--r-- regular file 4352
+/home/hruzam/.claude/skills/runbook	-	drwxr-xr-x directory 4096
+/home/hruzam/.claude/skills/runbook/SKILL.md	7425ab0cadc0d925db41058cf6f5542451ac69a52b872c980fd1661f19d57a48	-rw-r--r-- regular file 6679
+/home/hruzam/.config/zsh/session/help/ovitmugen/HELP.md	524a7166b18e24985f19930ceb1850e1c31b240b1ca62644824a774e2d7cdb17	-rw-r--r-- regular file 4991
+readlink ~/.germline: NOT-A-LINK
+germline.deployed marker: deployed 2026-12-06T08:06:15+01:00 from /home/hruzam/ia-sync (1fcddd9)
+
+## source files at pre-move worktree (~/ia-sync, HEAD 78ac7ac)
+claude/agents/flight.md	200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f	-rw-r--r-- regular file 3320
+claude/skills/medusa/SKILL.md	f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6	-rw-r--r-- regular file 1001
+claude/skills/octopus/SKILL.md	7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67	-rw-r--r-- regular file 1170
+claude/skills/track-run/SKILL.md	b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358	-rw-r--r-- regular file 4352
+codex/AGENTS.md	46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3	-rw-r--r-- regular file 7491
+codex/agents/architect.toml	8219927c9bd7a34e64c884a840bda7c2df978dffd50b05397a6925413aa08d10	-rw-r--r-- regular file 1447
+codex/agents/astrobley.toml	c49f7d32465d324ac478668b1ba63a88df2f383fafb9b639cd88c37ce4474467	-rw-r--r-- regular file 2690
+codex/agents/challenger.toml	511c42acb7c971c964e6920f2e33ca62f9733ed5e392a6499a7cecc30a6c36d4	-rw-r--r-- regular file 1072
+codex/agents/harness_builder.toml	adddc6c2609231165c9e9a023e4867bbdc697782ac3ef15a522b369e510da0fc	-rw-r--r-- regular file 2012
+codex/agents/houston.toml	4d965e4212f1ddbc9d653294d3591300a8aa3762a33adf372598384b7d949b7e	-rw-r--r-- regular file 2623
+codex/agents/implementer.toml	bb431c1c0bc5fda7e385c62a2e371df39c75155a9e21f476b6ed5c3fdd2792c7	-rw-r--r-- regular file 1463
+codex/agents/oraculum.toml	427bba7b343235c637bfb8cc78e507571f5daf23bce5d52699b10f9a0925b3bc	-rw-r--r-- regular file 1528
+codex/agents/researcher.toml	b25ca97fd1c7484635277fe96e4b57f7dc4218a63e767be678f981eb62c16dd8	-rw-r--r-- regular file 1384
+codex/agents/verifier.toml	7d3294ad8c6d0f572170f22229248767f197a7ce084e7ec90f1729cd1e3b0d30	-rw-r--r-- regular file 1479
+codex/profiles/houston.config.toml	15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49	-rw-r--r-- regular file 2544
+codex/profiles/oraculum.config.toml	ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d	-rw-r--r-- regular file 2370
+codex/skills/buffering/SKILL.md	bac87c0bbc340e98ba7ead7ba10f548cbc1a1e40e5ea56fca946c6be72314931	-rw-r--r-- regular file 4019
+codex/skills/buffering/agents/openai.yaml	9e1c8e9fbdb37da23475f8c3027a9645776b837a72c2c8e0db5885ff13867745	-rw-r--r-- regular file 241
+codex/skills/chatbot-port/SKILL.md	a2d6ca2562d0da1381fea11d84e4cfbaa6c6a2b55c8bc4e29885dc416ec89303	-rw-r--r-- regular file 6099
+codex/skills/chatbot-port/agents/openai.yaml	a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94	-rw-r--r-- regular file 43
+codex/skills/codex-harness/SKILL.md	9ffc84515873e5be202ad6f5ab3a06c50a0c265759a809dbddefe0fa0eb66e12	-rw-r--r-- regular file 3629
+codex/skills/codex-harness/agents/openai.yaml	d38513cd32a73fcdce1504a1a123ae79435747c2741c02b26dd3889eed0d32b8	-rw-r--r-- regular file 217
+codex/skills/codex-harness/references/cross-runtime-roles.md	1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43	-rw-r--r-- regular file 4854
+codex/skills/codex-harness/references/source-map.md	2e5a72838d5d4ed65e081eab713fb47d5ef19c1dbecef09f5cc113a4e4d65b5f	-rw-r--r-- regular file 1942
+codex/skills/cold-start-card/SKILL.md	425c22f2c376efc01fb205520e8bb13024f1598ca1e6244b541a7bbbd86514d2	-rw-r--r-- regular file 7315
+codex/skills/cold-start-card/agents/openai.yaml	f63f5ff7d68ad0a2d53df27b1e89d8825b5eeb54d656b15c2a30f6b3399af66b	-rw-r--r-- regular file 217
+codex/skills/cold-start-card/scripts/capture-context.sh	cfd56ed08029f875d04e0210ba3e61095f84a8fc8e541ffef097733d83d6ead5	-rwxr-xr-x regular file 158
+codex/skills/cold-start-card/scripts/capture_context.py	0f9ddce10a6d05bb61a32b9582038bb6a284209029c46169a2502824f56d90ae	-rwxr-xr-x regular file 7245
+codex/skills/csharp/SKILL.md	619a238eeacd9cd50a78d19cc294b5592526fe8cd7171929bd9b22a98c464849	-rw-r--r-- regular file 4663
+codex/skills/csharp/agents/openai.yaml	a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94	-rw-r--r-- regular file 43
+codex/skills/germline/SKILL.md	cb2d04bd9a131698cc511595740438249985f591867f99b3b4288e6e1eb443c8	-rw-r--r-- regular file 693
+codex/skills/guide/SKILL.md	d31ec392b80cf9565fb1374fd1860274d43ed0dd8bcd3e70f98562f53c87b2ce	-rw-r--r-- regular file 2673
+codex/skills/issue-card/SKILL.md	dcbab864dfa70023fe98ead57596e64aab407c8e95824b39798dddaedbd497b5	-rw-r--r-- regular file 5997
+codex/skills/issue-card/agents/openai.yaml	4d5caaf25891369d85a9b8dd03ccff21d7f45a27ddcaf8ccd2a60d5103c9302c	-rw-r--r-- regular file 260
+codex/skills/medusa/SKILL.md	251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835	-rw-r--r-- regular file 726
+codex/skills/octopus/SKILL.md	c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341	-rw-r--r-- regular file 710
+codex/skills/polyp/SKILL.md	b18c5cc7e2486820b2a9867b5c8571f80c251f89af5b2858833ecf3f1a80ca16	-rw-r--r-- regular file 3774
+codex/skills/reposoma-surgical-coding/SKILL.md	bec8fd38bc673e2fd95c57123a30feb8612092176efad20e264804649f57b677	-rw-r--r-- regular file 2447
+codex/skills/therapy/SKILL.md	030f8f19afcaa514d4c37001b8d628a74c50fbdf46562f8d2dfb96e09f2e0192	-rw-r--r-- regular file 5319
+codex/skills/therapy/agents/openai.yaml	4668b960dcba44be6dfe75370419bc6c6835ca55a151f312a4a167d573a8d4f1	-rw-r--r-- regular file 241
+deploy.sh	add228e025caceb5c2eb95e9ea55217752945e68a5d8f3dfc1df60a06eaae57a	-rwxr-xr-x regular file 22455
+germline/CHATBOT.md	388467d66aeebee34c0b5adcc3e543e9dc714aea228cef6e3caaeba045dee76f	-rw-r--r-- regular file 2548
+germline/README.md	05ab981f5e4a7f6cdee676158bd0794e9c85289b3302f19243e33be0b334155c	-rw-r--r-- regular file 3039
+germline/agents/flight/binding.claude.md	bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6	-rw-r--r-- regular file 3371
+germline/agents/flight/binding.codex.md	83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5	-rw-r--r-- regular file 4348
+germline/agents/flight/cards/plan.md	5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715	-rw-r--r-- regular file 4537
+germline/agents/flight/cards/work.md	8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567	-rw-r--r-- regular file 4607
+germline/agents/flight/identity.md	cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237	-rw-r--r-- regular file 4866
+germline/agents/houston/binding.claude.md	2e8bc57ca97d5d8dd7b1b2f147ee78c147a23503ae8e5dc9915ac3b4124568e0	-rw-r--r-- regular file 6617
+germline/agents/houston/binding.codex.md	f171589645e42d93fac515e70240296f54d7d9fe6c4a390e273489ebd1491915	-rw-r--r-- regular file 8021
+germline/agents/houston/cards/audit.md	6f8c092909e471bb2a95e37f3b698fa03aae2b07b083a2286b0fc3810cba2c1f	-rw-r--r-- regular file 2311
+germline/agents/houston/cards/consult.md	9b0aa73106497ccda4b92605bea4972e6df2ebed75765d3b9bdf14ac82dd117c	-rw-r--r-- regular file 2983
+germline/agents/houston/cards/sitting.md	34fe2073bb8022e0750d4f41c4e8abbe7bb954dd4ae400d1664e1749569978b3	-rw-r--r-- regular file 1570
+germline/agents/houston/identity.md	d7c8837a0a6fdbece78f0500107deb684b36ec0135bd7a0e6462158ef7be94e6	-rw-r--r-- regular file 10396
+germline/agents/oraculum/binding.claude.md	2b99c5845b6b87998f157dc39d54e4f6012ad7a66960e24464465f65d45bbf25	-rw-r--r-- regular file 2772
+germline/agents/oraculum/binding.codex.md	0d7414e522624240e5d701b5cfe84a4607bc82f5427155310f91f6a67dec8c17	-rw-r--r-- regular file 4340
+germline/agents/oraculum/identity.md	05c9a4bae5f6c071b0f71c1d331f4f64e3844ff8376ab02d911ee5f0c47242ca	-rw-r--r-- regular file 7056
+germline/programs/pane-look/checklist.md	c9c86cdbc25924527ab3cdd0b2cb0672c487b7cfb7cb795f61971f3ad56ba13a	-rw-r--r-- regular file 4162
+germline/programs/pane-look/controller.md	88b4eecf02e803f0df1b4bc1ca39015a71f36dfaa79712d6a6795a9e9c969be6	-rw-r--r-- regular file 5429
+germline/programs/pane-look/scripts/look.sh	16853fa6d388c4f675b6885d590e1d85c4fe591d0620f3e0bafc3e03a3ced69c	-rwxr-xr-x regular file 4508
+germline/programs/pane-look/tests/test_look.py	0f9f6d7d4cd110a5aa4b151079f486b3593a2349eff001c56424f7be8baebabc	-rw-r--r-- regular file 8929
+germline/programs/pane-look/tests/test_suggestions.py	2ad2bb9fbc4c421f238049a2b02f87c42df6ea0d182a02cc111ba70b3eebf332	-rw-r--r-- regular file 4596
+germline/programs/private-rsync/controller.md	009172667ec886ee6eecd5f6c24db460852c7cd916823fc56f6cf0913fb9c317	-rw------- regular file 5842
+germline/skills/germline/scripts/load.py	a7e7017c657fdb8e44a296f43e9c3bc1ca1334d0e87bac8e6e276fb2f2365c57	-rw-r--r-- regular file 4105
+germline/skills/germline/tests/test_load.py	0131f644e01794c006b77d8d0960b37b67ae564ef6555ee2b69943eb9e195424	-rw-r--r-- regular file 5707
+germline/skills/skill.buffering-cycle.md	e3a2e697fe12b6bf9c5a81e76e404c3fb3c98918927dfe9b720c6e17200e2511	-rw-r--r-- regular file 1914
+germline/skills/skill.build-thinking.md	046664c28989ae8f1940f0ead2686277e6aae598c835de3c32a2006b3f6c21c0	-rw-r--r-- regular file 4954
+germline/skills/skill.germline.md	21c8f45dacfbbce326fc18c87d0f34b7983761376abe1e8affeda36ef5356a58	-rw-r--r-- regular file 2503
+germline/tunnel/tunnel.preamble.md	f84e51ebe25022802319595e5f8cc3f48d362310af4a77a30e54e68067832ca3	-rw-r--r-- regular file 793
+zsh/session/help/ovitmugen/HELP.md	b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f	-rw-r--r-- regular file 4991
+
+## protected-state baseline (sha256 / size / mode / mtime only)
+/home/hruzam/.claude/settings.json	5e05ff2763f13f2d73684961476cceed1d68baeb9cd80dc612386d4873aee1a4	1892 B -rw-r--r-- mtime=2026-12-06 08:16:46.480998054 +0100
+/home/hruzam/.claude/.credentials.json	12b8625a7d38efe48e4e1bdf84b6e4e9510277e0aebf11a8991dc38b375fcf3e	9125 B -rw------- mtime=2026-12-06 08:06:17.736442826 +0100
+/home/hruzam/.codex/auth.json	524fbc1383ab7a8cc1fb912d0c133a3e8e81769c658c64e14c1fee5e03df7a55	4120 B -rw------- mtime=2026-12-02 14:35:13.480522073 +0100
+/home/hruzam/.codex/config.toml	d1aa3a17d079f7e45463b2867e5a192084e550fd422672ea4b50eb2921ee1020	2029 B -rw------- mtime=2026-11-21 11:13:01.563020279 +0100
+/home/hruzam/.gemini/settings.json	8676dcc94a48d2b07f9eacae91e848477243cc0120790fac1d07dfd06a64e8ce	226 B -rw-r--r-- mtime=2026-08-20 23:38:21.673237967 +0200
+
+## ls -la ~/.claude/skills/runbook
+total 16
+drwxr-xr-x  2 hruzam hruzam 4096 Sep 17 17:22 .
+drwxr-xr-x 38 hruzam hruzam 4096 Dec  2 10:35 ..
+-rw-r--r--  1 hruzam hruzam 6679 Sep 17 17:22 SKILL.md
+
+## ~/.codex .bak-* listing (names, mtime)
+-rw-r--r--  1 hruzam hruzam      3115 2026-08-08T06:32:09 AGENTS.md.bak-2026-08-08
+-rw-r--r--  1 hruzam hruzam      3115 2026-08-15T07:58:32 AGENTS.md.bak-2026-08-15
+-rw-r--r--  1 hruzam hruzam      3115 2026-08-20T01:48:52 AGENTS.md.bak-2026-08-20
+-rw-r--r--  1 hruzam hruzam      3115 2026-08-21T16:26:58 AGENTS.md.bak-2026-08-21
+-rw-r--r--  1 hruzam hruzam      3115 2026-08-24T04:41:58 AGENTS.md.bak-2026-08-24
+-rw-r--r--  1 hruzam hruzam      6164 2026-08-27T01:08:30 AGENTS.md.bak-2026-08-27
+-rw-r--r--  1 hruzam hruzam      6164 2026-08-28T04:35:45 AGENTS.md.bak-2026-08-28
+-rw-r--r--  1 hruzam hruzam      6438 2026-08-31T18:19:52 AGENTS.md.bak-2026-08-31
+-rw-r--r--  1 hruzam hruzam      6438 2026-09-01T09:08:12 AGENTS.md.bak-2026-09-01
+-rw-r--r--  1 hruzam hruzam      6438 2026-09-02T12:28:33 AGENTS.md.bak-2026-09-02
+-rw-r--r--  1 hruzam hruzam      6438 2026-09-03T11:31:16 AGENTS.md.bak-2026-09-03
+-rw-r--r--  1 hruzam hruzam      6438 2026-09-04T00:56:36 AGENTS.md.bak-2026-09-04
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-05T23:09:16 AGENTS.md.bak-2026-09-05
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-06T12:13:41 AGENTS.md.bak-2026-09-06
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-09T16:44:14 AGENTS.md.bak-2026-09-09
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-10T00:43:18 AGENTS.md.bak-2026-09-10
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-12T05:22:59 AGENTS.md.bak-2026-09-12
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-13T23:47:14 AGENTS.md.bak-2026-09-13
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-16T01:38:41 AGENTS.md.bak-2026-09-16
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-17T11:57:34 AGENTS.md.bak-2026-09-17
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-18T16:35:56 AGENTS.md.bak-2026-09-18
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-20T01:25:16 AGENTS.md.bak-2026-09-20
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-22T03:01:57 AGENTS.md.bak-2026-09-22
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-23T04:57:24 AGENTS.md.bak-2026-09-23
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-24T14:21:32 AGENTS.md.bak-2026-09-24
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-25T04:22:49 AGENTS.md.bak-2026-09-25
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-26T11:24:26 AGENTS.md.bak-2026-09-26
+-rw-r--r--  1 hruzam hruzam      6453 2026-09-29T05:14:13 AGENTS.md.bak-2026-09-29
+-rw-r--r--  1 hruzam hruzam      6453 2026-10-02T05:29:05 AGENTS.md.bak-2026-10-02
+-rw-r--r--  1 hruzam hruzam      6453 2026-10-03T02:46:20 AGENTS.md.bak-2026-10-03
+-rw-r--r--  1 hruzam hruzam      6453 2026-10-05T01:59:35 AGENTS.md.bak-2026-10-05
+-rw-r--r--  1 hruzam hruzam      6453 2026-10-07T02:58:15 AGENTS.md.bak-2026-10-07
+-rw-r--r--  1 hruzam hruzam      6453 2026-10-08T02:14:50 AGENTS.md.bak-2026-10-08
+-rw-r--r--  1 hruzam hruzam      6453 2026-10-12T14:16:38 AGENTS.md.bak-2026-10-12
+-rw-r--r--  1 hruzam hruzam      6453 2026-10-13T02:55:34 AGENTS.md.bak-2026-10-13
+-rw-r--r--  1 hruzam hruzam      6453 2026-10-15T15:08:31 AGENTS.md.bak-2026-10-15
+-rw-r--r--  1 hruzam hruzam      6453 2026-10-16T19:32:24 AGENTS.md.bak-2026-10-16
+-rw-r--r--  1 hruzam hruzam      7060 2026-10-17T06:49:53 AGENTS.md.bak-2026-10-17
+-rw-r--r--  1 hruzam hruzam      7070 2026-10-20T21:04:48 AGENTS.md.bak-2026-10-20
+-rw-r--r--  1 hruzam hruzam      7070 2026-10-21T19:20:58 AGENTS.md.bak-2026-10-21
+-rw-r--r--  1 hruzam hruzam      7070 2026-10-22T02:43:24 AGENTS.md.bak-2026-10-22
+-rw-r--r--  1 hruzam hruzam      7070 2026-10-26T23:06:42 AGENTS.md.bak-2026-10-26
+-rw-r--r--  1 hruzam hruzam      7352 2026-10-27T02:19:40 AGENTS.md.bak-2026-10-27
+-rw-r--r--  1 hruzam hruzam      7389 2026-10-29T02:38:11 AGENTS.md.bak-2026-10-29
+-rw-r--r--  1 hruzam hruzam      7389 2026-11-02T23:14:46 AGENTS.md.bak-2026-11-02
+-rw-r--r--  1 hruzam hruzam      7389 2026-11-03T04:56:03 AGENTS.md.bak-2026-11-03
+-rw-r--r--  1 hruzam hruzam      7389 2026-11-19T20:10:19 AGENTS.md.bak-2026-11-19
+-rw-r--r--  1 hruzam hruzam      7389 2026-11-23T20:23:47 AGENTS.md.bak-2026-11-23
+-rw-r--r--  1 hruzam hruzam      7389 2026-11-25T19:48:23 AGENTS.md.bak-2026-11-25
+-rw-r--r--  1 hruzam hruzam      7389 2026-12-02T03:50:18 AGENTS.md.bak-2026-12-02
+-rw-r--r--  1 hruzam hruzam      7509 2026-12-06T08:06:16 AGENTS.md.bak-2026-12-06
+-rw-r--r--  1 hruzam hruzam      2268 2026-10-13T02:55:34 houston.config.toml.bak-2026-10-13
+-rw-r--r--  1 hruzam hruzam      2544 2026-10-15T15:08:31 houston.config.toml.bak-2026-10-15
+-rw-r--r--  1 hruzam hruzam      2544 2026-10-16T19:32:24 houston.config.toml.bak-2026-10-16
+-rw-r--r--  1 hruzam hruzam      2544 2026-10-17T06:49:53 houston.config.toml.bak-2026-10-17
+-rw-r--r--  1 hruzam hruzam      2544 2026-10-20T21:04:48 houston.config.toml.bak-2026-10-20
+-rw-r--r--  1 hruzam hruzam      2544 2026-10-21T19:20:58 houston.config.toml.bak-2026-10-21
+-rw-r--r--  1 hruzam hruzam      2544 2026-10-22T02:43:24 houston.config.toml.bak-2026-10-22
+-rw-r--r--  1 hruzam hruzam      2544 2026-10-26T23:06:42 houston.config.toml.bak-2026-10-26
+-rw-r--r--  1 hruzam hruzam      2544 2026-10-27T02:19:40 houston.config.toml.bak-2026-10-27
+-rw-r--r--  1 hruzam hruzam      2544 2026-10-29T02:38:11 houston.config.toml.bak-2026-10-29
+-rw-r--r--  1 hruzam hruzam      2544 2026-11-02T23:14:46 houston.config.toml.bak-2026-11-02
+-rw-r--r--  1 hruzam hruzam      2544 2026-11-03T04:56:03 houston.config.toml.bak-2026-11-03
+-rw-r--r--  1 hruzam hruzam      2544 2026-11-19T20:10:19 houston.config.toml.bak-2026-11-19
+-rw-r--r--  1 hruzam hruzam      2544 2026-11-23T20:23:47 houston.config.toml.bak-2026-11-23
+-rw-r--r--  1 hruzam hruzam      2544 2026-11-25T19:48:24 houston.config.toml.bak-2026-11-25
+-rw-r--r--  1 hruzam hruzam      2544 2026-12-02T03:50:18 houston.config.toml.bak-2026-12-02
+-rw-r--r--  1 hruzam hruzam      2544 2026-12-06T08:06:16 houston.config.toml.bak-2026-12-06
+-rw-r--r--  1 hruzam hruzam      1388 2026-10-27T02:19:40 oraculum.config.toml.bak-2026-10-27
+-rw-------  1 hruzam hruzam      1516 2026-10-29T02:38:11 oraculum.config.toml.bak-2026-10-29
+-rw-------  1 hruzam hruzam      2464 2026-11-02T23:14:46 oraculum.config.toml.bak-2026-11-02
+-rw-------  1 hruzam hruzam      2370 2026-11-03T04:56:03 oraculum.config.toml.bak-2026-11-03
+-rw-------  1 hruzam hruzam      2431 2026-11-19T20:10:19 oraculum.config.toml.bak-2026-11-19
+-rw-------  1 hruzam hruzam      2370 2026-11-23T20:23:47 oraculum.config.toml.bak-2026-11-23
+-rw-------  1 hruzam hruzam      2370 2026-11-25T19:48:24 oraculum.config.toml.bak-2026-11-25
+-rw-------  1 hruzam hruzam      2370 2026-12-02T03:50:18 oraculum.config.toml.bak-2026-12-02
+-rw-------  1 hruzam hruzam      2370 2026-12-06T08:06:16 oraculum.config.toml.bak-2026-12-06
+## pending office mail
+total 16
+drwxr-xr-x 2 hruzam hruzam 4096 Dec  6 09:03 .
+drwxr-xr-x 4 hruzam hruzam 4096 Nov 19 19:54 ..
+-rw-r--r-- 1 hruzam hruzam 2958 Dec  6 09:03 home.ACTION-FIRST.flight-octopus.2026-12-06.md
+-rw-r--r-- 1 hruzam hruzam 1766 Nov 19 19:55 trajectory.registry-and-zram.2026-11-13.md
+# end 2026-12-06T08:21:05Z

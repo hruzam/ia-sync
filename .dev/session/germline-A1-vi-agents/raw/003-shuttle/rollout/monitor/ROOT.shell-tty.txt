@@ -1,0 +1,8 @@
+# Normalized terminal transcript: CRLF to LF, ANSI color and trailing blanks removed.
+# Original SHA256: 1a59a0d1fd60191e80ca0ac1cf47e22017b60747c8e1781c822207fe15ac6ac5
+# Raw host-local custody on home: /home/hruzam/.local/state/ia-sync/flight-rollout-integration-20261206/shell/monitor.ROOT.shell-tty.raw.txt
+
+gemini-line PARKED 2026-07-24 — see reposoma maintenance/codex-line/ (override: GEMINI_LINE_FORCE=1)
+[SUBSTRATES] Loaded. Available functions:
+monitor
+_rb_board

@@ -83,9 +83,7 @@ this cache does not pre-lock that design. Old Atlas cards are leads, not orders.
 The old Shuttle remains a historical project/bed-limited BUS. Group 003 now implements
 one shared Flight head identity and plan/work cards, with native readers on Claude
 and Codex (Cartan). Majkee subsequently selected Octopus as the plan entry on both
-vendors; the former Claude /runbook name is archived on home, with naming/runtime
-proof in raw/003-shuttle/NAME.octopus.md. Source 13708a0, home-only install and exact runtime scope are in
-raw/003-shuttle/RESULT.md; do not infer other-host or interactive qualification.
+vendors; the former Claude /runbook name is archived outside active discovery on monitor, home and office. Source C=b08d995 and all42 installed hashes are checked; fresh native availability/source reads and tty shells are witnessed in raw/003-shuttle/rollout/RESULT.md. Earlier full plan/work fixtures retain their recorded home/source scope. No interactive TUI, long-session or comparative-performance inference follows.
 
 Observed, home 2026-12-06: an actual shared-file read denial invalidated an initially
 claimed Claude witness. Read source/permission receipts, not quoted stamps alone.
@@ -117,3 +115,9 @@ These are pointers under ~/ia-sync/.dev/session/; resolve actual files. A3's pro
 reader/program architecture and A4/A5 pilot results are inputs with their own gates.
 Do not turn this plain Markdown cache into a registry, retrieval service or new
 authority mechanism. No blanket full transcript reread is required on every entry.
+
+## Checked rollout lessons · 003, 2026-12-06
+
+Observed at deploy.sh add228e0 and C=b08d995 on monitor/home/office: scoped germline/Codex legs preserve unrelated settings. Rsync legs provide no per-run backup; copy_file rewrites even “same” profiles and keeps an existing same-day backup. Cover both profiles, marker, old backups, absence/type/mode facts in a run-local backup before writing. Recheck actual content hashes, not equal-length name sizes. Invalidate this procedure on changed deploy script/targets or unaccounted live drift; receipts: raw/003-shuttle/rollout/{monitor,office}/stage-bc.summary.md.
+
+Observed CLI probes: non-interactive SSH PATH omitted the vendor binaries, and claude-p consumed an open driver stdin. Use verified absolute binaries/PATH and closed stdin. Normal user-source discovery is needed for Claude skill registration; restricted/source-empty cases are not name proof. Older Codex JSON has no skill registry event: actual source reads establish only source uptake. Raw streams stay host-local, compact proofs preserve exact hashes/limits. Refresh on changed CLI/source/entry assumptions; evidence is in the same rollout result, not a new global rule.

@@ -1,0 +1,174 @@
+{
+  "stage": "verified",
+  "host": "hruzam-mntr",
+  "started_utc": "2026-12-06T08:10:36Z",
+  "marker": "6b8f733e",
+  "release": "rollout/releases/monitor.stage-bc.json",
+  "source_commit": "b08d9957879dfc84c3908c6c3e3ee440a211631a",
+  "targets": [
+    {
+      "kind": "germline",
+      "target": "/home/hruzam/.germline/agents/flight/binding.claude.md",
+      "source": "germline/agents/flight/binding.claude.md",
+      "before": "live=ABSENT"
+    },
+    {
+      "kind": "germline",
+      "target": "/home/hruzam/.germline/agents/flight/binding.codex.md",
+      "source": "germline/agents/flight/binding.codex.md",
+      "before": "live=ABSENT"
+    },
+    {
+      "kind": "germline",
+      "target": "/home/hruzam/.germline/agents/flight/identity.md",
+      "source": "germline/agents/flight/identity.md",
+      "before": "live=ABSENT"
+    },
+    {
+      "kind": "germline",
+      "target": "/home/hruzam/.germline/agents/flight/cards/plan.md",
+      "source": "germline/agents/flight/cards/plan.md",
+      "before": "live=ABSENT"
+    },
+    {
+      "kind": "germline",
+      "target": "/home/hruzam/.germline/agents/flight/cards/work.md",
+      "source": "germline/agents/flight/cards/work.md",
+      "before": "live=ABSENT"
+    },
+    {
+      "kind": "germline",
+      "target": "/home/hruzam/.germline/programs/pane-look/checklist.md",
+      "source": "germline/programs/pane-look/checklist.md",
+      "before": "live=6343a532c259ced62752f3ed48a062908b85885ac0e68e295e6a85658c9faafa|-rw-r--r-- file"
+    },
+    {
+      "kind": "germline",
+      "target": "/home/hruzam/.germline/programs/pane-look/controller.md",
+      "source": "germline/programs/pane-look/controller.md",
+      "before": "live=51036598a7e7d422288a83a6077b77241752da193c3c76c0041827ef891f0333|-rw-r--r-- file"
+    },
+    {
+      "kind": "germline",
+      "target": "/home/hruzam/.germline/programs/pane-look/scripts/look.sh",
+      "source": "germline/programs/pane-look/scripts/look.sh",
+      "before": "live=40e89e1b3128e5905493cde12a1fc86d968dc3f15e249d5047be808024e3dfc7|-rwxr-xr-x file"
+    },
+    {
+      "kind": "germline",
+      "target": "/home/hruzam/.germline/programs/pane-look/tests/test_look.py",
+      "source": "germline/programs/pane-look/tests/test_look.py",
+      "before": "live=28da460f86babe288436c57e29922484b2e4bd1c836007dad2da955b9caafcde|-rw-r--r-- file"
+    },
+    {
+      "kind": "germline",
+      "target": "/home/hruzam/.germline/programs/pane-look/tests/test_suggestions.py",
+      "source": "germline/programs/pane-look/tests/test_suggestions.py",
+      "before": "live=ABSENT"
+    },
+    {
+      "kind": "codex",
+      "target": "/home/hruzam/.codex/AGENTS.md",
+      "source": "codex/AGENTS.md",
+      "before": "live=2a750d044155172461679e707786422b17c3287f9728258d20dffd7abdba95bc|-rw-r--r-- file"
+    },
+    {
+      "kind": "codex",
+      "target": "/home/hruzam/.codex/houston.config.toml",
+      "source": "codex/profiles/houston.config.toml",
+      "before": "live=15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49|-rw-r--r-- file"
+    },
+    {
+      "kind": "codex",
+      "target": "/home/hruzam/.codex/oraculum.config.toml",
+      "source": "codex/profiles/oraculum.config.toml",
+      "before": "live=ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d|-rw-r--r-- file"
+    },
+    {
+      "kind": "codex",
+      "target": "/home/hruzam/.agents/skills/codex-harness/references/cross-runtime-roles.md",
+      "source": "codex/skills/codex-harness/references/cross-runtime-roles.md",
+      "before": "live=ce6da2001b70752039f0aaaa77fd0352419f5fb4b01c8a81f8587fa84cc7cb82|-rw-r--r-- file"
+    },
+    {
+      "kind": "codex",
+      "target": "/home/hruzam/.agents/skills/medusa/SKILL.md",
+      "source": "codex/skills/medusa/SKILL.md",
+      "before": "live=b1f6604b1bdfd2226a6eaebda4ed6dffd2f921dd0f959eed9ed36270cb686cc2|-rw-r--r-- file"
+    },
+    {
+      "kind": "codex",
+      "target": "/home/hruzam/.agents/skills/octopus/SKILL.md",
+      "source": "codex/skills/octopus/SKILL.md",
+      "before": "live=2a393eea2ecb8492b627cb17331f37c11489fc4b191c908d85606b2cb0b7589d|-rw-r--r-- file"
+    },
+    {
+      "kind": "copy",
+      "target": "/home/hruzam/.claude/agents/flight.md",
+      "source": "claude/agents/flight.md",
+      "before": "live=06a33a556033fba9958a7cec93c422b5d1a48371bd4231c698252665c227c0c3|-rw-r--r-- file"
+    },
+    {
+      "kind": "copy",
+      "target": "/home/hruzam/.claude/skills/octopus/SKILL.md",
+      "source": "claude/skills/octopus/SKILL.md",
+      "before": "live=ABSENT"
+    },
+    {
+      "kind": "copy",
+      "target": "/home/hruzam/.claude/skills/medusa/SKILL.md",
+      "source": "claude/skills/medusa/SKILL.md",
+      "before": "live=ABSENT"
+    },
+    {
+      "kind": "copy",
+      "target": "/home/hruzam/.claude/skills/track-run/SKILL.md",
+      "source": "claude/skills/track-run/SKILL.md",
+      "before": "live=d2001ebfa1ee73eadb31cad351544641b3886386bb367596490cbe96131aadd6|-rw-r--r-- file"
+    },
+    {
+      "kind": "copy",
+      "target": "/home/hruzam/.config/zsh/session/help/ovitmugen/HELP.md",
+      "source": "zsh/session/help/ovitmugen/HELP.md",
+      "before": "live=524a7166b18e24985f19930ceb1850e1c31b240b1ca62644824a774e2d7cdb17|-rw-r--r-- file"
+    },
+    {
+      "kind": "retire",
+      "target": "/home/hruzam/.claude/skills/runbook/SKILL.md",
+      "source": "claude/skills/runbook/SKILL.md",
+      "before": "live=7425ab0cadc0d925db41058cf6f5542451ac69a52b872c980fd1661f19d57a48|-rw-r--r-- file"
+    }
+  ],
+  "backup": {
+    "tar": "/home/hruzam/.local/state/ia-sync/flight-rollout-20261206T080402Z/B.backup.tar",
+    "tar_sha256": "edb403e1fe968f6399dbfac3aeed7985f156d4fbdb335488363b01f2fe7eed13",
+    "contents": [
+      "/home/hruzam/.germline",
+      "/home/hruzam/.codex/agents",
+      "/home/hruzam/.agents/skills",
+      "/home/hruzam/.codex/AGENTS.md",
+      "/home/hruzam/.codex/houston.config.toml",
+      "/home/hruzam/.codex/oraculum.config.toml",
+      "/home/hruzam/.claude/agents/flight.md",
+      "/home/hruzam/.claude/skills/track-run",
+      "/home/hruzam/.claude/skills/runbook",
+      "/home/hruzam/.config/zsh/session/help/ovitmugen/HELP.md"
+    ],
+    "absent_at_backup": [
+      "/home/hruzam/.claude/skills/octopus=ABSENT",
+      "/home/hruzam/.claude/skills/medusa=ABSENT"
+    ],
+    "before_file": "/home/hruzam/.local/state/ia-sync/flight-rollout-20261206T080402Z/B.before.txt"
+  },
+  "applied_utc": "2026-12-06T08:11:08Z",
+  "after_file": "/home/hruzam/.local/state/ia-sync/flight-rollout-20261206T080402Z/B.after.txt",
+  "retirement": {
+    "basis": "C3a init skills list contains octopus (C.flight-entry.jsonl)",
+    "archive": "/home/hruzam/.local/state/ia-sync/retired-skills/runbook-20261206T081317Z",
+    "archived_skill_sha256": "7425ab0cadc0d925db41058cf6f5542451ac69a52b872c980fd1661f19d57a48",
+    "retired_utc": "2026-12-06T08:13:18Z",
+    "live_runbook": "ABSENT"
+  },
+  "finished_utc": "2026-12-06T08:14:12Z",
+  "protected_note": "settings.json, .credentials.json, codex config.toml unchanged; ~/.codex/auth.json rewritten by codex CLI natural token refresh during C3d (2026-12-06T08:13:42Z), not by deployment"
+}

@@ -1,0 +1,124 @@
+{
+  "hostname": "hruzam-mntr",
+  "node_id": "n7msXDoqQ621CNTRL",
+  "ia_sync_head": "b08d9957879dfc84c3908c6c3e3ee440a211631a",
+  "index_staged": "",
+  "live_14": [
+    {
+      "source": "germline/agents/flight/binding.codex.md",
+      "target": "/home/hruzam/.germline/agents/flight/binding.codex.md",
+      "expected": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5",
+      "actual": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5",
+      "match": true
+    },
+    {
+      "source": "germline/agents/flight/identity.md",
+      "target": "/home/hruzam/.germline/agents/flight/identity.md",
+      "expected": "cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237",
+      "actual": "cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237",
+      "match": true
+    },
+    {
+      "source": "germline/agents/flight/binding.claude.md",
+      "target": "/home/hruzam/.germline/agents/flight/binding.claude.md",
+      "expected": "bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6",
+      "actual": "bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6",
+      "match": true
+    },
+    {
+      "source": "germline/agents/flight/cards/plan.md",
+      "target": "/home/hruzam/.germline/agents/flight/cards/plan.md",
+      "expected": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715",
+      "actual": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715",
+      "match": true
+    },
+    {
+      "source": "germline/agents/flight/cards/work.md",
+      "target": "/home/hruzam/.germline/agents/flight/cards/work.md",
+      "expected": "8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567",
+      "actual": "8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567",
+      "match": true
+    },
+    {
+      "source": "claude/agents/flight.md",
+      "target": "/home/hruzam/.claude/agents/flight.md",
+      "expected": "200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f",
+      "actual": "200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f",
+      "match": true
+    },
+    {
+      "source": "claude/skills/medusa/SKILL.md",
+      "target": "/home/hruzam/.claude/skills/medusa/SKILL.md",
+      "expected": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6",
+      "actual": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6",
+      "match": true
+    },
+    {
+      "source": "codex/skills/octopus/SKILL.md",
+      "target": "/home/hruzam/.agents/skills/octopus/SKILL.md",
+      "expected": "c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341",
+      "actual": "c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341",
+      "match": true
+    },
+    {
+      "source": "codex/skills/medusa/SKILL.md",
+      "target": "/home/hruzam/.agents/skills/medusa/SKILL.md",
+      "expected": "251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835",
+      "actual": "251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835",
+      "match": true
+    },
+    {
+      "source": "codex/AGENTS.md",
+      "target": "/home/hruzam/.codex/AGENTS.md",
+      "expected": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+      "actual": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+      "match": true
+    },
+    {
+      "source": "codex/skills/codex-harness/references/cross-runtime-roles.md",
+      "target": "/home/hruzam/.agents/skills/codex-harness/references/cross-runtime-roles.md",
+      "expected": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43",
+      "actual": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43",
+      "match": true
+    },
+    {
+      "source": "claude/skills/octopus/SKILL.md",
+      "target": "/home/hruzam/.claude/skills/octopus/SKILL.md",
+      "expected": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67",
+      "actual": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67",
+      "match": true
+    },
+    {
+      "source": "claude/skills/track-run/SKILL.md",
+      "target": "/home/hruzam/.claude/skills/track-run/SKILL.md",
+      "expected": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358",
+      "actual": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358",
+      "match": true
+    },
+    {
+      "source": "zsh/session/help/ovitmugen/HELP.md",
+      "target": "/home/hruzam/.config/zsh/session/help/ovitmugen/HELP.md",
+      "expected": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f",
+      "actual": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f",
+      "match": true
+    }
+  ],
+  "all_14_match": true,
+  "runbook_active": false,
+  "callers": [
+    {
+      "name": "reposoma",
+      "HEAD": "2448a079fcd7d34359690783205ddcc767cbb597",
+      "expected_tip": "2448a079fcd7d34359690783205ddcc767cbb597",
+      "octopus_present": true,
+      "legacy_command_present": false
+    },
+    {
+      "name": "nablarva",
+      "HEAD": "61a964fca5006d0ebce124f508e99e389b29f697",
+      "expected_tip": "61a964fca5006d0ebce124f508e99e389b29f697",
+      "octopus_present": true,
+      "legacy_command_present": false
+    }
+  ]
+}

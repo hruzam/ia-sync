@@ -1,0 +1,29 @@
+{
+  "ia-sync": {
+    "HEAD": "78ac7ac6b20fef11e4b75f80cc8ee334bd0fbd1b",
+    "status": "",
+    "staged": "",
+    "index_sha256": "375500b906db9c89c73ab5abdbaaa8088c1b33e1e727635b226ccdbe633b5e21"
+  },
+  "reposoma": {
+    "HEAD": "916e1d7af8eef68e2147653d995147640517f36b",
+    "status": "",
+    "staged": "",
+    "index_sha256": "5dc7583e69a5eb635779858036d77cc7fdaecd9bb9f6ad0e9947b5757585380b"
+  },
+  "nablarva": {
+    "HEAD": "61a964fca5006d0ebce124f508e99e389b29f697",
+    "status": "",
+    "staged": "",
+    "index_sha256": "f12d7d6983e0dac5e751a669a8c5930a51ab90b8ba180553627ada9896c54d1d"
+  },
+  "source15_match": true,
+  "deploy_script_sha256": "add228e025caceb5c2eb95e9ea55217752945e68a5d8f3dfc1df60a06eaae57a",
+  "receipt_files": {
+    "A.map.txt": "5ccc5ea2f07234e5e5bf648b5a375dd5c711c1ba19f305df345dd05a7891d15a",
+    "A.snapshot.txt": "c12abf0adf4567f59bfe40049b93c22a4e12efd8ab45087522778562b7ed4590",
+    "dryrun.germline.txt": "5c8d1d6c3b5133343e09c921893e45556b9eb8135106b1ed60dbc7bda91ba5b3",
+    "dryrun.codex.txt": "5f556e8611bbacd2e86edec961a49f307abb00635abf11c4d7fba21125dc51b0",
+    "dryrun.full.txt": "7601a7471f6ec35e36cd5f499af9797ff19e8c8df541c71ab6f5490166a796f4"
+  }
+}

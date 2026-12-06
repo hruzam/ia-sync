@@ -1,3 +1,9 @@
+# Three-host naming rollout · 2026-12-06
+
+**Monitor, home and office are updated and verified.** Octopus and Medusa are available on both vendors; old active Claude Runbook is archived outside discovery on all three. Source C and both caller patches are published. [Current rollout disposition, exact receipts and limits](rollout/RESULT.md).
+
+The dated sections below retain the initial home-only state and historical names/revisions; the rollout result above supersedes their pending-other-host/publication statements.
+
 # Octopus — one planning name on both vendors
 
 2026-12-06T07:20:00.505066+00:00 · cartan-harness · Majkee’s naming ruling following the completed Flight fold.

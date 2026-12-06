@@ -1,0 +1,24 @@
+{
+  "moved_utc": "2026-12-06T08:20:57.920049+00:00",
+  "reason": "Full native CLI streams remain host-local; compact proof is portable. No credential content copied.",
+  "files": [
+    {
+      "original_repo_copy": "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/rollout/monitor/C.flight-entry.jsonl",
+      "home_host_local_custody": "/home/hruzam/.local/state/ia-sync/flight-rollout-integration-20261206/monitor/C.flight-entry.jsonl",
+      "sha256": "3c9a312555b87db1a960d31d6d6b598a2bbc014fbbd621af4fb3835817e1bdc1",
+      "monitor_original": "/home/hruzam/.local/state/ia-sync/flight-rollout-20261206T080402Z/C.flight-entry.jsonl"
+    },
+    {
+      "original_repo_copy": "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/rollout/monitor/C.claude-final.jsonl",
+      "home_host_local_custody": "/home/hruzam/.local/state/ia-sync/flight-rollout-integration-20261206/monitor/C.claude-final.jsonl",
+      "sha256": "378f46859e8291dfc5a8b972526d8c3c1acb63e623f1a5e30ba5934955295384",
+      "monitor_original": "/home/hruzam/.local/state/ia-sync/flight-rollout-20261206T080402Z/C.claude-final.jsonl"
+    },
+    {
+      "original_repo_copy": "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/rollout/monitor/C.codex.jsonl",
+      "home_host_local_custody": "/home/hruzam/.local/state/ia-sync/flight-rollout-integration-20261206/monitor/C.codex.jsonl",
+      "sha256": "431a05eb3a6deca8df8d6f2dd59e2742bf94a19795db349d2bb9a56d7edfb9cf",
+      "monitor_original": "/home/hruzam/.local/state/ia-sync/flight-rollout-20261206T080402Z/C.codex.jsonl"
+    }
+  ]
+}

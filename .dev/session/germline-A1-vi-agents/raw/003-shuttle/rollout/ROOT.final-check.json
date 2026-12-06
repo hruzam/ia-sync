@@ -1,0 +1,24 @@
+{
+  "checked_utc": "2026-12-06T08:37:25.228373+00:00",
+  "final_STATUS_sha256": "06742f9294ed49ce62a1e399fa9d23d4072cff34ab4e05039271fe7375f6abe2",
+  "yaml_parse": "OK",
+  "mandatory_fields": [
+    "active_group",
+    "checkpoint",
+    "expected",
+    "gate",
+    "holds",
+    "host",
+    "in_flight",
+    "next",
+    "phase",
+    "recovery_probe",
+    "worktree",
+    "writer"
+  ],
+  "installed_checks": 42,
+  "all_installed_match": true,
+  "production_source_checks": 15,
+  "raw_native_streams_in_portable_packet": false,
+  "ownership": "Only003 result surfaces and own journal section; older journal tail/other groups preserved"
+}

@@ -159,12 +159,12 @@ Scoped acceptance: Majkee accepts an explicitly scoped full-execution fold or re
 - [x] P1 — native working-head comparison and peer challenge recorded.
 - [x] P2 — targeted primary-source check of skills, profiles and custom-agent entry.
 - [x] P3 — team selected one shared Flight identity, native bindings, guarded Cartan reader and common plan/work cards under Majkee’s end-to-end implementation release.
-- [x] P4 — 13 source paths committed (2f4ca4a, d7b36ed, 13708a0); 12 deployed on home with backups and exact hash agreement. Thin native selectors replace duplicate posture instructions.
-- [x] P5 — actual fresh headless plan/work, ordinary entry, independent child/parser and failure-boundary receipts retained with exact source-stage limits; final audit26 ACCEPT. Interactive/default-discovery, long-session, comparative-performance and other-host claims remain unqualified.
+- [x] P4 — shared Flight and unified Octopus/Medusa source published through b08d995; 15 source paths/14 installed targets. Monitor→home→office rollout complete with backups, active Runbook retirement and 42 live hash checks.
+- [x] P5 — original home headless plan/work, independent child/parser and failure-boundary receipts remain source-scoped; audit26 ACCEPT. Fresh native availability/source reads and tty shells verified on all three hosts. Interactive TUI, long-session and comparative-performance remain unqualified. [Rollout result and limits](raw/003-shuttle/rollout/RESULT.md).
 
-Naming follow-up: [Octopus on both vendors, old entry archived on home](raw/003-shuttle/NAME.octopus.md).
+Naming follow-up: [Octopus on both vendors, old entry archived on all three hosts](raw/003-shuttle/NAME.octopus.md).
 
-Result journal, 2026-12-06: [completed fold, home installation and scoped runtime qualification](raw/003-shuttle/RESULT.md) · [corrected Flight witness](raw/003-shuttle/flight-baseline/WITNESS.md).
+Result journal, 2026-12-06: [shared fold, three-host rollout and scoped runtime qualification](raw/003-shuttle/RESULT.md) · [corrected Flight witness](raw/003-shuttle/flight-baseline/WITNESS.md).
 
 ### 004-epoch — Epoch deep researcher
 

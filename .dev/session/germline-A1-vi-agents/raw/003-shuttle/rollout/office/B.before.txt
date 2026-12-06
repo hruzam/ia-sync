@@ -1,0 +1,113 @@
+# B.before office — 2026-12-06T08:29:32Z — path  sha256|-  mode type size  link|-
+/home/hruzam/.agents/skills  -  755 directory 4096  -
+/home/hruzam/.agents/skills/buffering  -  755 directory 4096  -
+/home/hruzam/.agents/skills/buffering/SKILL.md  bac87c0bbc340e98ba7ead7ba10f548cbc1a1e40e5ea56fca946c6be72314931  644 regular file 4019  -
+/home/hruzam/.agents/skills/buffering/agents  -  755 directory 4096  -
+/home/hruzam/.agents/skills/buffering/agents/openai.yaml  9e1c8e9fbdb37da23475f8c3027a9645776b837a72c2c8e0db5885ff13867745  644 regular file 241  -
+/home/hruzam/.agents/skills/chatbot-port  -  755 directory 4096  -
+/home/hruzam/.agents/skills/chatbot-port/SKILL.md  a2d6ca2562d0da1381fea11d84e4cfbaa6c6a2b55c8bc4e29885dc416ec89303  644 regular file 6099  -
+/home/hruzam/.agents/skills/chatbot-port/agents  -  755 directory 4096  -
+/home/hruzam/.agents/skills/chatbot-port/agents/openai.yaml  a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94  644 regular file 43  -
+/home/hruzam/.agents/skills/codex-harness  -  755 directory 4096  -
+/home/hruzam/.agents/skills/codex-harness/SKILL.md  9ffc84515873e5be202ad6f5ab3a06c50a0c265759a809dbddefe0fa0eb66e12  644 regular file 3629  -
+/home/hruzam/.agents/skills/codex-harness/agents  -  755 directory 4096  -
+/home/hruzam/.agents/skills/codex-harness/agents/openai.yaml  d38513cd32a73fcdce1504a1a123ae79435747c2741c02b26dd3889eed0d32b8  644 regular file 217  -
+/home/hruzam/.agents/skills/codex-harness/references  -  755 directory 4096  -
+/home/hruzam/.agents/skills/codex-harness/references/cross-runtime-roles.md  ce6da2001b70752039f0aaaa77fd0352419f5fb4b01c8a81f8587fa84cc7cb82  644 regular file 5041  -
+/home/hruzam/.agents/skills/codex-harness/references/source-map.md  2e5a72838d5d4ed65e081eab713fb47d5ef19c1dbecef09f5cc113a4e4d65b5f  644 regular file 1942  -
+/home/hruzam/.agents/skills/cold-start-card  -  755 directory 4096  -
+/home/hruzam/.agents/skills/cold-start-card/SKILL.md  425c22f2c376efc01fb205520e8bb13024f1598ca1e6244b541a7bbbd86514d2  644 regular file 7315  -
+/home/hruzam/.agents/skills/cold-start-card/agents  -  755 directory 4096  -
+/home/hruzam/.agents/skills/cold-start-card/agents/openai.yaml  f63f5ff7d68ad0a2d53df27b1e89d8825b5eeb54d656b15c2a30f6b3399af66b  644 regular file 217  -
+/home/hruzam/.agents/skills/cold-start-card/scripts  -  755 directory 4096  -
+/home/hruzam/.agents/skills/cold-start-card/scripts/capture-context.sh  cfd56ed08029f875d04e0210ba3e61095f84a8fc8e541ffef097733d83d6ead5  755 regular file 158  -
+/home/hruzam/.agents/skills/cold-start-card/scripts/capture_context.py  0f9ddce10a6d05bb61a32b9582038bb6a284209029c46169a2502824f56d90ae  755 regular file 7245  -
+/home/hruzam/.agents/skills/csharp  -  755 directory 4096  -
+/home/hruzam/.agents/skills/csharp/SKILL.md  619a238eeacd9cd50a78d19cc294b5592526fe8cd7171929bd9b22a98c464849  644 regular file 4663  -
+/home/hruzam/.agents/skills/csharp/agents  -  755 directory 4096  -
+/home/hruzam/.agents/skills/csharp/agents/openai.yaml  a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94  644 regular file 43  -
+/home/hruzam/.agents/skills/germline  -  755 directory 4096  -
+/home/hruzam/.agents/skills/germline/SKILL.md  cb2d04bd9a131698cc511595740438249985f591867f99b3b4288e6e1eb443c8  644 regular file 693  -
+/home/hruzam/.agents/skills/guide  -  755 directory 4096  -
+/home/hruzam/.agents/skills/guide/SKILL.md  d31ec392b80cf9565fb1374fd1860274d43ed0dd8bcd3e70f98562f53c87b2ce  644 regular file 2673  -
+/home/hruzam/.agents/skills/issue-card  -  755 directory 4096  -
+/home/hruzam/.agents/skills/issue-card/SKILL.md  dcbab864dfa70023fe98ead57596e64aab407c8e95824b39798dddaedbd497b5  644 regular file 5997  -
+/home/hruzam/.agents/skills/issue-card/agents  -  755 directory 4096  -
+/home/hruzam/.agents/skills/issue-card/agents/openai.yaml  4d5caaf25891369d85a9b8dd03ccff21d7f45a27ddcaf8ccd2a60d5103c9302c  644 regular file 260  -
+/home/hruzam/.agents/skills/medusa  -  755 directory 4096  -
+/home/hruzam/.agents/skills/medusa/SKILL.md  b1f6604b1bdfd2226a6eaebda4ed6dffd2f921dd0f959eed9ed36270cb686cc2  644 regular file 5043  -
+/home/hruzam/.agents/skills/octopus  -  755 directory 4096  -
+/home/hruzam/.agents/skills/octopus/SKILL.md  2a393eea2ecb8492b627cb17331f37c11489fc4b191c908d85606b2cb0b7589d  644 regular file 5219  -
+/home/hruzam/.agents/skills/polyp  -  755 directory 4096  -
+/home/hruzam/.agents/skills/polyp/SKILL.md  b18c5cc7e2486820b2a9867b5c8571f80c251f89af5b2858833ecf3f1a80ca16  644 regular file 3774  -
+/home/hruzam/.agents/skills/reposoma-surgical-coding  -  755 directory 4096  -
+/home/hruzam/.agents/skills/reposoma-surgical-coding/SKILL.md  bec8fd38bc673e2fd95c57123a30feb8612092176efad20e264804649f57b677  644 regular file 2447  -
+/home/hruzam/.agents/skills/therapy  -  755 directory 4096  -
+/home/hruzam/.agents/skills/therapy/SKILL.md  030f8f19afcaa514d4c37001b8d628a74c50fbdf46562f8d2dfb96e09f2e0192  644 regular file 5319  -
+/home/hruzam/.agents/skills/therapy/agents  -  755 directory 4096  -
+/home/hruzam/.agents/skills/therapy/agents/openai.yaml  4668b960dcba44be6dfe75370419bc6c6835ca55a151f312a4a167d573a8d4f1  644 regular file 241  -
+/home/hruzam/.claude/agents/flight.md  06a33a556033fba9958a7cec93c422b5d1a48371bd4231c698252665c227c0c3  644 regular file 9741  -
+/home/hruzam/.claude/skills/runbook  -  755 directory 4096  -
+/home/hruzam/.claude/skills/runbook/SKILL.md  7425ab0cadc0d925db41058cf6f5542451ac69a52b872c980fd1661f19d57a48  644 regular file 6679  -
+/home/hruzam/.claude/skills/track-run  -  755 directory 4096  -
+/home/hruzam/.claude/skills/track-run/SKILL.md  d2001ebfa1ee73eadb31cad351544641b3886386bb367596490cbe96131aadd6  644 regular file 4352  -
+/home/hruzam/.codex/AGENTS.md  2a750d044155172461679e707786422b17c3287f9728258d20dffd7abdba95bc  644 regular file 7509  -
+/home/hruzam/.codex/AGENTS.md.bak-2026-12-06  2a750d044155172461679e707786422b17c3287f9728258d20dffd7abdba95bc  644 regular file 7509  -
+/home/hruzam/.codex/agents  -  755 directory 4096  -
+/home/hruzam/.codex/agents/architect.toml  8219927c9bd7a34e64c884a840bda7c2df978dffd50b05397a6925413aa08d10  644 regular file 1447  -
+/home/hruzam/.codex/agents/astrobley.toml  c49f7d32465d324ac478668b1ba63a88df2f383fafb9b639cd88c37ce4474467  644 regular file 2690  -
+/home/hruzam/.codex/agents/challenger.toml  511c42acb7c971c964e6920f2e33ca62f9733ed5e392a6499a7cecc30a6c36d4  644 regular file 1072  -
+/home/hruzam/.codex/agents/harness_builder.toml  adddc6c2609231165c9e9a023e4867bbdc697782ac3ef15a522b369e510da0fc  644 regular file 2012  -
+/home/hruzam/.codex/agents/houston.toml  4d965e4212f1ddbc9d653294d3591300a8aa3762a33adf372598384b7d949b7e  644 regular file 2623  -
+/home/hruzam/.codex/agents/implementer.toml  bb431c1c0bc5fda7e385c62a2e371df39c75155a9e21f476b6ed5c3fdd2792c7  644 regular file 1463  -
+/home/hruzam/.codex/agents/oraculum.toml  427bba7b343235c637bfb8cc78e507571f5daf23bce5d52699b10f9a0925b3bc  644 regular file 1528  -
+/home/hruzam/.codex/agents/researcher.toml  b25ca97fd1c7484635277fe96e4b57f7dc4218a63e767be678f981eb62c16dd8  644 regular file 1384  -
+/home/hruzam/.codex/agents/verifier.toml  7d3294ad8c6d0f572170f22229248767f197a7ce084e7ec90f1729cd1e3b0d30  644 regular file 1479  -
+/home/hruzam/.codex/houston.config.toml  15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49  644 regular file 2544  -
+/home/hruzam/.codex/houston.config.toml.bak-2026-12-06  15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49  644 regular file 2544  -
+/home/hruzam/.codex/oraculum.config.toml  ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d  600 regular file 2370  -
+/home/hruzam/.codex/oraculum.config.toml.bak-2026-12-06  ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d  600 regular file 2370  -
+/home/hruzam/.config/zsh/session/help/ovitmugen/HELP.md  524a7166b18e24985f19930ceb1850e1c31b240b1ca62644824a774e2d7cdb17  644 regular file 4991  -
+/home/hruzam/.germline  -  755 directory 4096  -
+/home/hruzam/.germline/CHATBOT.md  388467d66aeebee34c0b5adcc3e543e9dc714aea228cef6e3caaeba045dee76f  644 regular file 2548  -
+/home/hruzam/.germline/README.md  05ab981f5e4a7f6cdee676158bd0794e9c85289b3302f19243e33be0b334155c  644 regular file 3039  -
+/home/hruzam/.germline/agents  -  755 directory 4096  -
+/home/hruzam/.germline/agents/houston  -  755 directory 4096  -
+/home/hruzam/.germline/agents/houston/binding.claude.md  2e8bc57ca97d5d8dd7b1b2f147ee78c147a23503ae8e5dc9915ac3b4124568e0  644 regular file 6617  -
+/home/hruzam/.germline/agents/houston/binding.codex.md  f171589645e42d93fac515e70240296f54d7d9fe6c4a390e273489ebd1491915  644 regular file 8021  -
+/home/hruzam/.germline/agents/houston/cards  -  755 directory 4096  -
+/home/hruzam/.germline/agents/houston/cards/audit.md  6f8c092909e471bb2a95e37f3b698fa03aae2b07b083a2286b0fc3810cba2c1f  644 regular file 2311  -
+/home/hruzam/.germline/agents/houston/cards/consult.md  9b0aa73106497ccda4b92605bea4972e6df2ebed75765d3b9bdf14ac82dd117c  644 regular file 2983  -
+/home/hruzam/.germline/agents/houston/cards/sitting.md  34fe2073bb8022e0750d4f41c4e8abbe7bb954dd4ae400d1664e1749569978b3  644 regular file 1570  -
+/home/hruzam/.germline/agents/houston/identity.md  d7c8837a0a6fdbece78f0500107deb684b36ec0135bd7a0e6462158ef7be94e6  644 regular file 10396  -
+/home/hruzam/.germline/agents/oraculum  -  755 directory 4096  -
+/home/hruzam/.germline/agents/oraculum/binding.claude.md  2b99c5845b6b87998f157dc39d54e4f6012ad7a66960e24464465f65d45bbf25  644 regular file 2772  -
+/home/hruzam/.germline/agents/oraculum/binding.codex.md  0d7414e522624240e5d701b5cfe84a4607bc82f5427155310f91f6a67dec8c17  644 regular file 4340  -
+/home/hruzam/.germline/agents/oraculum/identity.md  05c9a4bae5f6c071b0f71c1d331f4f64e3844ff8376ab02d911ee5f0c47242ca  644 regular file 7056  -
+/home/hruzam/.germline/programs  -  755 directory 4096  -
+/home/hruzam/.germline/programs/pane-look  -  755 directory 4096  -
+/home/hruzam/.germline/programs/pane-look/checklist.md  c9c86cdbc25924527ab3cdd0b2cb0672c487b7cfb7cb795f61971f3ad56ba13a  644 regular file 4162  -
+/home/hruzam/.germline/programs/pane-look/controller.md  88b4eecf02e803f0df1b4bc1ca39015a71f36dfaa79712d6a6795a9e9c969be6  644 regular file 5429  -
+/home/hruzam/.germline/programs/pane-look/scripts  -  755 directory 4096  -
+/home/hruzam/.germline/programs/pane-look/scripts/look.sh  16853fa6d388c4f675b6885d590e1d85c4fe591d0620f3e0bafc3e03a3ced69c  755 regular file 4508  -
+/home/hruzam/.germline/programs/pane-look/tests  -  755 directory 4096  -
+/home/hruzam/.germline/programs/pane-look/tests/test_look.py  0f9f6d7d4cd110a5aa4b151079f486b3593a2349eff001c56424f7be8baebabc  644 regular file 8929  -
+/home/hruzam/.germline/programs/pane-look/tests/test_suggestions.py  2ad2bb9fbc4c421f238049a2b02f87c42df6ea0d182a02cc111ba70b3eebf332  644 regular file 4596  -
+/home/hruzam/.germline/programs/private-rsync  -  700 directory 4096  -
+/home/hruzam/.germline/programs/private-rsync/controller.md  009172667ec886ee6eecd5f6c24db460852c7cd916823fc56f6cf0913fb9c317  600 regular file 5842  -
+/home/hruzam/.germline/skills  -  755 directory 4096  -
+/home/hruzam/.germline/skills/germline  -  755 directory 4096  -
+/home/hruzam/.germline/skills/germline/scripts  -  755 directory 4096  -
+/home/hruzam/.germline/skills/germline/scripts/load.py  a7e7017c657fdb8e44a296f43e9c3bc1ca1334d0e87bac8e6e276fb2f2365c57  644 regular file 4105  -
+/home/hruzam/.germline/skills/germline/tests  -  755 directory 4096  -
+/home/hruzam/.germline/skills/germline/tests/test_load.py  0131f644e01794c006b77d8d0960b37b67ae564ef6555ee2b69943eb9e195424  644 regular file 5707  -
+/home/hruzam/.germline/skills/skill.buffering-cycle.md  e3a2e697fe12b6bf9c5a81e76e404c3fb3c98918927dfe9b720c6e17200e2511  644 regular file 1914  -
+/home/hruzam/.germline/skills/skill.build-thinking.md  046664c28989ae8f1940f0ead2686277e6aae598c835de3c32a2006b3f6c21c0  644 regular file 4954  -
+/home/hruzam/.germline/skills/skill.germline.md  21c8f45dacfbbce326fc18c87d0f34b7983761376abe1e8affeda36ef5356a58  644 regular file 2503  -
+/home/hruzam/.germline/tunnel  -  755 directory 4096  -
+/home/hruzam/.germline/tunnel/tunnel.preamble.md  f84e51ebe25022802319595e5f8cc3f48d362310af4a77a30e54e68067832ca3  644 regular file 793  -
+/home/hruzam/.local/state/ia-sync/germline.deployed  14a69ac7d0ca1895cff2eb6ff193100796325ac35f5888321c64c101baa65423  644 regular file 71  -
+/home/hruzam/.claude/skills/octopus  ABSENT
+/home/hruzam/.claude/skills/medusa  ABSENT
+/home/hruzam/.germline/agents/flight  ABSENT
+# end 2026-12-06T08:29:33Z
