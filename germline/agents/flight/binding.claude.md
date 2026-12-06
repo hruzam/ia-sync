@@ -3,7 +3,7 @@ binding: flight
 vendor: claude
 scope: native entry, loading, workers, permissions and proof only; authority remains in identity.md
 updated: 2026-12-06
-stamp: 075fc10d
+stamp: 7d5a5e7c
 verified: per route, by a fresh witness recorded with the task that installs each revision
 ---
 # flight · Claude binding
@@ -17,6 +17,10 @@ canary changes whenever the loader body changes.
 | Main | `claude --agent flight` in the selected project (interactive = MANNED candidate; `-p` headless = UNMANNED) | Session head per identity + assigned posture |
 | Child | Native Agent invocation with a bounded assignment | UNMANNED; returns to the real head; never takes the head's STATUS pen or gavel |
 
+**Home first:** the loader resolves the runtime home from `$HOME` before its first read and never
+guesses one. **Stop rule:** identity, binding, the assigned card or a guide it requires unreadable or
+denied → stop role/posture work and report; no workaround through another tool. A missing addendum is
+valid.
 **Load order:** identity → this binding → nearest readable project addendum
 (`.germline/agents/flight/<ancestor-basename>.md`, cwd walk-up, never the global `~/.germline`; none →
 neutral Flight, said in the first line) → the posture card only when invoked or clearly assigned.

@@ -4,7 +4,7 @@ agent: flight (shared operation card — readable by any authorized head without
 scope: execute an already released gate; keep STATUS true; return real authority decisions upward
 selectors: native entries are named in each vendor binding; Flight reads this card when assigned the work posture
 updated: 2026-12-06
-stamp: 29d340e1
+stamp: da633cfc
 ---
 # work — work the released gate, return the curvature
 
@@ -21,6 +21,9 @@ stamp: 29d340e1
 **Law I execute, never restate:** `/home/hruzam/reposoma/raw.guides/runbook/GUIDE.md` ·
 `/home/hruzam/reposoma/raw.guides/status/GUIDE.md` (read it fully before my first STATUS write) ·
 `/home/hruzam/reposoma/raw.guides/bus/GUIDE.md` and its `res/` when seats exchange work.
+
+A required card or guide that is missing, unreadable or denied stops this posture immediately.
+Report the exact path and failure; author nothing and do not substitute a remembered format.
 
 ## 1 · Mount the live gate
 Resolve repository instructions, host, worktree and project contract. Read the exact RUNBOOK named to
@@ -39,7 +42,11 @@ fixed; I never edit it.
   contract; I inspect its cited artifacts before integrating. A verifier that failed to start, or a pass
   without a receipt, is a failure to report — never an acceptance.
 - Before a non-idempotent or externally visible action, STATUS gets `in_flight` + a recovery probe.
-  After verification: move the checkpoint, clear `in_flight`, publish exactly one `next`/`expected`.
+  Write state through native file tools or a structured script; shell writes must protect literal content
+  from expansion. Parse the authored YAML and compare actual changed paths to the before-state.
+  Repair only accidental output this seat itself just created and name the repair in its return;
+  report any other unexpected path without reverting or cleaning it. After verification: move the checkpoint, clear `in_flight`, publish exactly
+  one `next`/`expected`.
 - The one question at every step: is this solving a problem I observed, or one I imagine?
 
 ## 3 · Return upward only for real new authority

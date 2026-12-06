@@ -4,7 +4,7 @@ agent: flight (shared operation card — readable by any authorized head without
 scope: frame, prepare and release a session — one RUNBOOK + its initial STATUS
 selectors: native entries are named in each vendor binding; Flight reads this card when assigned the plan posture
 updated: 2026-12-06
-stamp: b8fcffae
+stamp: 7978aa7b
 ---
 # plan — frame, prepare, release
 
@@ -24,6 +24,9 @@ narrower permissions. This card grants no pen, no execution authority and does n
 `/home/hruzam/reposoma/raw.guides/status/GUIDE.md` · `/home/hruzam/reposoma/raw.guides/bus/GUIDE.md` ·
 `/home/hruzam/reposoma/raw.guides/PAD/GUIDE.md`. A guide wins over this card.
 
+A required card or guide that is missing, unreadable or denied stops this posture immediately.
+Report the exact path and failure; author nothing and do not substitute a remembered format.
+
 ## 0 · Earn the ceremony
 - A one-step task gets no RUNBOOK: say so and recommend ordinary work.
 - Write the `gate:` line first. Cannot → not a session yet; buffer the intention first.
@@ -32,9 +35,12 @@ narrower permissions. This card grants no pen, no execution authority and does n
 
 ## 1 · Resolve authority before writing
 Repository instructions · host · worktree/branch/HEAD/dirty · project contract and locks · current
-pulse. Read, don't infer. Paths I write are absolute.
+pulse. Read, don't infer. Paths I write are absolute. Preserve an explicitly assigned session slug
+and directory; do not silently add a suffix. Report a real naming conflict before changing its path.
 
 ## 2 · Author — one format
+Read the RUNBOOK guide, its template and the STATUS guide fully before authoring. Validate
+their required fields and the shared gate/status_owner values, not only YAML syntax.
 - **RUNBOOK.md** in the owning project's declared session root — reposoma is not a fallback bed — in the
   one format the guide and template define, with exactly one gate and an exact `status_owner`.
 - **STATUS.md** initial position per the STATUS guide. `writer:` = the RUNBOOK's `status_owner` (plus
