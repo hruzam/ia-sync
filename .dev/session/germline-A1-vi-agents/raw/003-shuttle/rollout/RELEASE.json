@@ -1,0 +1,19 @@
+{
+  "issued_utc": "2026-12-06T07:51:17.830325+00:00",
+  "authority": "rollout/AUTHORITY.md",
+  "scope": "rollout/SCOPE.md",
+  "source_base_commit": "899f69bece88c487dedb8c3d9249bce60e043e56",
+  "source_manifest": "SOURCE.octopus.json",
+  "deploy_script_sha256": "add228e025caceb5c2eb95e9ea55217752945e68a5d8f3dfc1df60a06eaae57a",
+  "callers": {
+    "reposoma": "2448a079fcd7d34359690783205ddcc767cbb597",
+    "nablarva": "61a964fca5006d0ebce124f508e99e389b29f697"
+  },
+  "order": [
+    "monitor",
+    "home",
+    "office"
+  ],
+  "live_deploy_released_hosts": [],
+  "note": "This published packet releases Stage A preparation only; each immutable source/state-pinned stage GO is issued by Cartan after the actual dry-run map. Operator release is already given."
+}

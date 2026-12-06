@@ -1,0 +1,433 @@
+# preflight.monitor.txt - READ-ONLY preflight transcript (atlas-harness / trajectory child)
+# transport: ssh -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=yes -o HostKeyAlias=hruzam-mntr hruzam@100.80.107.66 bash -s
+# phase-1 probe script sha256 prefix: ea25a399c58e0324 ; every timestamp below comes from date -u on that host
+
+
+######## 0 probe start ########
+$ date -u +%FT%TZ
+2026-12-06T07:35:34Z
+[exit 0]
+
+
+######## 1 identity ########
+$ hostname -s
+hruzam-mntr
+[exit 0]
+
+$ command -v tailscale jq
+/usr/bin/tailscale
+/usr/bin/jq
+[exit 0]
+
+$ tailscale status --json | jq -r .Self.ID
+n7msXDoqQ621CNTRL
+[exit 0]
+
+$ jq -c --arg h "$(hostname -s)" ".machines[\$h]" ~/ia-sync/machines.json
+{"logical":"monitor","tailscale_id":"n7msXDoqQ621CNTRL","tailscale_ip":"100.80.107.66"}
+[exit 0]
+
+$ echo "MACHINE_NAME(env,non-interactive)=${MACHINE_NAME:-<unset>}"
+MACHINE_NAME(env,non-interactive)=<unset>
+[exit 0]
+
+$ grep -n "MACHINE_NAME" ~/.config/zsh/config.zsh | head -3
+5:export MACHINE_NAME="monitor"
+[exit 0]
+
+$ awk "/MemTotal/{print}" /proc/meminfo
+MemTotal:       12151568 kB
+[exit 0]
+
+
+######## 2 journal head ########
+$ head -60 ~/ia-sync/journal.host-cleanup.md
+# journal.host-cleanup.md
+# Git bus — both machines read/write, commit to push observations
+#
+# ── Rules ────────────────────────────────────────────────────────
+# 1. NEWEST ENTRY FIRST — prepend new entries directly below this header block.
+# 2. New entries: ## HOME / OFFICE / MONITOR — YYYY-MM-DD (legacy headings vary)
+# 3. One entry per session; merge same-day same-host work into one section.
+# 4. Orient command: `head -80 journal.host-cleanup.md`
+# ─────────────────────────────────────────────────────────────────
+
+---
+
+## HOME — 2026-12-02 · Atlas · harness.timer enabled on home + monitor (SCHEDULED_ENABLE_HOSTS)
+
+At Majkee's direction, changed `deploy.sh` `SCHEDULED_ENABLE_HOSTS` from `"office"` to
+`"office home monitor"` (commit 9e21587). Deploy on home created the harness mail clone
+(`~/.local/share/harness/reposoma-mail`, 205f8be) and enabled the weekly `harness.timer`
+(next Mon 09:07). Verify-real-trigger (0009 L5): `harness.service` fired, exit 0, found this
+week's stale-cards mail (W49) already on origin/core → nothing written, no push — the
+idempotent guard is confirmed. Monitor enables on its next `deploy.sh --zsh-only` (units +
+clone + enable run inside `deploy_zsh`; full `deploy.sh` stays excluded per the monitor guide).
+Cross-boundary note: three hosts are now weekly publishers of the stale-cards mail into
+reposoma `core` (was office-only by design); the weekly file is idempotent so the race is safe.
+Houston not escalated — operator's direct instruction.
+
+Follow-up (same day, Atlas): systemd user-linger for `hruzam` enabled on home and monitor
+(both were `Linger=no`); office was already lingering. Without linger the user manager — and
+thus the weekly timer — only runs during an active login; now all three fire unattended.
+Enabled via `loginctl enable-linger` (no sudo); office left as-is.
+
+## HOME — 2026-12-02 · Oraculum · germline program loader (POINT 51)
+
+Majkee released one generic program loader through relay-X3-tests POINT 51, decision
+blocks 18–19. Added shared `germline/skills/skill.germline.md` plus its Python reader/tests,
+and thin hand-maintained Claude/Codex `germline` skill entries. Claude invokes `/germline`;
+Codex uses `$germline` or `/skills`. Neither wrapper chooses a model, delegates or deploys.
+Controller frontmatter now holds name, one-line description and stamp; pane-look stamp
+is `3b4ef2ab`, shared method stamp `5f768487`. Discovery reads only header bytes. Selected
+loading checks controller + deploy marker, prints the receipt and controller, and leaves
+execution authority with the task/controller. Missing deployment stops without fallback.
+
+Ten reader tests pass in temporary HOME trees; seven existing pane-look tests pass;
+both native skill files validate. Full deploy dry run exits 0 with no germline ghosts
+or holds; it includes the germline reader/method/controller/README and both skill legs,
+plus the full script's existing unrelated previews. No real deploy or push is released.
+Parked Part B is linked from the whole-design CACHE to
+`_staging/codex/germline-whole-design.2026-10-29/raw/LINK-CHECK.parked.2026-12-02.md`:
+build the outbound-link/contract-backlink checker only after test-places page promotion
+and a new POINT; trace-refs overlap is recorded, Houston cards untouched.
+This commit also preserves this seat's previously local POINT 49 deployment receipt below.
+
+
+Continuity addendum, Cartan, 2026-12-02: at Majkee's direction moved the same unfinished
+A3 design package to `.dev/session/germline-C1-guide-to-controller/`. All sixteen
+original files are accounted for; historical raw evidence is unchanged. Repaired live
+routes and the existing cold-start card, recorded the old identity in ARCHIVE.md, and
+retained all eleven open scopes. Local ia-sync Houston's consult returned `stretches`:
+reconcile G02 accepted planning with the bounded POINT 49/51 releases before general
+adoption. Intake and provenance: C1 `raw/RECONCILIATION.program-releases.2026-12-02.md`
+and `raw/RELOCATION.A3-C1.2026-12-02.json`. This relocation is local and uncommitted;
+[exit 0]
+
+
+######## 3 host mail inbox (filenames only) ########
+$ L=$(jq -r --arg h "$(hostname -s)" ".machines[\$h].logical" ~/ia-sync/machines.json); echo logical=$L; ls -la ~/ia-sync/_mail/$L/inbox/
+logical=monitor
+total 0
+drwxr-xr-x 1 hruzam hruzam  0 Nov 18 19:37 .
+drwxr-xr-x 1 hruzam hruzam 24 Nov 14 07:13 ..
+[exit 0]
+
+
+######## 4 ia-sync git (no fetch) ########
+$ git -C ~/ia-sync branch --show-current
+main
+[exit 0]
+
+$ git -C ~/ia-sync rev-parse HEAD
+0b9297f5b11ec77c478865153c6be3a0cbdb97d0
+[exit 0]
+
+$ git -C ~/ia-sync rev-parse origin/main
+0b9297f5b11ec77c478865153c6be3a0cbdb97d0
+[exit 0]
+
+$ git -C ~/ia-sync rev-list --left-right --count origin/main...HEAD
+0	0
+[exit 0]
+
+$ git -C ~/ia-sync cat-file -t 1fcddd9
+fatal: Not a valid object name 1fcddd9
+[exit 128]
+
+$ git -C ~/ia-sync merge-base --is-ancestor 1fcddd9 HEAD; echo ancestor_rc=$?
+fatal: Not a valid object name 1fcddd9
+ancestor_rc=128
+[exit 0]
+
+$ git -C ~/ia-sync status --short
+[exit 0]
+
+$ git -C ~/ia-sync diff --cached --stat
+[exit 0]
+
+$ git -C ~/ia-sync log --oneline -8
+0b9297f claude: allow narrowly shaped Codex queue messages for Oraculum
+767c9d9 germline: retire hlm from private rsync inputs
+1c176b4 2026-12-02 . home: settings.json autocomapac when idle
+b6e6dc5 2026-12-02. home : claude-settings.json - why deploy not use it
+6073f8e staging: reject noncanonical private-copy link targets
+328953c germline: add reviewed private rsync controller
+d31dfc6 staging: private-copy engine, one engine with a per-project registry (not live)
+5ea7bea merge: preserve Majkee office multihost rewrite
+[exit 0]
+
+$ git -C ~/ia-sync log -1 --format="%h %cI %s" origin/main
+0b9297f 2026-12-04T07:28:54+01:00 claude: allow narrowly shaped Codex queue messages for Oraculum
+[exit 0]
+
+$ ls -la --time-style=+%FT%T ~/ia-sync/.git/FETCH_HEAD
+-rw-r--r-- 1 hruzam hruzam 85 2026-12-04T07:29:38 /home/hruzam/ia-sync/.git/FETCH_HEAD
+[exit 0]
+
+
+######## 5 recent STATUS headers (mtime -3) ########
+$ find ~/ia-sync/.dev/session -name STATUS.md -mtime -3 -printf "%TY-%Tm-%TdT%TH:%TM %p\n" | sort -r | head -3
+[exit 0]
+
+$ for f in $(find ~/ia-sync/.dev/session -name STATUS.md -mtime -3 -printf "%T@ %p\n" | sort -rn | head -3 | cut -d" " -f2-); do echo "== $f"; head -10 "$f"; done
+[exit 0]
+
+
+######## 6 drift: Flight/Octopus scope ########
+$ (cmp_pair series)
+SAME                         claude/agents/flight.md
+    repo 06a33a556033fba9
+    live 06a33a556033fba9  /home/hruzam/.claude/agents/flight.md
+ABSENT-BOTH                  claude/skills/octopus/SKILL.md
+    repo -
+    live -  /home/hruzam/.claude/skills/octopus/SKILL.md
+ABSENT-BOTH                  claude/skills/medusa/SKILL.md
+    repo -
+    live -  /home/hruzam/.claude/skills/medusa/SKILL.md
+SAME                         claude/skills/runbook/SKILL.md
+    repo 7425ab0cadc0d925
+    live 7425ab0cadc0d925  /home/hruzam/.claude/skills/runbook/SKILL.md
+SAME                         claude/skills/track-run/SKILL.md
+    repo d2001ebfa1ee73ea
+    live d2001ebfa1ee73ea  /home/hruzam/.claude/skills/track-run/SKILL.md
+ABSENT-BOTH                  germline/agents/flight/identity.md
+    repo -
+    live -  /home/hruzam/.germline/agents/flight/identity.md
+ABSENT-BOTH                  germline/agents/flight/binding.claude.md
+    repo -
+    live -  /home/hruzam/.germline/agents/flight/binding.claude.md
+ABSENT-BOTH                  germline/agents/flight/binding.codex.md
+    repo -
+    live -  /home/hruzam/.germline/agents/flight/binding.codex.md
+ABSENT-BOTH                  germline/agents/flight/cards/plan.md
+    repo -
+    live -  /home/hruzam/.germline/agents/flight/cards/plan.md
+ABSENT-BOTH                  germline/agents/flight/cards/work.md
+    repo -
+    live -  /home/hruzam/.germline/agents/flight/cards/work.md
+SAME                         codex/AGENTS.md
+    repo 2a750d0441551724
+    live 2a750d0441551724  /home/hruzam/.codex/AGENTS.md
+SAME                         codex/skills/octopus/SKILL.md
+    repo 2a393eea2ecb8492
+    live 2a393eea2ecb8492  /home/hruzam/.agents/skills/octopus/SKILL.md
+REPO-ONLY(missing-live)      codex/skills/octopus/SKILL.md
+    repo 2a393eea2ecb8492
+    live -  /home/hruzam/.codex/skills/octopus/SKILL.md
+SAME                         codex/skills/medusa/SKILL.md
+    repo b1f6604b1bdfd222
+    live b1f6604b1bdfd222  /home/hruzam/.agents/skills/medusa/SKILL.md
+REPO-ONLY(missing-live)      codex/skills/medusa/SKILL.md
+    repo b1f6604b1bdfd222
+    live -  /home/hruzam/.codex/skills/medusa/SKILL.md
+ABSENT-BOTH                  codex/skills/runbook/SKILL.md
+    repo -
+    live -  /home/hruzam/.agents/skills/runbook/SKILL.md
+ABSENT-BOTH                  codex/skills/runbook/SKILL.md
+    repo -
+    live -  /home/hruzam/.codex/skills/runbook/SKILL.md
+SAME                         codex/skills/codex-harness/references/cross-runtime-roles.md
+    repo ce6da2001b707520
+    live ce6da2001b707520  /home/hruzam/.agents/skills/codex-harness/references/cross-runtime-roles.md
+REPO-ONLY(missing-live)      codex/skills/codex-harness/references/cross-runtime-roles.md
+    repo ce6da2001b707520
+    live -  /home/hruzam/.codex/skills/codex-harness/references/cross-runtime-roles.md
+
+$ ls -ld ~/.germline ~/.germline/agents/flight; cat ~/.local/state/ia-sync/germline.deployed 2>&1
+ls: cannot access '/home/hruzam/.germline/agents/flight': No such file or directory
+drwxr-xr-x 1 hruzam hruzam 90 Dec  2 03:18 /home/hruzam/.germline
+deployed 2026-12-04T06:39:42+01:00 from /home/hruzam/ia-sync (767c9d9)
+[exit 0]
+
+$ diff -rq ~/ia-sync/germline/agents/flight ~/.germline/agents/flight
+diff: /home/hruzam/ia-sync/germline/agents/flight: No such file or directory
+diff: /home/hruzam/.germline/agents/flight: No such file or directory
+[exit 2]
+
+$ echo "claude skills live-only:"; comm -13 <(ls ~/ia-sync/claude/skills) <(ls ~/.claude/skills); echo "claude skills repo-only:"; comm -23 <(ls ~/ia-sync/claude/skills) <(ls ~/.claude/skills)
+claude skills live-only:
+synced
+claude skills repo-only:
+[exit 0]
+
+$ echo "codex skills (~/.agents/skills) live-only:"; comm -13 <(ls ~/ia-sync/codex/skills) <(ls ~/.agents/skills 2>/dev/null); echo "repo-only:"; comm -23 <(ls ~/ia-sync/codex/skills) <(ls ~/.agents/skills 2>/dev/null)
+codex skills (~/.agents/skills) live-only:
+repo-only:
+[exit 0]
+
+$ ls -la ~/.codex/skills 2>&1 | head -30
+total 0
+drwxr-xr-x 1 hruzam hruzam   14 Nov 20 02:14 .
+drwxr-xr-x 1 hruzam hruzam 1594 Dec  2 10:24 ..
+drwxr-xr-x 1 hruzam hruzam  206 Nov 20 02:14 .system
+[exit 0]
+
+$ echo "claude agents live-only:"; comm -13 <(ls ~/ia-sync/claude/agents) <(ls ~/.claude/agents)
+claude agents live-only:
+[exit 0]
+
+
+######## 7 legacy runbook placement ########
+$ ls -la ~/.claude/skills/runbook ~/.claude/skills/octopus
+ls: cannot access '/home/hruzam/.claude/skills/octopus': No such file or directory
+/home/hruzam/.claude/skills/runbook:
+total 8
+drwxr-xr-x 1 hruzam hruzam   16 Nov 12 03:52 .
+drwxr-xr-x 1 hruzam hruzam  816 Dec  4 18:26 ..
+-rw-r--r-- 1 hruzam hruzam 6679 Nov 12 03:52 SKILL.md
+[exit 2]
+
+$ find ~/.claude ~/.codex ~/.agents -maxdepth 3 -iname "*runbook*" 2>/dev/null
+/home/hruzam/.claude/skills/runbook
+[exit 0]
+
+
+######## 8 caller checkouts ########
+$ git -C ~/reposoma rev-parse --short HEAD; git -C ~/reposoma branch --show-current; git -C ~/reposoma status --short | head; grep -n "/runbook\|/octopus" ~/reposoma/raw.guides/runbook/res/csharp-head-protocol.md
+7292d1b
+core
+?? _cold-start/card/CS.monitor-access.2026-11-12.md
+28:- **Not the `/runbook` skill's exit.** The skill plans-and-parks; the cSharp authors and STAYS —
+[exit 0]
+
+$ git -C ~/unikuklatrix/nablarva rev-parse --short HEAD; git -C ~/unikuklatrix/nablarva branch --show-current; git -C ~/unikuklatrix/nablarva status --short | head; grep -n "/runbook\|/octopus" ~/unikuklatrix/nablarva/.germline/agents/houston/nablarva.md
+13c1be4
+core
+37:| sitting | majkee | drafts | its own bed `.dev/session/<slug>/` under `/runbook`, one gate; proposed lock text is **drafted in the sitting's bed**; the **head** carries it to the flag docket under its authority — the sitting card never writes `flag.md` (L16.12/14) |
+[exit 0]
+
+
+######## 9 CLI + auth metadata ########
+$ command -v claude codex
+/home/hruzam/.local/bin/claude
+/home/hruzam/.local/bin/codex
+[exit 0]
+
+$ claude --version
+2.1.333 (Claude Code)
+[exit 0]
+
+$ codex --version
+codex-cli 0.170.0
+[exit 0]
+
+$ claude --help | head -5
+Usage: claude [options] [command] [prompt]
+
+Claude Code - starts an interactive session by default, use -p/--print for
+non-interactive output
+
+[exit 0]
+
+$ codex --help | head -5
+Codex CLI
+
+If no subcommand is specified, options will be forwarded to the interactive CLI.
+
+Usage: codex [OPTIONS] [PROMPT]
+[exit 0]
+
+$ codex login --help 2>&1 | grep -i status | head -3
+  status  Show login status
+[exit 0]
+
+$ timeout 20 codex login status
+Logged in using ChatGPT
+[exit 0]
+
+$ ls -la --time-style=+%FT%T ~/.claude/.credentials.json ~/.codex/auth.json
+-rw------- 1 hruzam hruzam 6826 2026-12-06T01:55:44 /home/hruzam/.claude/.credentials.json
+-rw------- 1 hruzam hruzam 4255 2026-11-12T03:34:26 /home/hruzam/.codex/auth.json
+[exit 0]
+
+
+######## 10 deploy capability (no execution) ########
+$ sha256sum ~/ia-sync/deploy.sh; grep -n "^DRY=\|--dry-run|-n) DRY=1\|DRY RUN — nothing\|RSYNC_FLAGS+=(-n -i)" ~/ia-sync/deploy.sh
+add228e025caceb5c2eb95e9ea55217752945e68a5d8f3dfc1df60a06eaae57a  /home/hruzam/ia-sync/deploy.sh
+42:DRY=0
+50:    --dry-run|-n) DRY=1 ;;
+74:  RSYNC_FLAGS+=(-n -i)
+81:  echo "*** DRY RUN — nothing will be written ***"
+[exit 0]
+
+$ bash ~/ia-sync/deploy.sh --help 2>&1 | head -3
+Usage: /home/hruzam/ia-sync/deploy.sh [--dry-run|-n] [--codex-only | --germline-only | --zsh-only | --remote-retirement-only] [--adopt-germline]
+[exit 0]
+
+$ date -u +%FT%TZ
+2026-12-06T07:35:36Z
+[exit 0]
+
+
+######## 11 deploy.sh --dry-run (phase 2; deploy.sh sha256 add228e0... identical on all three hosts; DRY path audited on home copy) ########
+$ date -u
+2026-12-06T07:36:06Z
+$ cd ~/ia-sync && timeout 120 bash deploy.sh --dry-run
+=== ia-sync deploy started at Sun Dec  6 08:36:06 CET 2026 ===
+Machine: monitor
+*** DRY RUN — nothing will be written ***
+Instruction check (read-only; physical lines, default discovery estimate)
+WARN over budget: codex [live] /home/hruzam/ia-sync: 313/200 lines; /home/hruzam/.codex/AGENTS.md=117 + /home/hruzam/ia-sync/AGENTS.md=196
+WARN over budget: claude [live] /home/hruzam/ia-sync: 232/200 lines; /home/hruzam/.claude/CLAUDE.md=35 + /home/hruzam/ia-sync/CLAUDE.md=1 + /home/hruzam/ia-sync/AGENTS.md=196
+COUNT: codex [live] /home/hruzam/reposoma: 179/200 lines; /home/hruzam/.codex/AGENTS.md=117 + /home/hruzam/reposoma/AGENTS.md=62
+COUNT: claude [live] /home/hruzam/reposoma: 98/200 lines; /home/hruzam/.claude/CLAUDE.md=35 + /home/hruzam/reposoma/CLAUDE.md=1 + /home/hruzam/reposoma/AGENTS.md=62
+COUNT: codex [live] /home/hruzam/unikuklatrix/nablarva: 196/200 lines; /home/hruzam/.codex/AGENTS.md=117 + /home/hruzam/unikuklatrix/nablarva/AGENTS.md=79
+COUNT: claude [live] /home/hruzam/unikuklatrix/nablarva: 114/200 lines; /home/hruzam/.claude/CLAUDE.md=35 + /home/hruzam/unikuklatrix/nablarva/AGENTS.md=79
+Limits: no config/custom-mode, rule/agent/skill, inline-import or live-context proof; non-instruction imports are flagged, not read. No automatic repair.
+
+→ ~/.germline (global germline layer)
+  germline/ [dry] would deploy (itemised above)
+  ghosts: none
+
+→ ~/.claude
+.d..t...... ./
+  skills/ [dry] would deploy (itemised above)
+  agents/ [dry] would deploy (itemised above)
+  commands/ [dry] would deploy (itemised above)
+  hooks/ [dry] would deploy (itemised above)
+  [dry] UPDATE  settings.json (backup would be taken)
+  [dry] same    CLAUDE.md
+
+→ ~/.codex + ~/.agents/skills
+  [dry] same    Codex AGENTS.md
+  [dry] same    Codex profile houston.config.toml
+  [dry] same    Codex profile oraculum.config.toml
+  Codex agents/ [dry] would deploy (itemised above)
+  Codex skills/ [dry] would deploy (itemised above)
+
+→ ~/.gemini
+  agents/ [dry] would deploy (itemised above)
+  [dry] same    state.json
+  [dry] same    GEMINI.md
+  [dry] same    config/mcp_config.json
+  [dry] same    antigravity-cli/settings.json
+  [dry] same    antigravity-cli/keybindings.json
+
+→ ~/.majkee
+  ~/.majkee [dry] would deploy (itemised above) (additive; export/ is machine-local, untouched)
+
+→ ~/.nanorc
+  [dry] same    .nanorc
+
+→ ~/.config/zsh
+gen-temple-map: up to date
+  [dry] same    scheduled/harness.service → systemd user
+  [dry] same    scheduled/harness.timer → systemd user
+  [dry] would run systemctl --user daemon-reload
+  harness mail clone present: /home/hruzam/.local/share/harness/reposoma-mail
+  [dry] would enable --now harness.timer
+  [dry] same    config.monitor.zsh → config.zsh
+  [dry] same    zshrc.monitor → ~/.zshrc
+
+=== Deploy complete ===
+Next (out-of-repo installs deploy.sh can't do):
+  bash /home/hruzam/ia-sync/install-pkgs/run.sh update
+[exit 0]
+2026-12-06T07:36:07Z
+
+######## 12 claude settings.json: differing top-level KEY NAMES only (values never printed) ########
+$ jq -n --slurpfile a ~/ia-sync/claude/settings.json --slurpfile b ~/.claude/settings.json "[keys of both]|unique|map(select(a[.] != b[.]))" -c
+2026-12-06T07:36:33Z
+["idleCompaction"]
+[exit 0]

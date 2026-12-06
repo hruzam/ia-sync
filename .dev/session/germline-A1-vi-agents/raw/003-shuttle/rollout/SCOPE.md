@@ -1,0 +1,7 @@
+# Actual rollout scope after preflight
+
+Majkee authorizes the whole Flight/Octopus update and retirement process, including bash deploy.sh. That does not require the unscoped command to overwrite unrelated host-local settings. The monitor guide explicitly excludes the plain deploy while such drift is unresolved. Use reviewed `bash deploy.sh --germline-only` and `--codex-only`, plus exact Claude/help target copies. Preserve monitor idleCompaction, office modelSettings and home Gemini settings. No operator override or new permission question is needed for this narrower, task-complete execution.
+
+All changes produced by either scoped dry-run must still be traced and approved against the pinned source before execution, including older source updates a receiver has not yet pulled. User's request to clean core skills authorizes explicit archival of the retired Runbook entry outside active discovery, never wildcard deletion of live-only skills.
+
+Publish the authorized external caller corrections first. reposoma: one name-only file commit. Nablarva: a HEAD-derived name/date/fresh-stamp candidate excluding the pre-existing conventions row, selectively committed in the actual index while preserving full working-file bytes and all unrelated staged/unstaged/untracked work. This real-index exception is explicitly granted to the bounded committer; no foreign work is absorbed. These are one-name integration changes under the operator ruling, not architectural changes.
