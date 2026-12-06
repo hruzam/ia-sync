@@ -60,16 +60,19 @@ Claude↔Codex semantic cross-section.
 | `cold-start-card` | Leave a verified, temporary re-entry pointer | Point to canonical state; never become another pulse |
 | `issue-card` | Preserve defects and their fixes as searchable manuals | One shared flat vault; issue cards fold into `routines/` or `archive/` |
 | `therapy` | Open a held-mirror session with @majkee via `$therapy` | Request-only reflection; one global seat record, shared bed law, and @majkee-only new seeds |
-| `octopus` | Sol-grade planning head creates RUNBOOK + STATUS, names the executor, and parks | Expensive judgment is separated from implementation by an operator wake gate |
-| `medusa` | Normally Terra-grade working head executes a RUNBOOK and returns curvature upward | Full engineering tools below a fixed gate; architecture remains with Octopus/Cartan |
+| `octopus` | Select the shared Flight plan card used by Claude /runbook | One RUNBOOK format and the assigned planning/release boundary |
+| `medusa` | Select the shared Flight work card used by Claude /medusa | Execute the released gate, verify actual evidence and preserve one STATUS owner |
 | `polyp` | Drive a human/model PAD one step and one evidence branch at a time | Raw evidence stays in the PAD; the driver never authors or fixes the work under test |
 | `csharp` | Explicitly keep Cartan as navigator and status owner through a delegated RUNBOOK arc | The main thread may retain and re-address an available Oraculum target, but never promises persistence or auto-spawns it |
 
-Cartan remains the identity and integration owner in every protocol. Octopus, Medusa, and
-Polyp are operator-selected working postures, and cSharp is an explicit-only head protocol;
-none is an additional global persona. Their model assignments are default carriages rather than
-identity locks: the operator selects the model when opening the session, and each skill states
-the authority boundary that must survive a future model change.
+Cartan is the Codex resident carrying the shared Flight head role. Ordinary default-main
+head work loads germline/agents/flight/identity.md and binding.codex.md through the global
+AGENTS reader. Selected main identities and delegated workers keep their own role and scope.
+
+Octopus and Medusa are thin selectors for Flight's shared plan and work cards. Claude /runbook
+and /medusa read the same cards. Model and worker invocation are native binding details.
+Polyp remains the PAD posture, and cSharp remains an explicit-only arc protocol. A shared
+identity does not activate a posture or assign another session's pen.
 
 Project continuity remains vendor-neutral: settled locks live in the declared `flag.md`, the
 project heartbeat/router in `pulse.md`, and the machine contract in `PROJECT.yaml`. When pulse

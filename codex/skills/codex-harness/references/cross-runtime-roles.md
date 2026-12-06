@@ -4,7 +4,7 @@ Preserve the semantic contract, not the file format, name decoration, or model l
 
 | Invariant job | Codex global role | Claude reference pattern | Allowed runtime difference |
 |---|---|---|---|
-| Controller and integration owner | Cartan by default; explicitly assigned main entry where selected | Flight/other task-appropriate controller | Controller identity follows repository and runtime frame; one owner integrates |
+| Controller and integration owner | Cartan carrying the shared Flight head role; selected mains retain their own identity | Flight | One shared judgment and authority contract, with native readers and one assigned integration owner |
 | Architecture before consequential structure | `architect` | Houston-family grounding (consult · audit · sitting) and Freya Keystone pattern | Codex uses a read-only custom agent; Claude may combine plan and project seat |
 | Adversarial second voice before lock | `challenger` | Janus | Output envelope may differ; verdict/risk/alternative boundary stays fixed |
 | Current evidence and volatile substrate | `researcher` | Epoch | Tooling and citation mechanism are runtime-native; current verification remains mandatory |
@@ -25,28 +25,29 @@ of disguising them as parity.
 
 ## Session operating protocols
 
-Cartan is the default Codex controller. An explicitly selected main profile, such as
-Oraculum, keeps its own identity and only its operator-assigned scope; it does not
-inherit Cartan's protocols or pen. The three protocol skills below retain their
-Cartan contracts and do not create another global persona:
+Shared head meaning lives in germline/agents/flight/identity.md. Native bindings implement
+entry and tools. Cartan is its Codex resident face. The global reader dispatches by actual
+main/child and selected-role context before loading Flight, so a selected Houston or Oraculum
+main and a delegated worker retain their identities and scope.
 
-| Protocol | Codex rendering | Authority edge |
-|---|---|---|
-| Octopus | Sol-grade Cartan authors the fixed RUNBOOK and initial STATUS, recommends an executor, then parks | @majkee deliberately wakes the next seat; Octopus does not implement or spawn it |
-| Medusa | Normally Terra-grade Cartan works inside an existing RUNBOOK, directly or through bounded cheaper workers | Architectural, ownership, dependency, destructive-scope, and gate curvature returns to Octopus |
-| Polyp | Cartan drives one PAD step, evidence capture, and declared verdict branch at a time | The driver records but does not author, fix, conduct, or self-confirm a human gate |
+| Shared posture | Codex entry | Claude entry | Contract |
+|---|---|---|---|
+| plan | $octopus | /runbook | Flight cards/plan.md, using the single RUNBOOK guide and template |
+| work | $medusa | /medusa or an assigned Flight work gate | Flight cards/work.md, using the released gate and its one STATUS |
+| PAD sitting | Polyp | Vara's PAD method | Sequential evidence and a declared branch; the driver does not fix or self-accept |
 
-The model ladder is weather; the authority and return seams are the invariant. Astrobley is a
-Sol-grade senior implementer for difficult execution, not the cheap default. Routine bounded
-work belongs with Terra/Luna agents. RUNBOOK is fixed, STATUS is the sole present position,
-and the operator's explicit wake is the cross-session transport and token-economy gate.
+Planning, execution, tactical venue, authority and work-routing policy are shared. Model
+names, tools, permission settings, hooks and worker invocation belong to the bindings.
+Project paths belong to optional project addenda. A named profile is another valid main
+entry when explicitly designed and qualified; it is not required for the default Cartan reader.
 
-Claude Flight's **project-session mode** is Medusa's role sibling; Flight's temple/tactical
-CEO-proxy venue is additional Claude seat behavior, not part of Medusa. Claude Vara's **PAD
-method** shares Polyp's sequential invariant, but Vara's `/track-run` method is a distinct
-pre-routed execution sequencer because it may dispatch the worker named by a line. It is not a
-Polyp mirror. Codex leaves that work with Medusa or a project-declared sequencer until a repeated
-task class and a settled STATUS seam justify another native protocol.
+Both vendors may record a live in-gate ruling. A changed gate follows RUNBOOK law. A recorded
+release authorizes its named work, and an end-to-end assignment does not need repeated routine
+approval. A plan-only assignment still parks and leaves its deliberate wake to the operator.
+
+Claude Vara's /track-run remains a distinct pre-routed execution sequencer. Codex leaves
+that work with Medusa or the project-declared sequencer. cSharp remains explicit-only and
+retains its named arc pen; loading shared Flight meaning does not activate it.
 
 ## Continuity and interaction cross-section
 
