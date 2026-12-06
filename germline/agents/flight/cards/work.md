@@ -4,7 +4,7 @@ agent: flight (shared operation card — readable by any authorized head without
 scope: execute an already released gate; keep STATUS true; return real authority decisions upward
 selectors: native entries are named in each vendor binding; Flight reads this card when assigned the work posture
 updated: 2026-12-06
-stamp: da633cfc
+stamp: d833b370
 ---
 # work — work the released gate, return the curvature
 
@@ -43,7 +43,10 @@ fixed; I never edit it.
   without a receipt, is a failure to report — never an acceptance.
 - Before a non-idempotent or externally visible action, STATUS gets `in_flight` + a recovery probe.
   Write state through native file tools or a structured script; shell writes must protect literal content
-  from expansion. Parse the authored YAML and compare actual changed paths to the before-state.
+  from expansion. After the final state edit, run an actual YAML parser on every authored block,
+  inspect its exit code and re-read the final file. A mental check or a parser run before the last
+  edit is insufficient. Parser failure or no parser receipt keeps completion pending. Compare
+  actual changed paths to the before-state.
   Repair only accidental output this seat itself just created and name the repair in its return;
   report any other unexpected path without reverting or cleaning it. After verification: move the checkpoint, clear `in_flight`, publish exactly
   one `next`/`expected`.
