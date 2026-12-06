@@ -1,0 +1,60 @@
+{
+  "started_utc": "2026-12-06T07:17:08.579705+00:00",
+  "source_commit": "80b2f6b1da81e6ff6189bddfab3542104c36f697",
+  "targets": {
+    "germline/agents/flight/binding.claude.md": {
+      "target": "/home/hruzam/.germline/agents/flight/binding.claude.md",
+      "expected_sha256": "bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6",
+      "before_sha256": "5ac70aa332245d7fa3039fe1842c1433f3657ff987893668d7ff3f2ebcb251d2",
+      "backup": "/home/hruzam/.local/state/ia-sync/octopus-naming-20261206T071130Z/backup/germline/agents/flight/binding.claude.md",
+      "observed_sha256": "bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6"
+    },
+    "codex/skills/codex-harness/references/cross-runtime-roles.md": {
+      "target": "/home/hruzam/.agents/skills/codex-harness/references/cross-runtime-roles.md",
+      "expected_sha256": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43",
+      "before_sha256": "786a0f762aa6988a629e05fce6b62d2d02913090ac6d42b8f7a79d57c17bb866",
+      "backup": "/home/hruzam/.local/state/ia-sync/octopus-naming-20261206T071130Z/backup/codex/skills/codex-harness/references/cross-runtime-roles.md",
+      "observed_sha256": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43"
+    },
+    "claude/skills/octopus/SKILL.md": {
+      "target": "/home/hruzam/.claude/skills/octopus/SKILL.md",
+      "expected_sha256": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67",
+      "before_sha256": null,
+      "observed_sha256": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67"
+    },
+    "claude/skills/track-run/SKILL.md": {
+      "target": "/home/hruzam/.claude/skills/track-run/SKILL.md",
+      "expected_sha256": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358",
+      "before_sha256": "d2001ebfa1ee73eadb31cad351544641b3886386bb367596490cbe96131aadd6",
+      "backup": "/home/hruzam/.local/state/ia-sync/octopus-naming-20261206T071130Z/backup/claude/skills/track-run/SKILL.md",
+      "observed_sha256": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358"
+    },
+    "zsh/session/help/ovitmugen/HELP.md": {
+      "target": "/home/hruzam/.config/zsh/session/help/ovitmugen/HELP.md",
+      "expected_sha256": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f",
+      "before_sha256": "524a7166b18e24985f19930ceb1850e1c31b240b1ca62644824a774e2d7cdb17",
+      "backup": "/home/hruzam/.local/state/ia-sync/octopus-naming-20261206T071130Z/backup/zsh/session/help/ovitmugen/HELP.md",
+      "observed_sha256": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f"
+    }
+  },
+  "steps": [
+    {
+      "scope": "--germline-only",
+      "exit": 0
+    },
+    {
+      "scope": "--codex-only",
+      "exit": 0
+    }
+  ],
+  "retired": {
+    "former_active_path": "/home/hruzam/.claude/skills/runbook",
+    "archive": "/home/hruzam/.local/state/ia-sync/octopus-naming-20261206T071130Z/archive/claude/skills/runbook",
+    "hashes": {
+      "SKILL.md": "a3e0c95266a9684ca43fa0726fc0e4d3c3b681a58b11932b26b0384d34dcdbba"
+    },
+    "active_path_absent": true,
+    "alias_kept": false
+  },
+  "finished_utc": "2026-12-06T07:17:08.972319+00:00"
+}

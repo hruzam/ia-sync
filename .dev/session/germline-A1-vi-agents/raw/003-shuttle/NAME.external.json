@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-12-06T07:11:30.321170+00:00",
+  "authority": "Majkee requested a single Octopus plan entry on both vendors; these two active callers follow that name only.",
+  "targets": [
+    {
+      "path": "/home/hruzam/reposoma/raw.guides/runbook/res/csharp-head-protocol.md",
+      "backup": "/home/hruzam/.local/state/ia-sync/octopus-naming-20261206T071130Z/external.0.before.md",
+      "before_sha256": "0722c9e205a764ec48221d56b1e80bb19da10016ec39d93137ec4950be12621e",
+      "after_sha256": "bbd05d8fa6ad18039ccd3a2a4298bb4a11d5415fec1b5259a6172e8c31aa6de8",
+      "prior_work_preserved": true,
+      "commit_scope": "left unstaged in owning repository; no existing changes absorbed"
+    },
+    {
+      "path": "/home/hruzam/unikuklatrix/nablarva/.germline/agents/houston/nablarva.md",
+      "backup": "/home/hruzam/.local/state/ia-sync/octopus-naming-20261206T071130Z/external.1.before.md",
+      "before_sha256": "ce1b7e9a73429e4efaed5d3c2fbcbe8beff3306efb5a8a3c05567fcea9467bd5",
+      "after_sha256": "be50ab18f6f2b096eace1ec9ca40d42bf9fb8d3eb3e2fdf4c020043f0313b8de",
+      "prior_work_preserved": true,
+      "commit_scope": "left unstaged in owning repository; no existing changes absorbed"
+    }
+  ]
+}

@@ -108,3 +108,9 @@ Cycle22 pointer remained unsubmitted across the accidental operator interruption
 - Home default tmux, audit2 @101 %103; observed UTC on 2026-12-06. Idle settled empty composer at 06:38:46Z. One literal file pointer, exact wrapped read-back at 06:38:59Z, one Enter at 06:39:27Z, input cleared and active spinner at 06:39:28Z.
 - Pointer: `Read /home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/_bus/26.cartan-harness.point.md`
 - Operator had to step in for delivery: no.
+
+## p28
+
+- Home default tmux, Atlas %102. Idle settled empty composer at07:05:20Z. One literal pointer, exact wrapped read-back at07:05:46Z, one Enter at07:05:56Z; active spinner/input cleared at07:05:57Z.
+- Pointer: `Read /home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/_bus/28.cartan-harness.point.md`
+- Operator had to step in: no. Cycle27 used the existing codex-rag native thread.

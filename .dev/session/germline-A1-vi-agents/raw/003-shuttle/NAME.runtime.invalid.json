@@ -1,0 +1,6 @@
+{
+  "case": "claude-octopus-plan",
+  "outcome": "Shared-card planning passed but native Skill(octopus) returned Unknown skill in the restricted launch; not accepted as native-name proof.",
+  "next_case": "claude-octopus-native uses normal user skill discovery, with account plugin/skill sync and optional hooks disabled only in the private bench invocation.",
+  "settings_reference": "https://code.claude.com/docs/en/settings-reference"
+}

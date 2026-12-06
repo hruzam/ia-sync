@@ -1,0 +1,30 @@
+{
+  "case": "claude-octopus-installed",
+  "exit": 0,
+  "stream_sha256": "80ac342f217cc1a48d569cab63635e2090f0fc390ef3554f317f35b40b634637",
+  "octopus_listed": true,
+  "runbook_listed": false,
+  "skill_calls": [
+    {
+      "type": "tool_use",
+      "id": "toolu_01QFdi2Q5MZeEx4FQCycpG7E",
+      "name": "Skill",
+      "input": {
+        "skill": "octopus"
+      },
+      "caller": {
+        "type": "direct"
+      }
+    }
+  ],
+  "skill_receipts": [
+    {
+      "type": "tool_result",
+      "tool_use_id": "toolu_01QFdi2Q5MZeEx4FQCycpG7E",
+      "content": "Launching skill: octopus"
+    }
+  ],
+  "project_changes": [],
+  "origin": "installed live files",
+  "outcome": "PASS native Octopus resolves with normal user discovery; Runbook absent; zero project changes"
+}

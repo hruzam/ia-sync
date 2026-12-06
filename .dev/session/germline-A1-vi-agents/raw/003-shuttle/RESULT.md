@@ -1,3 +1,9 @@
+# Current naming revision — Octopus on both vendors
+
+Majkee selected one planning name after the initial fold: **Claude `/octopus` and Codex `$octopus`**. The former active Claude `/runbook` is archived outside discovery; no alias remains. Active callers are updated and fresh post-retirement native discovery/invocation passes on home. [Naming disposition, archive and other-host status](NAME.octopus.md) · [new source snapshot](SOURCE.octopus.json).
+
+The initial fold and its qualified evidence follow below, preserving their names and source revisions at the time. The naming revision above supersedes its `/runbook` entry name.
+
 # 003-shuttle · shared Flight implementation and home qualification
 
 2026-12-06T06:37:42.875343+00:00 · cartan-harness, with atlas-harness, codex-rag and audit2.

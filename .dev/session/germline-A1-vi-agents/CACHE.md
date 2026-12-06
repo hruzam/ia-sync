@@ -82,7 +82,9 @@ this cache does not pre-lock that design. Old Atlas cards are leads, not orders.
 
 The old Shuttle remains a historical project/bed-limited BUS. Group 003 now implements
 one shared Flight head identity and plan/work cards, with native readers on Claude
-and Codex (Cartan). Source 13708a0, home-only install and exact runtime scope are in
+and Codex (Cartan). Majkee subsequently selected Octopus as the plan entry on both
+vendors; the former Claude /runbook name is archived on home, with naming/runtime
+proof in raw/003-shuttle/NAME.octopus.md. Source 13708a0, home-only install and exact runtime scope are in
 raw/003-shuttle/RESULT.md; do not infer other-host or interactive qualification.
 
 Observed, home 2026-12-06: an actual shared-file read denial invalidated an initially

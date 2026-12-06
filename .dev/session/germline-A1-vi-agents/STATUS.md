@@ -1,19 +1,21 @@
 ```yaml
-updated: '2026-12-06T06:44:47.381493+00:00'
+updated: '2026-12-06T07:21:09.080883+00:00'
 writer: cartan-harness · Codex
 host: home · hruzam
-worktree: /home/hruzam/ia-sync · main · source 13708a0 · group 003 evidence and A1 snapshots awaiting local documentation commit; pre-existing journal/002 notes preserved
+worktree: /home/hruzam/ia-sync · main · source80b2f6b · naming evidence/A1 snapshots pending local documentation commit; pre-existing journal/002 notes preserved
 gate: For each selected agent or related group, Majkee accepts its scoped build disposition and evidence under the shared five-phase workflow; continuation selects
   another group within this production line.
 active_group: 003-shuttle
-phase: Group 003 local build complete; disposition ready
-checkpoint: Final audit 26 ACCEPT matches actual receipt scope. All 13 source and all 12 live target hashes verified; source commits 2f4ca4a/d7b36ed/13708a0. Native fixture
-  and custody evidence resolve through raw/003-shuttle/RESULT.md.
+phase: Octopus naming follow-up complete on home
+checkpoint: Source80b2f6b unifies /octopus and $octopus. Native user-source and post-retirement installed-source discovery list Octopus, omit Runbook and successfully
+  invoke Skill(octopus), with zero project changes. Five installed hashes and archived Runbook bytes verified; active external callers repaired without absorbing
+  prior work.
 in_flight: none
-recovery_probe: Read raw/003-shuttle/RESULT.md, SOURCE.final.json and INSTALL.json; compare target SHA256 values. Follow RUNTIME.path and PLAN-RUNTIME.path for actual
-  retained receipts. Frozen audit 26 and head VERDICT distinguish checked scope from unqualified routes.
+recovery_probe: Read /home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/NAME.octopus.md, NAME.install.json and NAME.runtime.json. Check the archived
+  directory hashes and absence of ~/.claude/skills/runbook. Resolve raw proof through NAME-RUNTIME.path. Office/monitor versions remain unverified; do not infer rollout
+  from source presence.
 holds: 002-builder and its relay exception retain their owner; 006-supervisor retains its checkpoint; 001 comparison remains parked; 005 history is preserved. No
   cross-host rollout or unrelated worktree cleanup.
-next: Majkee records the disposition of the completed 003 build.
-expected: The scoped result is accepted or a concrete finding is assigned under the unchanged continuous production gate.
+next: Majkee records the disposition of the completed home build and naming follow-up.
+expected: The documented home result is accepted or a concrete finding is assigned; any other-host rollout receives its own verified scope.
 ```
