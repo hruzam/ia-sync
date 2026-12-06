@@ -60,7 +60,7 @@ Claude↔Codex semantic cross-section.
 | `cold-start-card` | Leave a verified, temporary re-entry pointer | Point to canonical state; never become another pulse |
 | `issue-card` | Preserve defects and their fixes as searchable manuals | One shared flat vault; issue cards fold into `routines/` or `archive/` |
 | `therapy` | Open a held-mirror session with @majkee via `$therapy` | Request-only reflection; one global seat record, shared bed law, and @majkee-only new seeds |
-| `octopus` | Select the shared Flight plan card used by Claude /runbook | One RUNBOOK format and the assigned planning/release boundary |
+| `octopus` | Select the shared Flight plan card used by Claude /octopus | One RUNBOOK format and the assigned planning/release boundary |
 | `medusa` | Select the shared Flight work card used by Claude /medusa | Execute the released gate, verify actual evidence and preserve one STATUS owner |
 | `polyp` | Drive a human/model PAD one step and one evidence branch at a time | Raw evidence stays in the PAD; the driver never authors or fixes the work under test |
 | `csharp` | Explicitly keep Cartan as navigator and status owner through a delegated RUNBOOK arc | The main thread may retain and re-address an available Oraculum target, but never promises persistence or auto-spawns it |
@@ -69,7 +69,7 @@ Cartan is the Codex resident carrying the shared Flight head role. Ordinary defa
 head work loads germline/agents/flight/identity.md and binding.codex.md through the global
 AGENTS reader. Selected main identities and delegated workers keep their own role and scope.
 
-Octopus and Medusa are thin selectors for Flight's shared plan and work cards. Claude /runbook
+Octopus and Medusa are thin selectors for Flight's shared plan and work cards. Claude /octopus
 and /medusa read the same cards. Model and worker invocation are native binding details.
 Polyp remains the PAD posture, and cSharp remains an explicit-only arc protocol. A shared
 identity does not activate a posture or assign another session's pen.

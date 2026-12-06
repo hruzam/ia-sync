@@ -108,7 +108,7 @@ is refused too (that is ov-down).
 ## Scenario 1 — new bed
 
 ```text
-1 /runbook wrote RUNBOOK + STATUS
+1 /octopus wrote RUNBOOK + STATUS
 2 plain terminal:
     cd <proj>/.dev/session/<bed>
     ov-up @csharp

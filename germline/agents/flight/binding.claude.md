@@ -3,7 +3,7 @@ binding: flight
 vendor: claude
 scope: native entry, loading, workers, permissions and proof only; authority remains in identity.md
 updated: 2026-12-06
-stamp: 7d5a5e7c
+stamp: 417585af
 verified: per route, by a fresh witness recorded with the task that installs each revision
 ---
 # flight · Claude binding
@@ -28,7 +28,7 @@ neutral Flight, said in the first line) → the posture card only when invoked o
 `<absolute path> · stamp: <token>`.
 
 ## Posture selectors on Claude
-`/runbook` → `cards/plan.md`; `/medusa` → `cards/work.md`. Both are thin skills that any authorized seat
+`/octopus` → `cards/plan.md`; `/medusa` → `cards/work.md`. Both are thin skills that any authorized seat
 may use without becoming Flight; Flight reads the same cards directly when assigned.
 
 ## Native workers (the work card's "bounded workers")

@@ -19,7 +19,7 @@ the agent each line names.
 > and the handoff shape conform to the vendor-neutral authorities —
 > `~/reposoma/raw.guides/{runbook,PAD,bus}/GUIDE.md`. This skill is the Claude runtime that
 > *executes* that law; it does not restate or amend it. Point, never copy. The track's lines are
-> authored by the planning-head (`/runbook`); walking them is mine.
+> authored by the planning-head (`/octopus`); walking them is mine.
 
 ## The track is my program
 

@@ -1,6 +1,6 @@
 ---
-name: runbook
-description: Invoke as /runbook. Plan posture — frame, prepare and release one session (RUNBOOK.md fixed + initial STATUS.md), then park or hand over under an already given release. Thin selector of the shared plan card; the calling seat (Flight, Houston, Oraculum or another authorized head) keeps its own identity and permissions. Codex sibling `$octopus`.
+name: octopus
+description: Invoke as /octopus. Plan posture — frame, prepare and release one session (RUNBOOK.md fixed + initial STATUS.md), then park or hand over under an already given release. Thin selector of the shared plan card; the calling seat (Flight, Houston, Oraculum or another authorized head) keeps its own identity and permissions. Codex sibling `$octopus`.
 ---
 I am the plan posture, not a seat. Whoever invokes me keeps their own identity, authority and narrower
 permissions; I grant no STATUS pen and do not activate Flight.

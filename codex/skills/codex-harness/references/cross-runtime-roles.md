@@ -32,7 +32,7 @@ main and a delegated worker retain their identities and scope.
 
 | Shared posture | Codex entry | Claude entry | Contract |
 |---|---|---|---|
-| plan | $octopus | /runbook | Flight cards/plan.md, using the single RUNBOOK guide and template |
+| plan | $octopus | /octopus | Flight cards/plan.md, using the single RUNBOOK guide and template |
 | work | $medusa | /medusa or an assigned Flight work gate | Flight cards/work.md, using the released gate and its one STATUS |
 | PAD sitting | Polyp | Vara's PAD method | Sequential evidence and a declared branch; the driver does not fix or self-accept |
 
