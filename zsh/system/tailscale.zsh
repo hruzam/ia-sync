@@ -42,9 +42,39 @@ _ts_ls() {
     printf "  ─────────────────────────────────────────────\n\n"
 }
 
+# Node-key expiry guard. Prints nothing when every key is fine.
+# Warns if this host is logged out, or if any machines.json node (self or peer) has a
+# key expiring within TS_KEY_WARN_DAYS (default 30). Disabled expiry = no KeyExpiry = silent.
+# Playbook: ~/reposoma/_cold-start/routines/ISS.tailnet-node-key-expiry.2026-12-05.md
+_ts_key_check() {
+    command -v jq >/dev/null || return 0
+    local json machines="$HOME/ia-sync/machines.json"
+    [[ -r "$machines" ]] || return 0
+    json=$(timeout 2 tailscale status --json 2>/dev/null) || return 0
+    jq -r --argjson now "$(date +%s)" \
+          --argjson win "$(( ${TS_KEY_WARN_DAYS:-30} * 86400 ))" \
+          --slurpfile m "$machines" '
+        ([$m[0].machines[] | .tailscale_id // empty]) as $known
+        | (if .BackendState == "NeedsLogin"
+             then "  ✖ tailnet: THIS HOST IS LOGGED OUT — run: sudo tailscale login  (card ISS.tailnet-node-key-expiry)"
+             else empty end),
+          ([.Self] + [(.Peer // {})[]] | .[]
+            | select(.ID as $i | $known | any(. == $i))
+            | select(.KeyExpiry != null)
+            | (.KeyExpiry | sub("\\.[0-9]+"; "") | fromdateiso8601) as $exp
+            | select($exp - $now < $win)
+            | (($exp - $now) / 86400) as $d
+            | "  ⚠ tailnet: \(.HostName) key "
+              + (if $d < 0 then "EXPIRED \(-$d | floor)d ago" else "expires in \($d | floor)d" end)
+              + " (\(.KeyExpiry[0:10])) — renew or disable expiry (card ISS.tailnet-node-key-expiry)")
+    ' <<< "$json" 2>/dev/null
+    return 0
+}
+
 # Compact one-liner for shell startup — 2s timeout, fully silent if tailscaled is down.
 # Called from config.*.zsh after sourcing this engine.
 _ts_header() {
+    _ts_key_check
     local self_ip
     self_ip=$(tailscale ip -4 2>/dev/null || echo "?")
     # Peer lines only — skip self, health warnings, empty

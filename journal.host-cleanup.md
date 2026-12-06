@@ -10,6 +10,34 @@
 
 ---
 
+## OFFICE — 2026-12-06 · Claude · tailnet outage: node-key expiry on office + home
+
+Symptom: `tso` from office reached no peer; home could not reach office. Admin console
+showed machines "online", which was misleading: the daemon still talks to control, but an
+expired key cannot carry peer traffic.
+Cause: node-key expiry (default 180 days). Office's tailscaled (1.102.3) switched to
+`Running -> NeedsLogin` at 2026-12-05 01:19 with no logout command and dropped its
+100.126.182.111 address. After office re-logged in, `tailscale ping hruzam` returned
+"peer's node key has expired", so home had expired as well. Monitor was unaffected and
+pinged over the LAN.
+Fix: operator ran `sudo tailscale login` on office, then on home. Both are `Running` again;
+the node IDs match `machines.json`, so identity is unchanged.
+New key expiry: office 2027-06-04 · home 2027-06-04 · **monitor 2027-05-11** (renews first).
+**Open for operator:** disable key expiry for all three in the admin console
+(machine → `⋯` → Disable key expiry), or this repeats next May/June.
+Houston not escalated: no service/config change, only re-authentication; piql SSH paths are
+restored with the tailnet.
+Routine card: `~/reposoma/_cold-start/routines/ISS.tailnet-node-key-expiry.2026-12-05.md`.
+Reminder added: `_ts_key_check` in `zsh/system/tailscale.zsh`, called at the top of
+`_ts_header`, so every office/home shell start shows it. It stays silent when all keys are OK,
+warns 30 days before any machines.json key expires (`TS_KEY_WARN_DAYS`), and flags a
+logged-out host. Before this, `_ts_header` went silent on logout, which is why the outage
+gave no hint. Deployed on office with `deploy.sh --zsh-only`; a fresh shell is verified
+silent, and `TS_KEY_WARN_DAYS=200` shows all three warnings. **Home: pull + `deploy.sh --zsh-only`.**
+Monitor is untouched by design (no startup probes there).
+Side note, not fixed: `_ts_header`'s "N/M peers online" count looks inverted. It counts
+peers whose status column is not `-`, which includes offline ones.
+
 ## HOME — 2026-12-02 · Atlas · harness.timer enabled on home + monitor (SCHEDULED_ENABLE_HOSTS)
 
 At Majkee's direction, changed `deploy.sh` `SCHEDULED_ENABLE_HOSTS` from `"office"` to
