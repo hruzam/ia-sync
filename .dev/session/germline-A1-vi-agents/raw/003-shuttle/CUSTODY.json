@@ -1,0 +1,8 @@
+{
+  "moved_utc": "2026-12-06T06:34:52.405000+00:00",
+  "from": "/tmp/ia-flight-release.l7zftzf6",
+  "to": "/home/hruzam/.local/state/ia-sync/flight-003-20261206T062822Z/evidence",
+  "file_or_link_count": 11481,
+  "verification": "All regular-file SHA256/size and symbolic-link targets equal before/after; actual credential stubs are zero bytes.",
+  "mapping": "Every historical /tmp/ia-flight-release.l7zftzf6/... citation now resolves under this evidence directory. Frozen receipts retain their original paths."
+}

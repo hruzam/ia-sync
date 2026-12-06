@@ -54,9 +54,11 @@ lessons and retain exact scope/limits. A fresh window is not a fresh program.
 - Historical Shuttle v1.2: distinguish instruction fences from mechanisms; keep
   STATUS ownership/scribing consistent; reconcile uncertain completion before any
   retry. Its temporary BUS scope and old activation commands are historical inputs.
-- Shared function does not require identical tool policies, prose, hooks, model
-  labels or delegation patterns. More shell calls and cleaner head context do not
-  establish comparative savings or stable vendor traits.
+- Shared function keeps one authority, posture and work-routing policy. Native tool
+  mechanics, hooks, model labels and available delegation routes may differ; do not
+  preserve a policy split merely because old vendor files contain it. More shell
+  calls and cleaner head context do not establish comparative savings or stable
+  vendor traits. Group 003 source and qualified routes are the current example.
 - Old render/symlink/goal-runner references require current-source reconciliation.
   Do not revive retired CapCom, a global Houston goal, or another seat's old queue.
 - Observed on office CLI 0.166.0, 2026-10-30: a no-history worker inherited the
@@ -78,10 +80,19 @@ this cache does not pre-lock that design. Old Atlas cards are leads, not orders.
 
 ## Group context: Shuttle execution
 
-The old Shuttle is a project/bed-limited Claude BUS under a Codex head. Majkee now
-proposes a full working execution mode derived from Flight. That is a new scope
-decision, not activation of the old package. Compare Medusa, implementer, Astrobley
-and verifier first. Full tools do not grant canon, deployment or another head's pen.
+The old Shuttle remains a historical project/bed-limited BUS. Group 003 now implements
+one shared Flight head identity and plan/work cards, with native readers on Claude
+and Codex (Cartan). Source 13708a0, home-only install and exact runtime scope are in
+raw/003-shuttle/RESULT.md; do not infer other-host or interactive qualification.
+
+Observed, home 2026-12-06: an actual shared-file read denial invalidated an initially
+claimed Claude witness. Read source/permission receipts, not quoted stamps alone.
+One product acceptance passed while final STATUS YAML was malformed; a real parser
+receipt after the last state edit is a separate completion obligation. The reviewed
+correction was exercised by Claude work-readable7 and installed-source Codex work.
+Native child proof excludes inherited parent call IDs. These lessons invalidate on
+changed source, runtime, entry or test assumptions; retained failures bound the pass.
+Full tools and a card grant neither canon, deployment nor another head's pen.
 
 ## Group context: Epoch research
 

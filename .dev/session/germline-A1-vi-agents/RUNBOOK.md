@@ -156,13 +156,13 @@ Provide the requested full working execution mode using Flight and existing Code
 Scope and source inventory: [group brief](raw/003-shuttle/BRIEF.md).
 Scoped acceptance: Majkee accepts an explicitly scoped full-execution fold or reuse disposition, distinguishing the new working-head role from the historical temporary Shuttle BUS and preserving single-owner authority, independent acceptance and native execution differences.
 
-- [ ] P1 — receipt/disposition pending
-- [ ] P2 — receipt/disposition pending
-- [ ] P3 — receipt/disposition pending
-- [ ] P4 — receipt/disposition pending
-- [ ] P5 — receipt/disposition pending
+- [x] P1 — native working-head comparison and peer challenge recorded.
+- [x] P2 — targeted primary-source check of skills, profiles and custom-agent entry.
+- [x] P3 — team selected one shared Flight identity, native bindings, guarded Cartan reader and common plan/work cards under Majkee’s end-to-end implementation release.
+- [x] P4 — 13 source paths committed (2f4ca4a, d7b36ed, 13708a0); 12 deployed on home with backups and exact hash agreement. Thin native selectors replace duplicate posture instructions.
+- [x] P5 — actual fresh headless plan/work, ordinary entry, independent child/parser and failure-boundary receipts retained with exact source-stage limits; final audit26 ACCEPT. Interactive/default-discovery, long-session, comparative-performance and other-host claims remain unqualified.
 
-Result journal: prepared scope inherited on 2026-10-30; no phase or role build has started.
+Result journal, 2026-12-06: [completed fold, home installation and scoped runtime qualification](raw/003-shuttle/RESULT.md) · [corrected Flight witness](raw/003-shuttle/flight-baseline/WITNESS.md).
 
 ### 004-epoch — Epoch deep researcher
 

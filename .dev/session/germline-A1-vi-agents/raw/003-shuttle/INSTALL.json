@@ -1,0 +1,102 @@
+{
+  "host": "home",
+  "repository": "/home/hruzam/ia-sync",
+  "source_commit": "13708a05365b2c1c6e7e23c5a56309c4e141a51c",
+  "started_utc": "2026-12-06T06:28:22.733104+00:00",
+  "targets": {
+    "germline/agents/flight/binding.codex.md": {
+      "target": "/home/hruzam/.germline/agents/flight/binding.codex.md",
+      "expected_sha256": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5",
+      "before_sha256": null,
+      "observed_sha256": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5"
+    },
+    "germline/agents/flight/identity.md": {
+      "target": "/home/hruzam/.germline/agents/flight/identity.md",
+      "expected_sha256": "cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237",
+      "before_sha256": null,
+      "observed_sha256": "cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237"
+    },
+    "germline/agents/flight/binding.claude.md": {
+      "target": "/home/hruzam/.germline/agents/flight/binding.claude.md",
+      "expected_sha256": "5ac70aa332245d7fa3039fe1842c1433f3657ff987893668d7ff3f2ebcb251d2",
+      "before_sha256": null,
+      "observed_sha256": "5ac70aa332245d7fa3039fe1842c1433f3657ff987893668d7ff3f2ebcb251d2"
+    },
+    "germline/agents/flight/cards/plan.md": {
+      "target": "/home/hruzam/.germline/agents/flight/cards/plan.md",
+      "expected_sha256": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715",
+      "before_sha256": null,
+      "observed_sha256": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715"
+    },
+    "germline/agents/flight/cards/work.md": {
+      "target": "/home/hruzam/.germline/agents/flight/cards/work.md",
+      "expected_sha256": "8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567",
+      "before_sha256": null,
+      "observed_sha256": "8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567"
+    },
+    "claude/agents/flight.md": {
+      "target": "/home/hruzam/.claude/agents/flight.md",
+      "expected_sha256": "200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f",
+      "before_sha256": "06a33a556033fba9958a7cec93c422b5d1a48371bd4231c698252665c227c0c3",
+      "backup": "/home/hruzam/.local/state/ia-sync/flight-003-20261206T062822Z/backup/claude/agents/flight.md",
+      "observed_sha256": "200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f"
+    },
+    "claude/skills/runbook/SKILL.md": {
+      "target": "/home/hruzam/.claude/skills/runbook/SKILL.md",
+      "expected_sha256": "a3e0c95266a9684ca43fa0726fc0e4d3c3b681a58b11932b26b0384d34dcdbba",
+      "before_sha256": "7425ab0cadc0d925db41058cf6f5542451ac69a52b872c980fd1661f19d57a48",
+      "backup": "/home/hruzam/.local/state/ia-sync/flight-003-20261206T062822Z/backup/claude/skills/runbook/SKILL.md",
+      "observed_sha256": "a3e0c95266a9684ca43fa0726fc0e4d3c3b681a58b11932b26b0384d34dcdbba"
+    },
+    "claude/skills/medusa/SKILL.md": {
+      "target": "/home/hruzam/.claude/skills/medusa/SKILL.md",
+      "expected_sha256": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6",
+      "before_sha256": null,
+      "observed_sha256": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6"
+    },
+    "codex/skills/octopus/SKILL.md": {
+      "target": "/home/hruzam/.agents/skills/octopus/SKILL.md",
+      "expected_sha256": "c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341",
+      "before_sha256": "2a393eea2ecb8492b627cb17331f37c11489fc4b191c908d85606b2cb0b7589d",
+      "backup": "/home/hruzam/.local/state/ia-sync/flight-003-20261206T062822Z/backup/codex/skills/octopus/SKILL.md",
+      "observed_sha256": "c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341"
+    },
+    "codex/skills/medusa/SKILL.md": {
+      "target": "/home/hruzam/.agents/skills/medusa/SKILL.md",
+      "expected_sha256": "251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835",
+      "before_sha256": "b1f6604b1bdfd2226a6eaebda4ed6dffd2f921dd0f959eed9ed36270cb686cc2",
+      "backup": "/home/hruzam/.local/state/ia-sync/flight-003-20261206T062822Z/backup/codex/skills/medusa/SKILL.md",
+      "observed_sha256": "251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835"
+    },
+    "codex/AGENTS.md": {
+      "target": "/home/hruzam/.codex/AGENTS.md",
+      "expected_sha256": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+      "before_sha256": "2a750d044155172461679e707786422b17c3287f9728258d20dffd7abdba95bc",
+      "backup": "/home/hruzam/.local/state/ia-sync/flight-003-20261206T062822Z/backup/codex/AGENTS.md",
+      "observed_sha256": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3"
+    },
+    "codex/skills/codex-harness/references/cross-runtime-roles.md": {
+      "target": "/home/hruzam/.agents/skills/codex-harness/references/cross-runtime-roles.md",
+      "expected_sha256": "786a0f762aa6988a629e05fce6b62d2d02913090ac6d42b8f7a79d57c17bb866",
+      "before_sha256": "ce6da2001b70752039f0aaaa77fd0352419f5fb4b01c8a81f8587fa84cc7cb82",
+      "backup": "/home/hruzam/.local/state/ia-sync/flight-003-20261206T062822Z/backup/codex/skills/codex-harness/references/cross-runtime-roles.md",
+      "observed_sha256": "786a0f762aa6988a629e05fce6b62d2d02913090ac6d42b8f7a79d57c17bb866"
+    }
+  },
+  "steps": [
+    {
+      "scope": "--germline-only",
+      "exit": 0
+    },
+    {
+      "scope": "--codex-only",
+      "exit": 0
+    },
+    {
+      "scope": "three Claude native files",
+      "exit": 0
+    }
+  ],
+  "finished_utc": "2026-12-06T06:28:23.117889+00:00",
+  "outcome": "12 deployed source paths match final manifest; README remains source only"
+}

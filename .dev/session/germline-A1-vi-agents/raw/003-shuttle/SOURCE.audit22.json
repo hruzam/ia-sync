@@ -1,0 +1,15 @@
+{
+  "germline/agents/flight/binding.codex.md": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5",
+  "germline/agents/flight/identity.md": "cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237",
+  "germline/agents/flight/binding.claude.md": "5ac70aa332245d7fa3039fe1842c1433f3657ff987893668d7ff3f2ebcb251d2",
+  "germline/agents/flight/cards/plan.md": "9cd498d04a6f44cdbc4b278241ac860859d95721dab5cced9c0301a2c1d437cd",
+  "germline/agents/flight/cards/work.md": "398b403f81ca9ac23690daa1598fe5a6a2c5cdec23790c0383243a8dc4363a2d",
+  "claude/agents/flight.md": "05f75d857a077e0e903d2be9c28c92388109d13fd415dd76b80c81ea7c56a6e5",
+  "claude/skills/runbook/SKILL.md": "a3e0c95266a9684ca43fa0726fc0e4d3c3b681a58b11932b26b0384d34dcdbba",
+  "claude/skills/medusa/SKILL.md": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6",
+  "codex/skills/octopus/SKILL.md": "c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341",
+  "codex/skills/medusa/SKILL.md": "251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835",
+  "codex/AGENTS.md": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+  "codex/README.md": "5baa6f8c615df66a29bcb96e4cacd3f8e03881af27d7179c1b438415712a58c0",
+  "codex/skills/codex-harness/references/cross-runtime-roles.md": "786a0f762aa6988a629e05fce6b62d2d02913090ac6d42b8f7a79d57c17bb866"
+}
