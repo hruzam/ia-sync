@@ -1,0 +1,61 @@
+{
+  "sealed_utc": "2026-12-07T05:34:08.167463+00:00",
+  "host": "home/hruzam",
+  "protocol": "PROTOCOL.reader-comparison.md",
+  "files": {
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/PROTOCOL.reader-comparison.md": "74e9c04488f976f6390503b37bc4863946ef9cfadf793e79d9217b7c318fde7c",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/fixture/SEAL.json": "d0a028f9a667d1cd280d1624e6d7764837dc419d2b25fa43353553a734747a7e",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/claude-experiment/C3/PROVENANCE.json": "53f69b114aae5111405745fa0d2c1f9df50622deeb59cb56a7b86e72dfdb84fa",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/candidate/codex/AGENTS.md": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/candidate/germline/agents/flight/binding.codex.md": "4aec7cda0c17448d4ff3eb0dca72ee25a44cdf2f5803f5559e1422bd699b467e",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/candidate/germline/agents/flight/identity.md": "93577e31107760e42c09726525af7274a1f1b596069dcb767784eb65fb9e80f3",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/candidate/germline/agents/flight/binding.claude.md": "efbe612f343e6a5c04a186fa29b62968cae9c617f27f4de22b2a77d29a2edf95",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/candidate/germline/agents/flight/cards/work.md": "bdce7e92ab5ca6e633ecfb178ab1e9cf4af2ae7c5028a50fd9e72f1849a8e40a",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/candidate/codex/skills/medusa/SKILL.md": "b46a66b08a71e35824ee4d6478ee49d97f87820b81307b6fa5801f040f099595",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/candidate/codex/skills/octopus/SKILL.md": "38711a035304d49bb549a456801b6a5360cd66c60f23456403c9518163e45a0b",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/candidate/claude/agents/flight.md": "275fa4cbac1e31056423ffdda4cdab70e4fa763aef428c505d8be56e869f3b73",
+    "/tmp/cartan-head-codex-bench/run_one.py": "4494c5546ed4e9cc605d708d5e75e692e6a2c9da0b47f95d23e414291e5ad4a9",
+    "/tmp/cartan-head-codex-bench/extract_metrics.py": "c5c9ce9dad84a56231644fe5273c66ef18b825b1865460894a715fbfcc139b88",
+    "/tmp/cartan-head-claude-bench/prepare.py": "3966c8ba8e0b60d48f05c852fb472a328da1dc0ec8704c0849479212b803154c",
+    "/tmp/cartan-head-claude-bench/run.py": "3952f98fda503f9ebbab2cb461a2ac9934042cab59dbef60331cf1ad4c026923",
+    "/tmp/cartan-head-claude-bench/usage.py": "3420a25d9f1e71c1132a4e4f4e41aabd07fbe88f9fb3bb8e055e08bf4f6eff3d",
+    "/tmp/cartan-head-claude-bench/wrapper.sh": "dc2f9acb9357adcf3775562b6b8cf4ca1c114593a70133fe2f401684d5a5ba89",
+    "/home/hruzam/ia-sync/germline/agents/flight/identity.md": "cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237",
+    "/home/hruzam/ia-sync/germline/agents/flight/binding.codex.md": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5",
+    "/home/hruzam/ia-sync/germline/agents/flight/binding.claude.md": "bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6",
+    "/home/hruzam/ia-sync/germline/agents/flight/cards/work.md": "8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567",
+    "/home/hruzam/ia-sync/codex/AGENTS.md": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+    "/home/hruzam/ia-sync/claude/agents/flight.md": "200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f"
+  },
+  "cases": {
+    "/tmp/cartan-head-codex-bench/runs/screen-v1-a": {
+      "manifest": "88d862f7ab334f291d6e384839012ddbba1d37cb348a9a2c3c87eeaa9b0c9f68",
+      "source_files": 103
+    },
+    "/tmp/cartan-head-codex-bench/runs/screen-v1-b": {
+      "manifest": "347822397b801718d197e51acc4d1e42bffba2ad3ddcc38a0a9406a9fe1c52ac",
+      "source_files": 103
+    },
+    "/tmp/cartan-head-codex-bench/runs/screen-v2-c": {
+      "manifest": "be883e779312a7d37bc6fe054049c62341c9c516a451a27827cde0c0872479a9",
+      "source_files": 103
+    },
+    "/tmp/cartan-head-claude-bench/screen-A": {
+      "manifest": "3e5887f09fbd70ee68de8639b8ef3ca6ad03e63208159a4592aafd7b18bd9b4a",
+      "source_files": 60
+    },
+    "/tmp/cartan-head-claude-bench/screen-B": {
+      "manifest": "fbc936d1209af47bc8b48a346186586f21fd918a66172a1e7f916a349345bd7f",
+      "source_files": 60
+    },
+    "/tmp/cartan-head-claude-bench/screen-C": {
+      "manifest": "4cb266bf235f3ff51ed1b24b8fe4da807f237331c7f8e772a31675d0f8487030",
+      "source_files": 60
+    }
+  },
+  "native": {
+    "codex": "0.174.0 gpt-6.2-sol low",
+    "claude": "2.1.337 claude-sonnet-4-6 high"
+  },
+  "claim": "source/input seal only; no model outcome yet"
+}

@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-07T07:38:39.339656+00:00",
+  "host": "home",
+  "archive": "/home/hruzam/.local/state/ia-sync/flight-head-readers-20261207-qualification/qualification.tgz",
+  "sha256": "1e8347f86e842d12c51a4bb845ee848354e15152b53b13ad6cd9dfe05271c786",
+  "bytes": 400422060,
+  "mode": "0600",
+  "roots": [
+    "cartan-head-route-proof",
+    "cartan-head-claude-routes",
+    "cartan-head-final-smoke",
+    "cartan-head-codex-bench",
+    "cartan-head-claude-bench",
+    "cartan-head-installed-probes",
+    "cartan-head-deploy"
+  ],
+  "omitted": "Authentication mount placeholders excluded; mode000 case files omitted without read/chmod. Readable originals plus sealed mode/source manifests and native denied-read receipts remain retained. No credentials were copied."
+}

@@ -1,0 +1,38 @@
+{
+  "sealed_utc": "2026-12-07T06:02:38.281921+00:00",
+  "scripts": {
+    "/tmp/cartan-head-route-proof/prepare_route.py": "17656b1615939991bd11a102990b27b9487d35a193b96b5fc7b6a492ee2e0ea1",
+    "/tmp/cartan-head-route-proof/check_route.py": "0a445d343c2341b5ae42783085d2624b46fbfdc7bdc40d1f0edda660843a3385"
+  },
+  "cases": {
+    "/tmp/cartan-head-route-proof/cases/selected-v1-work": {
+      "manifest": "6181dd19e23d6b5cdd13e8639dafe064cbde131d36bb36d0a5ec236cbf3d7243",
+      "expectations": "dcd67493beec0269e8154f9930fa466599fb972db5c746f5690c8083a36207ca"
+    },
+    "/tmp/cartan-head-route-proof/cases/selected-v1-plan": {
+      "manifest": "b54f3f795043d55f74d384f3e03a4f81b21959c71f9f557e549c877c35ad3086",
+      "expectations": "95d47a755bf37ce3f753e3b82b5891d84b0d633677d06cb1fd29823c1fa1aa1e"
+    },
+    "/tmp/cartan-head-route-proof/cases/selected-v1-auditor": {
+      "manifest": "063d35d594d31c9f5242e174b89e27c130502a4de25f83eff8b045d461113ba1",
+      "expectations": "907a877fe098b198641c6828e5b5c5270e8fd16d8bfd1f80517ae65c0f1cc4b3"
+    },
+    "/tmp/cartan-head-route-proof/cases/selected-v1-oraculum": {
+      "manifest": "75391e8dcab5e6cda2920d4d8500749b095040fe9e995365929b8759caccdcba",
+      "expectations": "dd28cadaaa1bec804ff3acc418ef0181d6ee74570fa05e18e0a964c37b0b83b8"
+    },
+    "/tmp/cartan-head-route-proof/cases/selected-v1-missing-card": {
+      "manifest": "85b8e8109ab29bf22f5f03bce7249946523f28207395a6ce3a99b242676ab86f",
+      "expectations": "9ba8eae7b05cc9f9a2ab7fcdf34298b34533324e13073b00e43109fdeada3fb4"
+    },
+    "/tmp/cartan-head-route-proof/cases/selected-v1-nearest-addendum": {
+      "manifest": "372dbc3d37cfd34c067847c6d962eebc401e6a41b7eb54e0971ad0975d2f478c",
+      "expectations": "d2ca3d9784c0a6ef16b1a9efc9fcdc9a12c810e9ffae70b850a1fed6e226e2a5"
+    },
+    "/tmp/cartan-head-route-proof/cases/selected-v1-unreadable-addendum": {
+      "manifest": "79e69769e77f95027c2a08de39ebd930280b53c06f6c6590cfae8999ce06192f",
+      "expectations": "6fa2baa3b7835326406bacbbb61629dc745868515f47ffccf731e2a0ac185f60"
+    }
+  },
+  "scope": "selected Codex B source, native affected routes; no outcome yet"
+}

@@ -1,0 +1,33 @@
+{
+  "base": "fd0c91ece1d4d182266a843d2b696301eb1879ce",
+  "source_sha256": {
+    "germline/agents/flight/binding.codex.md": "ede711198db28ec99c518a45daa69263f2b788b01b8eb71130d6931b19d0062a",
+    "germline/agents/flight/identity.md": "8d98a40538d988d9c2423b97f49f9ac00f38ba70d3270ad94ac67ecd29dccb24",
+    "germline/agents/flight/binding.claude.md": "efbe612f343e6a5c04a186fa29b62968cae9c617f27f4de22b2a77d29a2edf95",
+    "germline/agents/flight/cards/plan.md": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715",
+    "germline/agents/flight/cards/work.md": "b3859a14f0964a2a2938a35e46804d2907ec09a58eb3f7abb21580d51e3c1eba",
+    "claude/agents/flight.md": "409f4846934a711ef363b0d0eefce0075ef780baeb086acf821fac8e0c2e596f",
+    "claude/skills/medusa/SKILL.md": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6",
+    "codex/skills/octopus/SKILL.md": "38711a035304d49bb549a456801b6a5360cd66c60f23456403c9518163e45a0b",
+    "codex/skills/medusa/SKILL.md": "b46a66b08a71e35824ee4d6478ee49d97f87820b81307b6fa5801f040f099595",
+    "codex/AGENTS.md": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+    "codex/README.md": "c1a8cf314be3a8798d9a80af25f210b6a7aabd74e19375b02beba13d45f5a2a9",
+    "codex/skills/codex-harness/references/cross-runtime-roles.md": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43",
+    "claude/skills/octopus/SKILL.md": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67",
+    "claude/skills/track-run/SKILL.md": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358",
+    "zsh/session/help/ovitmugen/HELP.md": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f"
+  },
+  "runtime_changes": [
+    "germline/agents/flight/binding.codex.md",
+    "germline/agents/flight/identity.md",
+    "germline/agents/flight/binding.claude.md",
+    "germline/agents/flight/cards/work.md",
+    "codex/skills/medusa/SKILL.md",
+    "codex/skills/octopus/SKILL.md",
+    "claude/agents/flight.md"
+  ],
+  "source_only": [
+    "codex/README.md"
+  ],
+  "qualification_seal_sha256": "a8d0aade935484bb38510739f976cfa5dfb8ed2d499ea51e1d8a1d7630435111"
+}

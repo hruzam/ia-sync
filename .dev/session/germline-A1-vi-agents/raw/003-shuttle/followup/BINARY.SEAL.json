@@ -1,0 +1,8 @@
+{
+  "sealed_utc": "2026-12-07T05:34:31.827724+00:00",
+  "binaries": {
+    "/home/hruzam/.npm-global/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex": "3ad531ae35b6619a9a6545d8d337aefb6efe9a63c7595da813a2c1e837944c1f",
+    "/home/hruzam/.local/share/claude/versions/2.1.337": "e102f5752019657477a0f39f9c8eed2bab7bf99e6adbbe4be10f939a8990e282"
+  },
+  "no_cli_experiment_observed": []
+}

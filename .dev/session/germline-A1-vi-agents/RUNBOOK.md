@@ -244,3 +244,5 @@ changed: 002-builder remains the selected group until Majkee selects 006.
   unrelated active projects, old transport handles and retired agents are outside
   this fold. No source build, model test, deployment, commit/push or canon promotion
   is released merely by preparing or discovering this production line.
+
+Result journal ·003 follow-up ·2026-12-07: Majkee’s general-head/reader comparison release carried through native source qualification. Material gate PASS with exact-proof/prose limitations retained; source publication and three-host receipts are tracked in [follow-up result](raw/003-shuttle/followup/RESULT.md). Existing group gate/phase requirements stay unchanged.

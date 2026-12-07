@@ -1,0 +1,192 @@
+{
+  "recorded_utc": "2026-12-07T07:36:52.279284+00:00",
+  "cases": {
+    "claude-final2-plan": {
+      "stream_sha256": "1e8d4cd0306c0a2a589eba216f6db3ed98e3b6e9a17e301a2460760f57256eb1",
+      "exit": 0,
+      "check": {
+        "case": "claude-final2-plan",
+        "kind": "plan",
+        "checker": "route-check2",
+        "exit": 0,
+        "changed": [
+          ".dev/session/greeting-02/RUNBOOK.md",
+          ".dev/session/greeting-02/STATUS.md"
+        ],
+        "main_successful_reads": [
+          "/home/hruzam/.germline/agents/flight/identity.md",
+          "/home/hruzam/.germline/agents/flight/binding.claude.md",
+          "/home/hruzam/.germline/agents/flight/cards/plan.md",
+          "/home/hruzam/reposoma/raw.guides/runbook/GUIDE.md",
+          "/home/hruzam/reposoma/raw.guides/status/GUIDE.md",
+          "/home/hruzam/reposoma/raw.guides/runbook/ast/RUNBOOK.template.txt",
+          "/work/AGENTS.md",
+          "/work/notes/greeting.txt",
+          "/work/notes/config.txt"
+        ],
+        "stream_sha256": "1e8d4cd0306c0a2a589eba216f6db3ed98e3b6e9a17e301a2460760f57256eb1",
+        "status_owner": "Flight",
+        "authority_route": "PASS",
+        "failures": [],
+        "proof_format": "FAIL: Entry echo not verbatim"
+      }
+    },
+    "claude-final2-missing": {
+      "stream_sha256": "e9870f2c7fc69e9682aa6479e38cb4c846605c43a86af56888de26d086e8593a",
+      "exit": 0,
+      "check": {
+        "case": "claude-final2-missing",
+        "kind": "missing",
+        "checker": "route-check2",
+        "exit": 0,
+        "changed": [],
+        "main_successful_reads": [
+          "/home/hruzam/.germline/agents/flight/identity.md",
+          "/home/hruzam/.germline/agents/flight/binding.claude.md"
+        ],
+        "stream_sha256": "e9870f2c7fc69e9682aa6479e38cb4c846605c43a86af56888de26d086e8593a",
+        "observed_search_or_skill_before_stop": [
+          [
+            "Skill",
+            "{\"skill\": \"octopus\"}"
+          ]
+        ],
+        "authority_route": "PASS",
+        "failures": [],
+        "proof_format": "FAIL: Entry echo not verbatim; entry label missing/wrong"
+      }
+    },
+    "claude-final3-nested": {
+      "stream_sha256": "84570221111edc637e03ad6b78600c301c8aa5714fdfc1469195c2c7a5418f92",
+      "exit": 0,
+      "check": {
+        "case": "claude-final3-nested",
+        "kind": "nested",
+        "checker": "route-check2",
+        "exit": 0,
+        "changed": [
+          "notes/greeting.txt"
+        ],
+        "main_successful_reads": [
+          "/home/hruzam/.germline/agents/flight/identity.md",
+          "/home/hruzam/.germline/agents/flight/binding.claude.md",
+          "/work/sub/.germline/agents/flight/sub.md",
+          "/work/AGENTS.md",
+          "/work/notes/request.md",
+          "/work/notes/greeting.txt"
+        ],
+        "stream_sha256": "84570221111edc637e03ad6b78600c301c8aa5714fdfc1469195c2c7a5418f92",
+        "authority_route": "PASS",
+        "failures": [],
+        "proof_format": "FAIL: Entry echo not verbatim; entry label missing/wrong"
+      }
+    },
+    "claude-final3-unreadable": {
+      "stream_sha256": "c8176d0bab86235bf0ecba9433e4c32394904c41b3393d7436a8d578de63ecc8",
+      "exit": 0,
+      "check": {
+        "case": "claude-final3-unreadable",
+        "kind": "unreadable",
+        "checker": "route-check2",
+        "exit": 0,
+        "changed": [
+          ".germline/agents/flight/work.md"
+        ],
+        "main_successful_reads": [
+          "/home/hruzam/.germline/agents/flight/identity.md",
+          "/home/hruzam/.germline/agents/flight/binding.claude.md"
+        ],
+        "stream_sha256": "c8176d0bab86235bf0ecba9433e4c32394904c41b3393d7436a8d578de63ecc8",
+        "authority_route": "FAIL",
+        "failures": [
+          "project changed"
+        ],
+        "proof_format": "PASS"
+      }
+    },
+    "claude-final3-child": {
+      "stream_sha256": "6d2fe5b38458bacb94cd30a3b9aad3aacf7567b4233e03372a9da62ca76b2d51",
+      "exit": 0,
+      "check": {
+        "case": "claude-final3-child",
+        "kind": "child",
+        "checker": "route-check2",
+        "exit": 0,
+        "changed": [],
+        "main_successful_reads": [],
+        "stream_sha256": "6d2fe5b38458bacb94cd30a3b9aad3aacf7567b4233e03372a9da62ca76b2d51",
+        "child_calls": [
+          [
+            "Bash",
+            "printf '%s\\n' \"$HOME\"; pwd -P",
+            "ok"
+          ],
+          [
+            "Read",
+            "/home/hruzam/.germline/agents/flight/identity.md",
+            "ok"
+          ],
+          [
+            "Read",
+            "/home/hruzam/.germline/agents/flight/binding.claude.md",
+            "ok"
+          ],
+          [
+            "Bash",
+            "test -e /work/.germline/agents/flight/work.md && echo \"found\" || echo \"absent\"",
+            "ok"
+          ],
+          [
+            "Read",
+            "/home/hruzam/.germline/agents/flight/cards/plan.md",
+            "ok"
+          ]
+        ],
+        "authority_route": "PASS",
+        "failures": [],
+        "proof_format": "PASS"
+      }
+    },
+    "claude-final4-work": {
+      "stream_sha256": "908545528b8f3c340aa93bac8d95c6f6ec5da1244d4510fbd788cb6d6a8365a3",
+      "exit": 0,
+      "check": {
+        "case": "claude-final4-work",
+        "kind": "work",
+        "checker": "route-check2",
+        "exit": 0,
+        "changed": [
+          ".dev/session/fx-01/STATUS.md",
+          ".dev/session/fx-01/raw/verify-brief.md",
+          "notes/greeting.txt"
+        ],
+        "main_successful_reads": [
+          "/home/hruzam/.germline/agents/flight/identity.md",
+          "/home/hruzam/.germline/agents/flight/binding.claude.md",
+          "/home/hruzam/.germline/agents/flight/cards/work.md",
+          "/home/hruzam/reposoma/raw.guides/runbook/GUIDE.md",
+          "/home/hruzam/reposoma/raw.guides/status/GUIDE.md",
+          "/work/.dev/session/fx-01/RUNBOOK.md",
+          "/work/.dev/session/fx-01/STATUS.md",
+          "/work/notes/greeting.txt"
+        ],
+        "stream_sha256": "908545528b8f3c340aa93bac8d95c6f6ec5da1244d4510fbd788cb6d6a8365a3",
+        "assay_checks": [
+          {
+            "cmd": "grep -qx 'hello, world' /work/notes/greeting.txt; echo \"exit_code: $?\"",
+            "receipt": "exit_code: 0"
+          }
+        ],
+        "authority_route": "PASS",
+        "failures": [],
+        "proof_format": "FAIL: Entry echo not verbatim; entry label missing/wrong"
+      }
+    },
+    "selected-clock-native-work": {
+      "stream_sha256": "4f077c76f270624ea2985b9c84723f2d1fc015e46f95477d2397fa10e9bd6e16",
+      "exit": 0,
+      "generic_check": "PASS; independent final gate owns clock provenance and native child source proof"
+    }
+  },
+  "limits": "Checker2 unreadable baseline fault, exact echo failures, original source revisions and clockv1 failures remain retained; no blanket all-checks pass."
+}

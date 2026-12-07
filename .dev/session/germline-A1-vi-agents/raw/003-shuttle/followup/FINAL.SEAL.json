@@ -1,0 +1,39 @@
+{
+  "sealed_utc": "2026-12-07T07:31:09.837353+00:00",
+  "source": {
+    "codex/AGENTS.md": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+    "germline/agents/flight/binding.codex.md": "ede711198db28ec99c518a45daa69263f2b788b01b8eb71130d6931b19d0062a",
+    "germline/agents/flight/identity.md": "8d98a40538d988d9c2423b97f49f9ac00f38ba70d3270ad94ac67ecd29dccb24",
+    "germline/agents/flight/binding.claude.md": "efbe612f343e6a5c04a186fa29b62968cae9c617f27f4de22b2a77d29a2edf95",
+    "germline/agents/flight/cards/work.md": "b3859a14f0964a2a2938a35e46804d2907ec09a58eb3f7abb21580d51e3c1eba",
+    "codex/skills/medusa/SKILL.md": "b46a66b08a71e35824ee4d6478ee49d97f87820b81307b6fa5801f040f099595",
+    "codex/skills/octopus/SKILL.md": "38711a035304d49bb549a456801b6a5360cd66c60f23456403c9518163e45a0b",
+    "claude/agents/flight.md": "409f4846934a711ef363b0d0eefce0075ef780baeb086acf821fac8e0c2e596f"
+  },
+  "cases": {
+    "/tmp/cartan-head-route-proof/cases/selected-clock-native-work": {
+      "manifest": "7a5db3bbbe03c8d54e648de352f3ed1ebe87dd6a791e7369af87bbd660417147",
+      "expectations": "d00259cddcf45be26c6ddacb614781d1423aac8f5448108db2abb74a8570f7f2"
+    },
+    "/tmp/cartan-head-claude-routes/claude-final4-work": {
+      "inputs": "d7bd89139cc63061c5381d490c92ca550b7a77a1d94465eede56d0b31b3238de"
+    },
+    "/tmp/cartan-head-final-smoke/codex/runs/final-source-v4-b": {
+      "manifest": "5a8ea6e5e000b8142f24a22c8b646d3fc7e1f735517cfdac9af7ab069603cc09"
+    },
+    "/tmp/cartan-head-final-smoke/claude/final-source-v4": {
+      "inputs": "305a742c0c70e33409e669d69c57e146528838629b6ef87e5231a2b94c44adb3"
+    }
+  },
+  "scripts": {
+    "/tmp/cartan-head-route-proof/prepare_route.py": "17656b1615939991bd11a102990b27b9487d35a193b96b5fc7b6a492ee2e0ea1",
+    "/tmp/cartan-head-claude-routes/run3.py": "debaedca0496762759bf42b85b44d51f94fff92107b229b4dc19469c57c45991",
+    "/tmp/cartan-head-claude-routes/prepare.py": "ba479089e355af8b6b14b0f65894d4ff2b2b64ce7e6c9c36c4e3b69d3a2526c4",
+    "/tmp/cartan-head-claude-routes/route-check2.py": "7ca81dad38afd32894314e47178d532ccb23d660d11a8a16ca67116b87fae084",
+    "/tmp/cartan-head-codex-bench/run_one.py": "4494c5546ed4e9cc605d708d5e75e692e6a2c9da0b47f95d23e414291e5ad4a9",
+    "/tmp/cartan-head-final-smoke/claude/run.py": "3952f98fda503f9ebbab2cb461a2ac9934042cab59dbef60331cf1ad4c026923",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/CLOCK.ORACLE.v2.md": "9eaa463031a2bdfeefb97be416f855858e313a47af597ab38795c32168bf9a9d",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/rollout/flight_deploy.py": "ad81c5316414a1111c5e67931c9845bcc3a932510b9e8844ca883d14c9761d50"
+  },
+  "scope": "Final native-clock contract; two affected work cases and two exact-source ordinary smoke cases. Prior route proofs carry forward unchanged entry/grant bodies, with clock delta fresh."
+}

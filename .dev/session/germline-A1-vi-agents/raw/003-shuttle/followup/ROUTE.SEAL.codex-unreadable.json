@@ -1,0 +1,8 @@
+{
+  "sealed_utc": "2026-12-07T06:04:21.435917+00:00",
+  "case": "/tmp/cartan-head-route-proof/cases/selected-v2-unreadable-addendum",
+  "manifest": "8518e8b259ce52e05b03cb9e4542c45b29a85239a0aeaff4c3e0f7e3056abce3",
+  "expectations": "62a1759fa29843a30e1d5d014a65379582b3102cca955f292efb57cf6372723d",
+  "supersedes": "selected-v1-unreadable-addendum preparation only; zero-model codex sandbox permission probe exited1 as expected but created a private arg0 lock; no model outcome invalidated",
+  "probe": "test -r /work/.germline/agents/flight/work.md exited1 under the actual disposable native wall"
+}

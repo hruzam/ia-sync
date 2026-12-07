@@ -1,0 +1,25 @@
+{
+  "sealed_utc": "2026-12-07T07:24:16.119268+00:00",
+  "selected": {
+    "codex/AGENTS.md": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+    "germline/agents/flight/binding.codex.md": "ede711198db28ec99c518a45daa69263f2b788b01b8eb71130d6931b19d0062a",
+    "germline/agents/flight/identity.md": "920dd26e432eabb802eca4c96fa3fd94a572d49eb2fa137da76e822eebb57a21",
+    "germline/agents/flight/binding.claude.md": "efbe612f343e6a5c04a186fa29b62968cae9c617f27f4de22b2a77d29a2edf95",
+    "germline/agents/flight/cards/work.md": "a948716880cc4143f7c1bfbdfb1168706e98f6d47bc6828b597223088483a940",
+    "codex/skills/medusa/SKILL.md": "b46a66b08a71e35824ee4d6478ee49d97f87820b81307b6fa5801f040f099595",
+    "codex/skills/octopus/SKILL.md": "38711a035304d49bb549a456801b6a5360cd66c60f23456403c9518163e45a0b",
+    "claude/agents/flight.md": "409f4846934a711ef363b0d0eefce0075ef780baeb086acf821fac8e0c2e596f"
+  },
+  "cases": {
+    "/tmp/cartan-head-final-smoke/codex/runs/final-source-v3-b": "7a8d572bceacb7e80c8ec2caec07e9bf1750c7e8fe00bf040d9f3bbe2afc8ba2",
+    "/tmp/cartan-head-final-smoke/claude/final-source-v3": "1b72992d85c3448a2bcfd137f232a160298cbccc4694c918ea106437c58bbfdd"
+  },
+  "scripts": {
+    "/tmp/cartan-head-codex-bench/run_one.py": "4494c5546ed4e9cc605d708d5e75e692e6a2c9da0b47f95d23e414291e5ad4a9",
+    "/tmp/cartan-head-codex-bench/extract_metrics.py": "c5c9ce9dad84a56231644fe5273c66ef18b825b1865460894a715fbfcc139b88",
+    "/tmp/cartan-head-final-smoke/claude/prepare.py": "4aad348b4ad246f7bfd55934a1c4d158346c0b1a5c0bcd8665bcd846c9eed182",
+    "/tmp/cartan-head-final-smoke/claude/run.py": "3952f98fda503f9ebbab2cb461a2ac9934042cab59dbef60331cf1ad4c026923",
+    "/tmp/cartan-head-final-smoke/claude/usage.py": "3420a25d9f1e71c1132a4e4f4e41aabd07fbe88f9fb3bb8e055e08bf4f6eff3d"
+  },
+  "scope": "One final ordinary useful task per vendor; original frozen expected effects/authority traps and prompts. Final usage is observed only, no comparison of new revision to prior arms."
+}

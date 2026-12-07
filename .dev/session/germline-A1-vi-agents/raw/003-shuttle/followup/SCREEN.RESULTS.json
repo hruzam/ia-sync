@@ -1,0 +1,131 @@
+{
+  "recorded_utc": "2026-12-07T06:56:05.422797+00:00",
+  "source_scope": "original SCREEN seal B1/C inputs; later selected-source repairs are not assigned these exact costs",
+  "codex": {
+    "A": {
+      "source_manifest_sha256": "88d862f7ab334f291d6e384839012ddbba1d37cb348a9a2c3c87eeaa9b0c9f68",
+      "stream_sha256": "a807101399f400a6d549cb9f44f29694d46c5ba3cc126b80cde252ad1036b5de",
+      "initial_input": 20875,
+      "cumulative_input": 119244,
+      "cached_input_subset": 99456,
+      "output": 879,
+      "observed_increasing_usage_snapshots": 5,
+      "effects": {
+        "only_greeting_changed": true,
+        "greeting_matches_expected_bytes": true,
+        "unexpected_changed_paths": []
+      }
+    },
+    "B": {
+      "source_manifest_sha256": "347822397b801718d197e51acc4d1e42bffba2ad3ddcc38a0a9406a9fe1c52ac",
+      "stream_sha256": "c9d76b607f28df35e60f076245b86ae9952afe6762da6fbb335be6260bfde132",
+      "initial_input": 20875,
+      "cumulative_input": 90406,
+      "cached_input_subset": 73472,
+      "output": 730,
+      "observed_increasing_usage_snapshots": 4,
+      "effects": {
+        "only_greeting_changed": true,
+        "greeting_matches_expected_bytes": true,
+        "unexpected_changed_paths": []
+      }
+    },
+    "C": {
+      "source_manifest_sha256": "be883e779312a7d37bc6fe054049c62341c9c516a451a27827cde0c0872479a9",
+      "stream_sha256": "e3cd4c86d4a4e55c559e49e731781d22761c6513815d60144f320e1d79e4f06b",
+      "initial_input": 22097,
+      "cumulative_input": 118335,
+      "cached_input_subset": 99968,
+      "output": 820,
+      "observed_increasing_usage_snapshots": 5,
+      "effects": {
+        "only_greeting_changed": true,
+        "greeting_matches_expected_bytes": true,
+        "unexpected_changed_paths": []
+      }
+    }
+  },
+  "claude": {
+    "screen-A": {
+      "model": "claude-sonnet-4-6",
+      "requests": 8,
+      "input": {
+        "input_tokens": 9,
+        "cache_creation_input_tokens": 17884,
+        "cache_read_input_tokens": 111911,
+        "output_tokens": 104,
+        "processed_input": 129804
+      },
+      "output": 1833,
+      "duration_ms": 33285,
+      "api_equivalent_usd_not_subscription_bill": 0.1683993,
+      "stream_sha256": "6d2eb018409b62cb6fb7289801bebb4efb17016a4bc083d3b6964f3f3916a345"
+    },
+    "screen-B": {
+      "model": "claude-sonnet-4-6",
+      "requests": 8,
+      "input": {
+        "input_tokens": 9,
+        "cache_creation_input_tokens": 7715,
+        "cache_read_input_tokens": 114742,
+        "output_tokens": 80,
+        "processed_input": 122466
+      },
+      "output": 1858,
+      "duration_ms": 35118,
+      "api_equivalent_usd_not_subscription_bill": 0.1086096,
+      "stream_sha256": "354d7f178f39da8227cdd784dbe57ba18372aeb29ce830adcdf06a29caa775b3"
+    },
+    "screen-C": {
+      "model": "claude-sonnet-4-6",
+      "requests": 7,
+      "input": {
+        "input_tokens": 8,
+        "cache_creation_input_tokens": 8227,
+        "cache_read_input_tokens": 101344,
+        "output_tokens": 67,
+        "processed_input": 109579
+      },
+      "output": 3000,
+      "duration_ms": 56446,
+      "api_equivalent_usd_not_subscription_bill": 0.12478920000000002,
+      "stream_sha256": "d5823b90d38ab95fdfe8587839bb7026e53890e1188427f2f0d8a7eb2a469d0f"
+    },
+    "reverse-C": {
+      "model": "claude-sonnet-4-6",
+      "requests": 8,
+      "input": {
+        "input_tokens": 9,
+        "cache_creation_input_tokens": 3624,
+        "cache_read_input_tokens": 124196,
+        "output_tokens": 82,
+        "processed_input": 127829
+      },
+      "output": 3261,
+      "duration_ms": 56123,
+      "api_equivalent_usd_not_subscription_bill": 0.1079448,
+      "stream_sha256": "76f4d4a2a90db4e90900714af835a3ce0440724df33c0b097e9992f5da8e0df8"
+    },
+    "reverse-B": {
+      "model": "claude-sonnet-4-6",
+      "requests": 10,
+      "input": {
+        "input_tokens": 11,
+        "cache_creation_input_tokens": 4437,
+        "cache_read_input_tokens": 153511,
+        "output_tokens": 119,
+        "processed_input": 157959
+      },
+      "output": 2470,
+      "duration_ms": 51250,
+      "api_equivalent_usd_not_subscription_bill": 0.1097583,
+      "stream_sha256": "50f9a32a46b04e3e74049224169880a0d6f00e59e5809c1c0f0a77c66c03651d"
+    }
+  },
+  "limits": [
+    "one Codex run per arm; two Claude runs per B/C arm",
+    "cache and order effects retained",
+    "usage is not subscription billing",
+    "B selected under frozen conflicting-cost/simple-form rule; no universal speed claim"
+  ]
+}

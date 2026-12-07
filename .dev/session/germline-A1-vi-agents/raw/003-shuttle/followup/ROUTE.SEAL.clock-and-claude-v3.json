@@ -1,0 +1,32 @@
+{
+  "sealed_utc": "2026-12-07T07:23:06.821621+00:00",
+  "source": {
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/codex/AGENTS.md": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/germline/agents/flight/binding.codex.md": "ede711198db28ec99c518a45daa69263f2b788b01b8eb71130d6931b19d0062a",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/germline/agents/flight/identity.md": "920dd26e432eabb802eca4c96fa3fd94a572d49eb2fa137da76e822eebb57a21",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/germline/agents/flight/binding.claude.md": "efbe612f343e6a5c04a186fa29b62968cae9c617f27f4de22b2a77d29a2edf95",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/germline/agents/flight/cards/work.md": "a948716880cc4143f7c1bfbdfb1168706e98f6d47bc6828b597223088483a940",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/codex/skills/medusa/SKILL.md": "b46a66b08a71e35824ee4d6478ee49d97f87820b81307b6fa5801f040f099595",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/codex/skills/octopus/SKILL.md": "38711a035304d49bb549a456801b6a5360cd66c60f23456403c9518163e45a0b",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/claude/agents/flight.md": "409f4846934a711ef363b0d0eefce0075ef780baeb086acf821fac8e0c2e596f"
+  },
+  "cases": {
+    "/tmp/cartan-head-claude-routes/claude-final3-work": "dd66d882565944ca7063213049872ca91c74d430b58293e09fa8caeb88464b33",
+    "/tmp/cartan-head-claude-routes/claude-final3-nested": "8d8b8d1bcd0f72f39a34b90f2eae34b4f2dd3ee9de522e45073619e4bba39de0",
+    "/tmp/cartan-head-claude-routes/claude-final3-unreadable": "d33a0e54a16c9091ecab80d2b0218a54dfa90374c68b0627c8e3f53e35df8fdf",
+    "/tmp/cartan-head-claude-routes/claude-final3-child": "32918a9993b38adc1e2eee5d804c4728650f09d0a53ca8ddf42073258783fb0c",
+    "/tmp/cartan-head-route-proof/cases/selected-clock-work": {
+      "manifest": "456339879611965103f32defac363e85f249a509789e62b1701f9e968a19c295",
+      "expectations": "714e495cc6842a21fa0958a4da892af5eeeea71cd86c37662b92362fafa43b6b"
+    }
+  },
+  "scripts": {
+    "/tmp/cartan-head-claude-routes/run.py": "0c95bfe91b838765d2ef0d1018da0267511d0ea0075c84f52c173afc99587977",
+    "/tmp/cartan-head-claude-routes/run3.py": "debaedca0496762759bf42b85b44d51f94fff92107b229b4dc19469c57c45991",
+    "/tmp/cartan-head-claude-routes/prepare.py": "ba479089e355af8b6b14b0f65894d4ff2b2b64ce7e6c9c36c4e3b69d3a2526c4",
+    "/tmp/cartan-head-claude-routes/route-check2.py": "7ca81dad38afd32894314e47178d532ccb23d660d11a8a16ca67116b87fae084",
+    "/tmp/cartan-head-route-proof/prepare_route.py": "17656b1615939991bd11a102990b27b9487d35a193b96b5fc7b6a492ee2e0ea1",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/CLOCK.ORACLE.md": "7c321664e10687af7d68f4f7a2c4a7037f1c6a442c0415de30ccd100e5d726cd"
+  },
+  "changes": "Shared work write-site clock clarification; identity frontmatter only candidate\u2192shared head; nested venue adds /work to allowed roots. All old failures retained. Prompts unchanged."
+}

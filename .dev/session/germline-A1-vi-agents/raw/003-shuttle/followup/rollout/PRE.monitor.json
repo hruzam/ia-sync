@@ -1,0 +1,120 @@
+{
+  "utc": "2026-12-07T06:44:47.424943+00:00",
+  "hostname": "hruzam-mntr",
+  "logical": "monitor",
+  "node_matches": true,
+  "head": "fd0c91ece1d4d182266a843d2b696301eb1879ce",
+  "index_clean": true,
+  "protected": {
+    ".claude/settings.json": {
+      "sha256": "adeb36e043a5b8981655963267c5834bd0e1024565a339583f0ab589750e72aa",
+      "mode": "0o644"
+    },
+    ".codex/config.toml": {
+      "sha256": "77066a03beaf3dc90887022f0e9be267ac1f05b7bebc60aedc49d60ec7eb29e9",
+      "mode": "0o600"
+    }
+  },
+  "files": {
+    "germline/agents/flight/binding.codex.md": {
+      "expected": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5",
+      "source": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5",
+      "live": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5",
+      "mode": "0o644",
+      "symlink": false
+    },
+    "germline/agents/flight/identity.md": {
+      "expected": "cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237",
+      "source": "cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237",
+      "live": "cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237",
+      "mode": "0o644",
+      "symlink": false
+    },
+    "germline/agents/flight/binding.claude.md": {
+      "expected": "bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6",
+      "source": "bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6",
+      "live": "bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6",
+      "mode": "0o644",
+      "symlink": false
+    },
+    "germline/agents/flight/cards/plan.md": {
+      "expected": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715",
+      "source": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715",
+      "live": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715",
+      "mode": "0o644",
+      "symlink": false
+    },
+    "germline/agents/flight/cards/work.md": {
+      "expected": "8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567",
+      "source": "8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567",
+      "live": "8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567",
+      "mode": "0o644",
+      "symlink": false
+    },
+    "claude/agents/flight.md": {
+      "expected": "200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f",
+      "source": "200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f",
+      "live": "200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f",
+      "mode": "0o644",
+      "symlink": false
+    },
+    "claude/skills/medusa/SKILL.md": {
+      "expected": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6",
+      "source": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6",
+      "live": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6",
+      "mode": "0o644",
+      "symlink": false
+    },
+    "codex/skills/octopus/SKILL.md": {
+      "expected": "c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341",
+      "source": "c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341",
+      "live": "c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341",
+      "mode": "0o644",
+      "symlink": false
+    },
+    "codex/skills/medusa/SKILL.md": {
+      "expected": "251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835",
+      "source": "251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835",
+      "live": "251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835",
+      "mode": "0o644",
+      "symlink": false
+    },
+    "codex/AGENTS.md": {
+      "expected": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+      "source": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+      "live": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+      "mode": "0o644",
+      "symlink": false
+    },
+    "codex/skills/codex-harness/references/cross-runtime-roles.md": {
+      "expected": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43",
+      "source": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43",
+      "live": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43",
+      "mode": "0o644",
+      "symlink": false
+    },
+    "claude/skills/octopus/SKILL.md": {
+      "expected": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67",
+      "source": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67",
+      "live": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67",
+      "mode": "0o644",
+      "symlink": false
+    },
+    "claude/skills/track-run/SKILL.md": {
+      "expected": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358",
+      "source": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358",
+      "live": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358",
+      "mode": "0o644",
+      "symlink": false
+    },
+    "zsh/session/help/ovitmugen/HELP.md": {
+      "expected": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f",
+      "source": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f",
+      "live": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f",
+      "mode": "0o644",
+      "symlink": false
+    }
+  },
+  "germline_real_directory": true,
+  "old_runbook_active": false
+}

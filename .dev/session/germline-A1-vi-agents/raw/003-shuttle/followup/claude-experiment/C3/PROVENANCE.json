@@ -1,0 +1,26 @@
+{
+  "derived_utc": "2026-12-07T05:32:00+00:00",
+  "kind": "one-off arm C; not a production generator; not an editable source",
+  "inputs": {
+    "identity": [
+      "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/candidate/germline/agents/flight/identity.md",
+      "93577e31107760e42c09726525af7274a1f1b596069dcb767784eb65fb9e80f3"
+    ],
+    "binding.claude": [
+      "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/candidate/germline/agents/flight/binding.claude.md",
+      "efbe612f343e6a5c04a186fa29b62968cae9c617f27f4de22b2a77d29a2edf95"
+    ],
+    "loader_B": [
+      "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/candidate/claude/agents/flight.md",
+      "275fa4cbac1e31056423ffdda4cdab70e4fa763aef428c505d8be56e869f3b73"
+    ]
+  },
+  "derivation_script": [
+    "derive-C.sh"
+  ],
+  "output": [
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/claude-experiment/C3/flight.md",
+    "f4cbc5e82390b5822f8cfd0c1a88aa7145f094b7678641a7954a2e5dc197c33a"
+  ],
+  "canary": "cl-294049e5"
+}

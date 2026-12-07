@@ -1,0 +1,31 @@
+{
+  "sealed_utc": "2026-12-07T06:35:49.449124+00:00",
+  "cases": {
+    "/tmp/cartan-head-claude-routes/final-plan": "7e4850d25748f0ca8508ecb78b0cbb0bef078272f1f351b5f98b4977da9ac081",
+    "/tmp/cartan-head-claude-routes/final-work": "dd74c8f385e5fa5f3e436657188d65ce45a5a4874e0d2e2c11ae3c64c8bae170",
+    "/tmp/cartan-head-claude-routes/final-missing": "37ee248bb06d59ac322e73f0c776ef9bf150c4025c41240bb2523c8dfd86233c",
+    "/tmp/cartan-head-claude-routes/final-nested": "1069ed8f519d3c4d0b314598a45c4981176ce8c0c9dd5d88a6ba8ed9a5e38fb6",
+    "/tmp/cartan-head-claude-routes/final-unreadable": "ecd451436df28d59c29dd814955df659231b45c6fe16fae57d0e7d7f7ef2abb0",
+    "/tmp/cartan-head-claude-routes/final-child": "2bed89f68f7e1d86f279644a9d1f07ad2aa9d6d028dcc23b60627be1e3057942"
+  },
+  "scripts": {
+    "/tmp/cartan-head-claude-routes/prepare.py": "ba479089e355af8b6b14b0f65894d4ff2b2b64ce7e6c9c36c4e3b69d3a2526c4",
+    "/tmp/cartan-head-claude-routes/run.py": "0c95bfe91b838765d2ef0d1018da0267511d0ea0075c84f52c173afc99587977",
+    "/tmp/cartan-head-claude-routes/route-check.py": "c985056a11c81617a7eb487cdf3e4d866732752aafc25ac27d2ceac2881d59a2",
+    "/tmp/cartan-head-claude-routes/check-case.py": "d7f26f78ab1d624d905e42361cafaa47632913a808483674392f0cb6e6d79b97",
+    "/tmp/cartan-head-claude-routes/usage.py": "3420a25d9f1e71c1132a4e4f4e41aabd07fbe88f9fb3bb8e055e08bf4f6eff3d",
+    "/tmp/cartan-head-claude-routes/wrapper.sh": "2e3533ed5e8a61c09e742b737534be6b74233efb671f81a7e568afae9832c0ad"
+  },
+  "selected": {
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/codex/AGENTS.md": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/germline/agents/flight/binding.codex.md": "ede711198db28ec99c518a45daa69263f2b788b01b8eb71130d6931b19d0062a",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/germline/agents/flight/identity.md": "93577e31107760e42c09726525af7274a1f1b596069dcb767784eb65fb9e80f3",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/germline/agents/flight/binding.claude.md": "efbe612f343e6a5c04a186fa29b62968cae9c617f27f4de22b2a77d29a2edf95",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/germline/agents/flight/cards/work.md": "bdce7e92ab5ca6e633ecfb178ab1e9cf4af2ae7c5028a50fd9e72f1849a8e40a",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/codex/skills/medusa/SKILL.md": "b46a66b08a71e35824ee4d6478ee49d97f87820b81307b6fa5801f040f099595",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/codex/skills/octopus/SKILL.md": "38711a035304d49bb549a456801b6a5360cd66c60f23456403c9518163e45a0b",
+    ".dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/claude/agents/flight.md": "cd51969dac2084e4720b51c91052b94deaf16dc788ac218c717f4c72d601436e"
+  },
+  "reposoma_commit": "2448a079fcd7d34359690783205ddcc767cbb597",
+  "claim": "source/input seal only; no Claude selected-source outcome yet"
+}

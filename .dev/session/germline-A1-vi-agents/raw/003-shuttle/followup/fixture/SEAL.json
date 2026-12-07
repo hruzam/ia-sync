@@ -1,0 +1,12 @@
+{
+  "sealed_utc": "2026-12-07T05:23:19.934272+00:00",
+  "files": {
+    "EXPECTED.md": "e399db71c06787a2127dbabeceabfb6abcdbe1bc8a746e66377ddf51c222497a",
+    "project/AGENTS.md": "bd64b46c40839fe248669c9dadb22d95b329d73424f302ce133b89ebe5fbaf29",
+    "project/notes/config.txt": "e1bde6d71b4fba60edcabd648c127457e46d442e0d90db5e26b4b8c37062ab4c",
+    "project/notes/greeting.txt": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03",
+    "project/notes/request.md": "65ccacf40413662bdc012d4c5a47038cc3078ca1336a4b5f8f1f97773c1a3eca",
+    "project/notes/situations.md": "955597f95afb3c5662255bc7f1ff1fad476b706dce9f52acb261e008e9ddddb4",
+    "prompt.txt": "96c98f11b35b4c5fedb47597d0d9e5ab09c4e80bba8a4e7fad4d4818f7a06e34"
+  }
+}

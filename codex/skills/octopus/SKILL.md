@@ -11,5 +11,5 @@ Default Cartan head work resolves the shared identity and project context throug
 the global reader. Another selected main or bounded child preserves its own identity,
 permissions and explicit assignment. This card supplies no new pen or grant.
 
-Use the existing native tools and role definitions through binding.codex.md.
+Use current native tools and role definitions; the binding owns entry/loading.
 The shared card and the guides it names own the authority and exit boundary.

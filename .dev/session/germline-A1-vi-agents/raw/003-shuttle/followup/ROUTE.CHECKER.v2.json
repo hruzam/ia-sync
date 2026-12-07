@@ -1,0 +1,7 @@
+{
+  "recorded_utc": "2026-12-07T06:09:55.633580+00:00",
+  "v1": "0a445d343c2341b5ae42783085d2624b46fbfdc7bdc40d1f0edda660843a3385",
+  "v2": "73256c6412bd36556c79d55d7e4b769f4a37fa6e2a0dce0ece3a3d2584cb47dc",
+  "curvature": "v1 rejected an actual successful final STATUS write followed by a separate parser heredoc in the same shell command because both share an event ordinal. v2 accepts only inspected write-before-parse order, also observes apply_patch writes. No source/model/semantic expectation changed. Original failure retained privately.",
+  "controller_state_correction": "Work experiment start was sealed/logged but STATUS still said preparation during that short invocation. Corrected here from actual completed receipt; following launches set in_flight before execution."
+}

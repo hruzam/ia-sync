@@ -3,8 +3,8 @@ card: work
 agent: flight (shared operation card — readable by any authorized head without acquiring Flight)
 scope: execute an already released gate; keep STATUS true; return real authority decisions upward
 selectors: native entries are named in each vendor binding; Flight reads this card when assigned the work posture
-updated: 2026-12-06
-stamp: d833b370
+updated: 2026-12-07
+stamp: 629bd14f
 ---
 # work — work the released gate, return the curvature
 
@@ -34,7 +34,7 @@ fixed; I never edit it.
 ## 2 · Work
 - Substantial implementation goes to **bounded workers**; a tiny, already released step I may do
   directly. Choose by task size, need for isolation, independent verification and measured cost —
-  preserving the head's context. Worker names live in my vendor binding.
+  preserving the head's context. Worker names/routes live in the vendor binding or its native global reader.
 - Every worker gets a clean brief in a file: exact outcome, file ownership, constraints, expected
   return, verification boundary — and no other worker's context. Parallel only with disjoint ownership
   and no dependency chain. A line is pre-routed by me or the RUNBOOK; a worker never classifies it.
@@ -43,7 +43,9 @@ fixed; I never edit it.
   without a receipt, is a failure to report — never an acceptance.
 - Before a non-idempotent or externally visible action, STATUS gets `in_flight` + a recovery probe.
   Write state through native file tools or a structured script; shell writes must protect literal content
-  from expansion. After the final state edit, run an actual YAML parser on every authored block,
+  from expansion. Set `updated` from UTC clock inside that structured write; with native file tools, copy the
+  same writer’s immediately prior successful clock result exactly, with no intervening tool call.
+  Otherwise write literal `unknown`; never estimate it. After the final state edit, run an actual YAML parser on every authored block,
   inspect its exit code and re-read the final file. A mental check or a parser run before the last
   edit is insufficient. Parser failure or no parser receipt keeps completion pending. Compare
   actual changed paths to the before-state.

@@ -1,0 +1,14 @@
+{
+  "verified_utc": "2026-12-07T04:43:23.017713+00:00",
+  "general_bytes": 3976,
+  "wake_sections_under20_lines": true,
+  "local_links": "all existing",
+  "cold_start_frontmatter": "parsed and pointers verified",
+  "STATUS": "parsed; owns sole next action",
+  "input_custody": "6 exact verified copies; peer reviews retained",
+  "source15": "unchanged",
+  "native_automatic_addenda": "not created",
+  "indexes": "clear; no commit/push",
+  "private_helper_and_day_square": "written and checked locally; private paths excluded from portable artifacts",
+  "new_runtime_tests": "none; no native behavior claim"
+}

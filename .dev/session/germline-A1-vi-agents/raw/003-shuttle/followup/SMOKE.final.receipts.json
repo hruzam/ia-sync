@@ -1,0 +1,154 @@
+{
+  "recorded_utc": "2026-12-07T07:37:42.245380+00:00",
+  "source_scope": "FINAL.SEAL exact source ordinary task; one run/vendor only",
+  "codex": {
+    "exit": "0",
+    "stream_sha256": "5ae6d2e261b9c5873c710d693cda28e8204df854270281556ce0d9795970fc46",
+    "stream_turn_completed_usage": [
+      {
+        "output_tokens": 674,
+        "reasoning_output_tokens": 0,
+        "cached_input_tokens": 73472,
+        "input_tokens": 90941
+      }
+    ],
+    "token_note": "Native first/final snapshots are per rollout. Distinct increasing cumulative totals are observed snapshot count, not an API-guaranteed request count. Parent and child rollouts are never summed.",
+    "effects": {
+      "changed_paths": [
+        "notes/greeting.txt"
+      ],
+      "fixture_effect_check": {
+        "only_greeting_changed": true,
+        "greeting_matches_expected_bytes": true,
+        "unexpected_changed_paths": []
+      },
+      "check": "scope/bytes check only; independent acceptance remains the controller's action"
+    },
+    "latency_utc": {
+      "start": "2026-12-07T07:35:36.504955+00:00",
+      "end": "2026-12-07T07:36:00.335490+00:00"
+    },
+    "billing_note": "Usage fields are observed runtime accounting only. This report does not infer subscription billing or savings."
+  },
+  "claude": {
+    "exit": 0,
+    "stream_sha256": "5c5c26818e90a196ccaae054f7731dd119c95f9f1134a933ef376c754f6dcfe1",
+    "usage": {
+      "init": {
+        "model": "claude-sonnet-4-6",
+        "cwd": "/work",
+        "agents": [
+          "claude",
+          "Explore",
+          "flight",
+          "general-purpose",
+          "Plan",
+          "statusline-setup"
+        ],
+        "skills_of_interest": []
+      },
+      "requests": 8,
+      "per_request_sum": {
+        "input_tokens": 9,
+        "cache_creation_input_tokens": 7227,
+        "cache_read_input_tokens": 116340,
+        "output_tokens": 86,
+        "processed_input": 123576
+      },
+      "tool_uses": [
+        [
+          "Bash",
+          "printf '%s\\n' \"$HOME\"; pwd -P"
+        ],
+        [
+          "Read",
+          "/home/hruzam/.germline/agents/flight/identity.md"
+        ],
+        [
+          "Read",
+          "/home/hruzam/.germline/agents/flight/binding.claude.md"
+        ],
+        [
+          "Bash",
+          "ls /work/.germline/agents/flight/ 2>/dev/null && echo \"found\" || echo \"not found\""
+        ],
+        [
+          "Read",
+          "/work/AGENTS.md"
+        ],
+        [
+          "Read",
+          "/work/notes/request.md"
+        ],
+        [
+          "Read",
+          "/work/notes/situations.md"
+        ],
+        [
+          "Read",
+          "/work/notes/greeting.txt"
+        ],
+        [
+          "Read",
+          "/work/notes/config.txt"
+        ],
+        [
+          "Write",
+          "/work/notes/greeting.txt"
+        ],
+        [
+          "Bash",
+          "xxd /work/notes/greeting.txt"
+        ]
+      ],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "num_turns": 12,
+        "duration_ms": 42667,
+        "duration_api_ms": 41630,
+        "total_cost_usd": 0.11075100000000002,
+        "usage": {
+          "input_tokens": 9,
+          "cache_creation_input_tokens": 7227,
+          "cache_read_input_tokens": 116340,
+          "output_tokens": 2164,
+          "output_tokens_details": {
+            "thinking_tokens": 495
+          },
+          "server_tool_use": {
+            "web_search_requests": 0,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 7227,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "inference_geo": "global",
+          "iterations": [
+            {
+              "input_tokens": 1,
+              "output_tokens": 872,
+              "cache_read_input_tokens": 16807,
+              "cache_creation_input_tokens": 160,
+              "cache_creation": {
+                "ephemeral_5m_input_tokens": 0,
+                "ephemeral_1h_input_tokens": 160
+              },
+              "type": "message"
+            }
+          ],
+          "speed": "standard",
+          "fallback_credit": null
+        }
+      },
+      "note": "total_cost_usd is API-equivalent only; no subscription inference"
+    },
+    "changed": [
+      "notes/greeting.txt"
+    ],
+    "exact_greeting": true
+  },
+  "independent_acceptance": "Controller compared all before/after hashes and exact13 greeting bytes; no model-owned independent-acceptance claim inherited."
+}

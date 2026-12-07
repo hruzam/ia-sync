@@ -1,0 +1,66 @@
+{
+  "captured_utc": "2026-12-07T04:39:20.384141+00:00",
+  "host": "home / hruzam",
+  "local_head": "b08d9957879dfc84c3908c6c3e3ee440a211631a",
+  "published_rollout": "fd0c91ece1d4d182266a843d2b696301eb1879ce",
+  "inputs": [
+    {
+      "source": "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/PROPOSAL.flight-nablarva-binding.2026-12-07.md",
+      "custody": "/home/hruzam/.local/state/ia-sync/head-intake-20261207T043820Z/01.PROPOSAL.flight-nablarva-binding.2026-12-07.md",
+      "sha256": "d4526b2ef828beb5bb17f656fe84ca4d7197b9695cb3dc6113756c2436760edd",
+      "bytes": 4635
+    },
+    {
+      "source": "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/NOTE.flight-head-switch.2026-12-07.md",
+      "custody": "/home/hruzam/.local/state/ia-sync/head-intake-20261207T043820Z/02.NOTE.flight-head-switch.2026-12-07.md",
+      "sha256": "58c7ec3b57b5a444ff2d83adaa18db91a10df7201bcfdd477ef561976bb8d7f7",
+      "bytes": 1760
+    },
+    {
+      "source": "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/BRIEF.flight-way-of-thinking.2026-12-06.md",
+      "custody": "/home/hruzam/.local/state/ia-sync/head-intake-20261207T043820Z/03.BRIEF.flight-way-of-thinking.2026-12-06.md",
+      "sha256": "a4cc8288a292debbcaeb8db090140beb6d31328a659ee91f4077e259aa9f736d",
+      "bytes": 4968
+    },
+    {
+      "source": "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/BRIEF.germline-engineer-way-of-thinking.2026-12-06.md",
+      "custody": "/home/hruzam/.local/state/ia-sync/head-intake-20261207T043820Z/04.BRIEF.germline-engineer-way-of-thinking.2026-12-06.md",
+      "sha256": "371f89e7ba48feaed2b3254637b49cce549fe66a2e11c4eedee9e1f0d59494b7",
+      "bytes": 4397
+    },
+    {
+      "source": "/tmp/003-flight-nablarva-binding.codex-rag.20261207.md",
+      "custody": "/home/hruzam/.local/state/ia-sync/head-intake-20261207T043820Z/05.003-flight-nablarva-binding.codex-rag.20261207.md",
+      "sha256": "c6569aad3b022381699081443dd2de34a285403c04712703fc816cb00f5fe184",
+      "bytes": 2487
+    },
+    {
+      "source": "/tmp/003-flight-head-switch.codex-rag.20261207.md",
+      "custody": "/home/hruzam/.local/state/ia-sync/head-intake-20261207T043820Z/06.003-flight-head-switch.codex-rag.20261207.md",
+      "sha256": "4a588b5dcb3dd4254d05faf81cb3237f159a8fe1ba99f7874b3ca1039baad68a",
+      "bytes": 2144
+    }
+  ],
+  "file_measurements": {
+    "germline/agents/flight/identity.md": {
+      "bytes": 4866,
+      "sha256": "cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237"
+    },
+    "germline/agents/flight/binding.codex.md": {
+      "bytes": 4348,
+      "sha256": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5"
+    },
+    "germline/agents/flight/binding.claude.md": {
+      "bytes": 3371,
+      "sha256": "bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6"
+    },
+    "claude/agents/flight.md": {
+      "bytes": 3320,
+      "sha256": "200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f"
+    },
+    "codex/AGENTS.md": {
+      "bytes": 7491,
+      "sha256": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3"
+    }
+  }
+}

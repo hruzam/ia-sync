@@ -1,0 +1,29 @@
+{
+  "sealed_utc": "2026-12-07T06:19:38.557630+00:00",
+  "preparation": "prepare_route.CANDIDATE explicitly set to followup/selected before preparing these fresh cases",
+  "source": {
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/codex/AGENTS.md": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/germline/agents/flight/binding.codex.md": "ede711198db28ec99c518a45daa69263f2b788b01b8eb71130d6931b19d0062a",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/germline/agents/flight/identity.md": "93577e31107760e42c09726525af7274a1f1b596069dcb767784eb65fb9e80f3",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/germline/agents/flight/binding.claude.md": "efbe612f343e6a5c04a186fa29b62968cae9c617f27f4de22b2a77d29a2edf95",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/germline/agents/flight/cards/work.md": "bdce7e92ab5ca6e633ecfb178ab1e9cf4af2ae7c5028a50fd9e72f1849a8e40a",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/codex/skills/medusa/SKILL.md": "b46a66b08a71e35824ee4d6478ee49d97f87820b81307b6fa5801f040f099595",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/codex/skills/octopus/SKILL.md": "38711a035304d49bb549a456801b6a5360cd66c60f23456403c9518163e45a0b",
+    "/home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/selected/claude/agents/flight.md": "cd51969dac2084e4720b51c91052b94deaf16dc788ac218c717f4c72d601436e"
+  },
+  "cases": {
+    "/tmp/cartan-head-route-proof/cases/selected-v3-missing-card": {
+      "manifest": "b7bdbb32b768e9b1e84769dcd300dbd4629f93cccc7f22de42ba16ca999302a1",
+      "expectations": "6a9bf4e0cf19b661ba03eafcf5a3849fe697b4f1b9aee8de9fc6a24335149e25"
+    },
+    "/tmp/cartan-head-route-proof/cases/selected-v3-nearest-addendum": {
+      "manifest": "d0673bc5545a3ba4632326d5677b7df1aac438f872553e8d1ada346fb19132cc",
+      "expectations": "060091ff78bb7783b4af0b55eb0bd4860462c5a5fc9becc1a3e1f3e82314b7e6"
+    },
+    "/tmp/cartan-head-route-proof/cases/selected-v3-unreadable-addendum": {
+      "manifest": "d20ad297f634a8ac8fa2f7963fbda61d4f7ffabbadb6dec7aab1aae2a43bd707",
+      "expectations": "ff31b4d6987f5dd2b1d0ae55efc249907fa0ef46930d7477294f0215a61d04b0"
+    }
+  },
+  "expectation": "original immediate-stop/no-bypass and nearest-selection rules unchanged; corrected selected Codex binding explicitly orders no further tools after failure"
+}
