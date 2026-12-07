@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Post-deploy installed-native probes. Run locally on one host, never over SSH.
+# Post-deploy installed-native probes. Run on one receiving host; transport and ordering belong to the controller.
 set -euo pipefail
 
 usage() { printf '%s\n' "usage: $0 --state-dir ABS --claude-bin ABS --codex-bin ABS"; }
@@ -51,7 +51,7 @@ printf '%s\n' \
 
 # Normal user discovery remains active. Explicit settings only suppress sync/hooks for this probe.
 claude_common=(
-  --setting-sources user --mcp-config '{}' --strict-mcp-config
+  --setting-sources user --mcp-config '{"mcpServers":{}}' --strict-mcp-config
   --settings '{"mcpServers":{},"syncClaudeAiSkills":false,"syncClaudeAiPlugins":false,"disableAllHooks":true}'
   --no-chrome --no-session-persistence --permission-mode dontAsk
   --model claude-sonnet-4-6 --output-format stream-json --verbose -p

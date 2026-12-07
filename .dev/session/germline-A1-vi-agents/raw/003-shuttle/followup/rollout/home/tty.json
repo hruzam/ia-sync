@@ -1,0 +1,10 @@
+{
+  "host": "home",
+  "tty": true,
+  "declared_term": "xterm-256color",
+  "exit": 0,
+  "logical_host_observed": "home",
+  "rb_board": "alias _rb_board",
+  "raw_sha256": "f7849ca81d9d39925810107102d891092d0d73d7f7d1929a8055b024903315cb",
+  "raw_custody": "host-local qualification state; not portable shell startup content"
+}

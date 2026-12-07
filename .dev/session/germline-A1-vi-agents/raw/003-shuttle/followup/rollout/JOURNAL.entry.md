@@ -18,3 +18,9 @@ receipts are in .dev/session/germline-A1-vi-agents/raw/003-shuttle/followup/RESU
 Scoped germline/Codex deploy legs plus exact Claude wrapper copy, per-run backup and14hashes
 protect unrelated settings/config/auth/profile modes. Dirty home main and other owners'
 files are preserved; publication/deploy use a clean integration worktree.
+
+Source eaff10f is published and installed monitor→home→office. All42 target hashes,
+normal actual Octopus/Medusa dispatch, complete installed source reads and tty checks
+pass. Monitor profile mode tightened with backup; home model-only profile drift
+preserved through narrower copies. Final verified receipts and original probe/behavior
+limits are in the result. No auth/settings/foreign work was overwritten or transported.

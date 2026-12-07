@@ -31,6 +31,12 @@ Scoped germline/Codex deploy legs plus exact Claude wrapper copy, per-run backup
 protect unrelated settings/config/auth/profile modes. Dirty home main and other owners'
 files are preserved; publication/deploy use a clean integration worktree.
 
+Source eaff10f is published and installed monitor→home→office. All42 target hashes,
+normal actual Octopus/Medusa dispatch, complete installed source reads and tty checks
+pass. Monitor profile mode tightened with backup; home model-only profile drift
+preserved through narrower copies. Final verified receipts and original probe/behavior
+limits are in the result. No auth/settings/foreign work was overwritten or transported.
+
 ## HOME — 2026-12-06 · Cartan/Atlas · shared Flight and three-host Octopus rollout
 
 Majkee released one shared germline Flight head for Claude and Codex (Cartan as Codex

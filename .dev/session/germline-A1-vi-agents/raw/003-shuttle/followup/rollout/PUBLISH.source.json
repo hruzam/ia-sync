@@ -1,0 +1,11 @@
+{
+  "commit": "eaff10f8717a5003672e30ef71a85cf799733cea",
+  "base": "fd0c91ece1d4d182266a843d2b696301eb1879ce",
+  "tree": "b07c572626663c90d6b1e89a83d2236a97d3d26a",
+  "committed_paths": 162,
+  "runtime_paths": 7,
+  "remote_verified": true,
+  "publication_worktree": "/tmp/cartan-flight-integration.l4xhnl3_/work",
+  "dirty_home_main_preserved": true,
+  "raw_publication_receipt": "host-local /tmp/cartan-flight-publication.return.md; not bulk-published"
+}

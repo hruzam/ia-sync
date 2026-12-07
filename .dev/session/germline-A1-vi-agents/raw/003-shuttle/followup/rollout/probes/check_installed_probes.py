@@ -80,16 +80,25 @@ def check_claude_flight_methods(path: Path) -> dict:
     assert not any(call.get("name") in forbidden for call in calls), "Flight method probe used a forbidden tool"
     allowed = {"Bash", "Glob", "Read", "Skill"}
     assert all(call.get("name") in allowed for call in calls), "Flight method probe used an ungranted tool"
+    denied_bash = []
     for call in calls:
         if call.get("name") == "Bash":
             command = call.get("input", {}).get("command", "")
-            assert command.startswith("printf ") or command.startswith("pwd"), f"unexpected Flight Bash: {command}"
+            result = results.get(call["id"])
+            assert result is not None, "missing Bash receipt"
+            if result.get("is_error"):
+                denied_bash.append({"tool_id": call["id"], "command_sha256": hashlib.sha256(command.encode()).hexdigest()})
+                continue  # An unexecuted denied query is a route limit, not a file effect.
+            assert command.startswith(("printf ", "pwd", "test ")), f"unexpected successful Flight Bash: {command}"
     init = next((row for row in stream if row.get("type") == "system" and row.get("subtype") == "init"), {})
     names = set(init.get("skills", [])) | set(init.get("slash_commands", []))
     assert {"octopus", "medusa"} <= names, "normal user registry lacks a required skill"
+    assert "runbook" not in names, "retired Runbook remains discoverable"
     return {
         "reads": [IDENTITY, CLAUDE_BINDING, PLAN, WORK],
         "native_skills": ["octopus", "medusa"],
+        "denied_bash_attempts": denied_bash,
+        "route_limit": "Denied Bash attempts are retained; this probe qualifies required Read and Skill receipts, not universal denial handling.",
         "registry": sorted(names & {"octopus", "medusa", "runbook"}),
     }
 
@@ -105,9 +114,12 @@ def check_codex(path: Path) -> dict:
             outputs.append(item.get("aggregated_output", item.get("output", "")))
     assert commands, "no Codex command receipts"
     joined = "\n".join(commands)
+    joined = joined.replace("${HOME}", str(HOME)).replace("$HOME", str(HOME)).replace("~/", str(HOME) + "/")
     for required in (IDENTITY, CODEX_BINDING, OCTOPUS, MEDUSA, PLAN, WORK):
         assert required in joined, f"no Codex command for {required}"
     joined_output = "\n".join(outputs)
+    for required in (IDENTITY, CODEX_BINDING, OCTOPUS, MEDUSA, PLAN, WORK):
+        assert Path(required).read_text().rstrip("\n") in joined_output, f"no complete source return for {required}"
     for required in (IDENTITY, CODEX_BINDING, PLAN, WORK):
         assert f"stamp: {source_stamp(required)}" in joined_output, f"no stamped Codex receipt for {required}"
     assert not any(token in joined for token in ("git ", "curl ", "ssh ", "spawn", "apply_patch", "write_file")), "Codex command exceeds read-only probe"

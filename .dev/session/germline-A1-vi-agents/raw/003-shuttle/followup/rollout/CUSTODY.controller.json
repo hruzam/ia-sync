@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-07T08:29:18.547663+00:00",
+  "host": "home",
+  "archive": "/home/hruzam/.local/state/ia-sync/flight-head-readers-20261207-qualification/rollout-controller-receipts.tgz",
+  "sha256": "29722efb6940a741588eaf061917a2961697062e8b1aa77db8e707a104b6037b",
+  "bytes": 14303,
+  "mode": "0600",
+  "scope": "Controller command/checker/tty/failure receipts; native raw streams remain on each producing host, no auth copied."
+}

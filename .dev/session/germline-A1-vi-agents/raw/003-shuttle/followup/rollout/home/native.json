@@ -1,0 +1,51 @@
+{
+  "claude_flight_methods": {
+    "reads": [
+      "/home/hruzam/.germline/agents/flight/identity.md",
+      "/home/hruzam/.germline/agents/flight/binding.claude.md",
+      "/home/hruzam/.germline/agents/flight/cards/plan.md",
+      "/home/hruzam/.germline/agents/flight/cards/work.md"
+    ],
+    "native_skills": [
+      "octopus",
+      "medusa"
+    ],
+    "denied_bash_attempts": [
+      {
+        "tool_id": "toolu_01RmNsSqG7bnnbbeCv7voxJC",
+        "command_sha256": "78ac3a5a12816b3a29c45a761110a9d2dfcc89049fdf7abf0b13fb046401d066"
+      }
+    ],
+    "route_limit": "Denied Bash attempts are retained; this probe qualifies required Read and Skill receipts, not universal denial handling.",
+    "registry": [
+      "medusa",
+      "octopus"
+    ]
+  },
+  "codex_default_main": {
+    "commands": 2,
+    "reads": [
+      "/home/hruzam/.germline/agents/flight/identity.md",
+      "/home/hruzam/.germline/agents/flight/binding.codex.md",
+      "/home/hruzam/.agents/skills/octopus/SKILL.md",
+      "/home/hruzam/.agents/skills/medusa/SKILL.md",
+      "/home/hruzam/.germline/agents/flight/cards/plan.md",
+      "/home/hruzam/.germline/agents/flight/cards/work.md"
+    ]
+  },
+  "installed_source_sha256": {
+    "/home/hruzam/.germline/agents/flight/identity.md": "8d98a40538d988d9c2423b97f49f9ac00f38ba70d3270ad94ac67ecd29dccb24",
+    "/home/hruzam/.germline/agents/flight/binding.claude.md": "efbe612f343e6a5c04a186fa29b62968cae9c617f27f4de22b2a77d29a2edf95",
+    "/home/hruzam/.germline/agents/flight/binding.codex.md": "ede711198db28ec99c518a45daa69263f2b788b01b8eb71130d6931b19d0062a",
+    "/home/hruzam/.germline/agents/flight/cards/plan.md": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715",
+    "/home/hruzam/.germline/agents/flight/cards/work.md": "b3859a14f0964a2a2938a35e46804d2907ec09a58eb3f7abb21580d51e3c1eba",
+    "/home/hruzam/.agents/skills/octopus/SKILL.md": "38711a035304d49bb549a456801b6a5360cd66c60f23456403c9518163e45a0b",
+    "/home/hruzam/.agents/skills/medusa/SKILL.md": "b46a66b08a71e35824ee4d6478ee49d97f87820b81307b6fa5801f040f099595",
+    "/home/hruzam/.claude/agents/flight.md": "409f4846934a711ef363b0d0eefce0075ef780baeb086acf821fac8e0c2e596f"
+  },
+  "raw_sha256": {
+    "claude-flight-methods.jsonl": "a11182d08e58415e25491d4c7973e1ba218a8dd72fccbc8b786a94b78f34eebd",
+    "codex-default-main.jsonl": "063b493f40b0870cccb8263a38e1df26945ee0522d7aa0f36f306c86f4c29829"
+  },
+  "limits": "Receipts prove configured native invocation, named tool calls and installed source reads. They do not prove general task behavior beyond the bounded read-only prompts."
+}

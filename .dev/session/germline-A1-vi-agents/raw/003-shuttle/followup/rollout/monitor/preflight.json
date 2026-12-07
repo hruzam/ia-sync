@@ -1,0 +1,240 @@
+{
+  "base_commit": "fd0c91ece1d4d182266a843d2b696301eb1879ce",
+  "before": {
+    "old_runbook_absent": true,
+    "preexisting_backups": {
+      ".codex/AGENTS.md.bak-2026-12-07": {
+        "state": "ABSENT"
+      },
+      ".codex/houston.config.toml.bak-2026-12-07": {
+        "state": "ABSENT"
+      },
+      ".codex/oraculum.config.toml.bak-2026-12-07": {
+        "state": "ABSENT"
+      }
+    },
+    "profiles": {
+      "codex/profiles/houston.config.toml": {
+        "live": {
+          "mode": "0o644",
+          "sha256": "15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49"
+        },
+        "source": "15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49",
+        "target": ".codex/houston.config.toml"
+      },
+      "codex/profiles/oraculum.config.toml": {
+        "live": {
+          "mode": "0o600",
+          "sha256": "ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d"
+        },
+        "source": "ee984879a81316433e2d98ab5379c1c293197cad44fe13eeb1e48d6e7811696d",
+        "target": ".codex/oraculum.config.toml"
+      }
+    },
+    "protected": {
+      ".claude/settings.json": {
+        "mode": "0o644",
+        "sha256": "adeb36e043a5b8981655963267c5834bd0e1024565a339583f0ab589750e72aa"
+      },
+      ".codex/config.toml": {
+        "mode": "0o600",
+        "sha256": "77066a03beaf3dc90887022f0e9be267ac1f05b7bebc60aedc49d60ec7eb29e9"
+      }
+    },
+    "targets": {
+      "claude/agents/flight.md": {
+        "base": "200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f",
+        "current": "409f4846934a711ef363b0d0eefce0075ef780baeb086acf821fac8e0c2e596f",
+        "live": {
+          "mode": "0o644",
+          "sha256": "200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f"
+        },
+        "target": ".claude/agents/flight.md"
+      },
+      "claude/skills/medusa/SKILL.md": {
+        "base": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6",
+        "current": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6",
+        "live": {
+          "mode": "0o644",
+          "sha256": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6"
+        },
+        "target": ".claude/skills/medusa/SKILL.md"
+      },
+      "claude/skills/octopus/SKILL.md": {
+        "base": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67",
+        "current": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67",
+        "live": {
+          "mode": "0o644",
+          "sha256": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67"
+        },
+        "target": ".claude/skills/octopus/SKILL.md"
+      },
+      "claude/skills/track-run/SKILL.md": {
+        "base": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358",
+        "current": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358",
+        "live": {
+          "mode": "0o644",
+          "sha256": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358"
+        },
+        "target": ".claude/skills/track-run/SKILL.md"
+      },
+      "codex/AGENTS.md": {
+        "base": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+        "current": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+        "live": {
+          "mode": "0o644",
+          "sha256": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3"
+        },
+        "target": ".codex/AGENTS.md"
+      },
+      "codex/skills/codex-harness/references/cross-runtime-roles.md": {
+        "base": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43",
+        "current": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43",
+        "live": {
+          "mode": "0o644",
+          "sha256": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43"
+        },
+        "target": ".agents/skills/codex-harness/references/cross-runtime-roles.md"
+      },
+      "codex/skills/medusa/SKILL.md": {
+        "base": "251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835",
+        "current": "b46a66b08a71e35824ee4d6478ee49d97f87820b81307b6fa5801f040f099595",
+        "live": {
+          "mode": "0o644",
+          "sha256": "251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835"
+        },
+        "target": ".agents/skills/medusa/SKILL.md"
+      },
+      "codex/skills/octopus/SKILL.md": {
+        "base": "c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341",
+        "current": "38711a035304d49bb549a456801b6a5360cd66c60f23456403c9518163e45a0b",
+        "live": {
+          "mode": "0o644",
+          "sha256": "c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341"
+        },
+        "target": ".agents/skills/octopus/SKILL.md"
+      },
+      "germline/agents/flight/binding.claude.md": {
+        "base": "bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6",
+        "current": "efbe612f343e6a5c04a186fa29b62968cae9c617f27f4de22b2a77d29a2edf95",
+        "live": {
+          "mode": "0o644",
+          "sha256": "bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6"
+        },
+        "target": ".germline/agents/flight/binding.claude.md"
+      },
+      "germline/agents/flight/binding.codex.md": {
+        "base": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5",
+        "current": "ede711198db28ec99c518a45daa69263f2b788b01b8eb71130d6931b19d0062a",
+        "live": {
+          "mode": "0o644",
+          "sha256": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5"
+        },
+        "target": ".germline/agents/flight/binding.codex.md"
+      },
+      "germline/agents/flight/cards/plan.md": {
+        "base": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715",
+        "current": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715",
+        "live": {
+          "mode": "0o644",
+          "sha256": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715"
+        },
+        "target": ".germline/agents/flight/cards/plan.md"
+      },
+      "germline/agents/flight/cards/work.md": {
+        "base": "8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567",
+        "current": "b3859a14f0964a2a2938a35e46804d2907ec09a58eb3f7abb21580d51e3c1eba",
+        "live": {
+          "mode": "0o644",
+          "sha256": "8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567"
+        },
+        "target": ".germline/agents/flight/cards/work.md"
+      },
+      "germline/agents/flight/identity.md": {
+        "base": "cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237",
+        "current": "8d98a40538d988d9c2423b97f49f9ac00f38ba70d3270ad94ac67ecd29dccb24",
+        "live": {
+          "mode": "0o644",
+          "sha256": "cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237"
+        },
+        "target": ".germline/agents/flight/identity.md"
+      },
+      "zsh/session/help/ovitmugen/HELP.md": {
+        "base": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f",
+        "current": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f",
+        "live": {
+          "mode": "0o644",
+          "sha256": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f"
+        },
+        "target": ".config/zsh/session/help/ovitmugen/HELP.md"
+      }
+    }
+  },
+  "dry_runs": {
+    "codex": {
+      "accounted_mtime_rows": [
+        {
+          "kind": "directory-mtime",
+          "row": ".d..t...... medusa/"
+        },
+        {
+          "kind": "directory-mtime",
+          "row": ".d..t...... octopus/"
+        }
+      ],
+      "command": [
+        "bash",
+        "deploy.sh",
+        "--codex-only",
+        "--dry-run"
+      ],
+      "exit": 0,
+      "sha256": "90eeededbd47f57447c6657eed3c6e03624239e9522a4ef1dda2c9cc105f8d17"
+    },
+    "germline": {
+      "accounted_mtime_rows": [
+        {
+          "kind": "directory-mtime",
+          "row": ".d..t...... agents/flight/"
+        },
+        {
+          "kind": "directory-mtime",
+          "row": ".d..t...... agents/flight/cards/"
+        }
+      ],
+      "command": [
+        "bash",
+        "deploy.sh",
+        "--germline-only",
+        "--dry-run"
+      ],
+      "exit": 0,
+      "sha256": "4b172c3391563f955a51fda5151c3195f3eba6e76f66bca06de412bc04216eb5"
+    }
+  },
+  "identity": {
+    "hostname": "hruzam-mntr",
+    "logical": "monitor",
+    "tailscale_id": "n7msXDoqQ621CNTRL"
+  },
+  "source_commit": "eaff10f8717a5003672e30ef71a85cf799733cea",
+  "source_dir": "/home/hruzam/ia-sync",
+  "source_hashes": {
+    "claude/agents/flight.md": "409f4846934a711ef363b0d0eefce0075ef780baeb086acf821fac8e0c2e596f",
+    "claude/skills/medusa/SKILL.md": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6",
+    "claude/skills/octopus/SKILL.md": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67",
+    "claude/skills/track-run/SKILL.md": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358",
+    "codex/AGENTS.md": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3",
+    "codex/skills/codex-harness/references/cross-runtime-roles.md": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43",
+    "codex/skills/medusa/SKILL.md": "b46a66b08a71e35824ee4d6478ee49d97f87820b81307b6fa5801f040f099595",
+    "codex/skills/octopus/SKILL.md": "38711a035304d49bb549a456801b6a5360cd66c60f23456403c9518163e45a0b",
+    "germline/agents/flight/binding.claude.md": "efbe612f343e6a5c04a186fa29b62968cae9c617f27f4de22b2a77d29a2edf95",
+    "germline/agents/flight/binding.codex.md": "ede711198db28ec99c518a45daa69263f2b788b01b8eb71130d6931b19d0062a",
+    "germline/agents/flight/cards/plan.md": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715",
+    "germline/agents/flight/cards/work.md": "b3859a14f0964a2a2938a35e46804d2907ec09a58eb3f7abb21580d51e3c1eba",
+    "germline/agents/flight/identity.md": "8d98a40538d988d9c2423b97f49f9ac00f38ba70d3270ad94ac67ecd29dccb24",
+    "zsh/session/help/ovitmugen/HELP.md": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f"
+  },
+  "stage": "preflight",
+  "utc": "2026-12-07T08:04:58.913349+00:00"
+}

@@ -1,0 +1,140 @@
+{
+  "backup": {
+    "entries": [
+      {
+        "path": ".germline",
+        "state": "BACKED_UP"
+      },
+      {
+        "path": ".codex/agents",
+        "state": "BACKED_UP"
+      },
+      {
+        "path": ".agents/skills",
+        "state": "BACKED_UP"
+      },
+      {
+        "path": ".codex/AGENTS.md",
+        "state": "BACKED_UP"
+      },
+      {
+        "path": ".codex/houston.config.toml",
+        "state": "BACKED_UP"
+      },
+      {
+        "path": ".codex/oraculum.config.toml",
+        "state": "BACKED_UP"
+      },
+      {
+        "path": ".claude/agents/flight.md",
+        "state": "BACKED_UP"
+      },
+      {
+        "path": ".local/state/ia-sync/germline.deployed",
+        "state": "BACKED_UP"
+      },
+      {
+        "path": ".codex/AGENTS.md.bak-2026-12-07",
+        "state": "ABSENT"
+      },
+      {
+        "path": ".codex/houston.config.toml.bak-2026-12-07",
+        "state": "ABSENT"
+      },
+      {
+        "path": ".codex/oraculum.config.toml.bak-2026-12-07",
+        "state": "ABSENT"
+      }
+    ],
+    "mode": "0o600",
+    "sha256": "1c7df9c5f9f84566b048643a59ed74abfcca05baedfe798eeabebc0ef21c692e",
+    "tar": "/home/hruzam/.local/state/ia-sync/flight-head-readers-home-20261207T081137Z/flight-before-20261207T081641Z.tar"
+  },
+  "identity": {
+    "hostname": "hruzam",
+    "logical": "home",
+    "tailscale_id": "noiwh7hy4211CNTRL"
+  },
+  "profiles_preserved": {
+    "codex/profiles/houston.config.toml": {
+      "mode": "0o644",
+      "sha256": "15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49"
+    },
+    "codex/profiles/oraculum.config.toml": {
+      "mode": "0o600",
+      "sha256": "42aab36858b846b97d84e4554ce6ee7c69d24f772841f96ec09efe60875830ea"
+    }
+  },
+  "protected_preserved": {
+    ".claude/settings.json": {
+      "mode": "0o644",
+      "sha256": "1348642f98e2889c4b477c54d325ef2e491cbb4d3ab725b5f0e0ce092f9f0d4a"
+    },
+    ".codex/config.toml": {
+      "mode": "0o600",
+      "sha256": "9c2bc9faa51a5f1647b41c8f5ca329f1c54498afa8046de11c01b9c4a91391b1"
+    }
+  },
+  "reason": "Preserve the live home-only Oraculum model gpt-6.1-sol; no profile or Codex-wide copy.",
+  "source_commit": "eaff10f8717a5003672e30ef71a85cf799733cea",
+  "stage": "verified",
+  "targets": {
+    "claude/agents/flight.md": {
+      "mode": "0o644",
+      "sha256": "409f4846934a711ef363b0d0eefce0075ef780baeb086acf821fac8e0c2e596f"
+    },
+    "claude/skills/medusa/SKILL.md": {
+      "mode": "0o644",
+      "sha256": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6"
+    },
+    "claude/skills/octopus/SKILL.md": {
+      "mode": "0o644",
+      "sha256": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67"
+    },
+    "claude/skills/track-run/SKILL.md": {
+      "mode": "0o644",
+      "sha256": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358"
+    },
+    "codex/AGENTS.md": {
+      "mode": "0o644",
+      "sha256": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3"
+    },
+    "codex/skills/codex-harness/references/cross-runtime-roles.md": {
+      "mode": "0o644",
+      "sha256": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43"
+    },
+    "codex/skills/medusa/SKILL.md": {
+      "mode": "0o644",
+      "sha256": "b46a66b08a71e35824ee4d6478ee49d97f87820b81307b6fa5801f040f099595"
+    },
+    "codex/skills/octopus/SKILL.md": {
+      "mode": "0o644",
+      "sha256": "38711a035304d49bb549a456801b6a5360cd66c60f23456403c9518163e45a0b"
+    },
+    "germline/agents/flight/binding.claude.md": {
+      "mode": "0o644",
+      "sha256": "efbe612f343e6a5c04a186fa29b62968cae9c617f27f4de22b2a77d29a2edf95"
+    },
+    "germline/agents/flight/binding.codex.md": {
+      "mode": "0o644",
+      "sha256": "ede711198db28ec99c518a45daa69263f2b788b01b8eb71130d6931b19d0062a"
+    },
+    "germline/agents/flight/cards/plan.md": {
+      "mode": "0o644",
+      "sha256": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715"
+    },
+    "germline/agents/flight/cards/work.md": {
+      "mode": "0o644",
+      "sha256": "b3859a14f0964a2a2938a35e46804d2907ec09a58eb3f7abb21580d51e3c1eba"
+    },
+    "germline/agents/flight/identity.md": {
+      "mode": "0o644",
+      "sha256": "8d98a40538d988d9c2423b97f49f9ac00f38ba70d3270ad94ac67ecd29dccb24"
+    },
+    "zsh/session/help/ovitmugen/HELP.md": {
+      "mode": "0o644",
+      "sha256": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f"
+    }
+  },
+  "utc": "2026-12-07T08:16:41.953385+00:00"
+}

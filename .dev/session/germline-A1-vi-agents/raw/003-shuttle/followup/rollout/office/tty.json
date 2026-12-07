@@ -1,0 +1,10 @@
+{
+  "host": "office",
+  "tty": true,
+  "declared_term": "xterm-256color",
+  "exit": 0,
+  "logical_host_observed": "office",
+  "rb_board": "alias _rb_board",
+  "raw_sha256": "661a908964e0730a92c10c139b77898f09c478beec7adc981e026899230a834a",
+  "raw_custody": "host-local qualification state; not portable shell startup content"
+}

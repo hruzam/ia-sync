@@ -1,6 +1,6 @@
 # 003 · general Flight head and short readers
 
-**Independent material qualification PASS; publication and host rollout pending.** The Dec6 rollout remains the installed baseline. A1 STATUS owns the next action.
+**Finished: published source `eaff10f` is installed and verified on monitor, home and office.** A1 STATUS owns the next action.
 
 ## Selected form
 
@@ -31,7 +31,7 @@ Final source seal: [FINAL.SEAL.json](FINAL.SEAL.json), all15 source hashes [SOUR
 - Claude closest addendum read succeeded after the venue allowed the project parent. Native Flight child loaded its own identity/binding/plan card, reported child and made no effects/delegation. Missing required card and present denied addendum stopped without later operation. The unreadable generic checker compared mode000 prepared-work sentinel with a readable original copy; its failed result is retained separately from the actual sealed-state/receipt review.
 - Entry echo/label decorations still fail exact-format proof checks in several Claude runs; stamps/source contents and actual native entry are inspected independently. This is a declared display-contract limitation, accepted for the bounded source/authority release; no full-format reliability claim. It is not silently normalized into PASS.
 
-Independent final gate, ordinary smoke metrics and host receipts follow when observed.
+Independent material review is in [REVIEW.final-gate.md](REVIEW.final-gate.md); final smoke and installed-host receipts are recorded below.
 
 ## Deployment boundary
 
@@ -48,3 +48,23 @@ Both final ordinary tasks changed exactly the greeting to13 expected bytes; no t
 [Private custody receipt](CUSTODY.final.json) points to host-local retained raw evidence; credentials/mode000 files were excluded without bypass. Public records carry source/stream hashes.
 
 Observed process limit: final Codex work left intermediate STATUS `in_flight: none` while creating its brief and the independent receipt, then wrote the final accepted state. That witness passes clock/final-effects/acceptance/parser checks, but does **not** establish compliance with the work card’s intermediate in-flight obligation. This miss is retained; no full workflow-compliance claim. The actual A1 publication and rollout head records in-flight/recovery before its external actions and verifies those separately.
+
+## Completed three-host rollout
+
+Source commit: `eaff10f8717a5003672e30ef71a85cf799733cea`. Order monitor → home → office; each host passed before the next deployment. Final receipt publication is separate and changes no operative runtime source.
+
+| Host | Installed targets | Native installed checks | Tty | Protected state |
+|---|---:|---|---|---|
+| monitor |14/14 | Claude Flight + actual Octopus/Medusa Skill calls; complete Codex source/skill/card returns | PASS | exact config/profile preservation after documented mode repair |
+| home |14/14 | same bounded checks | PASS | live Oraculum model `gpt-6.1-sol` preserved byte+mode exactly |
+| office |14/14 | same bounded checks | PASS | exact config/profile preservation |
+
+All three normal registries contain Octopus/Medusa and omit Runbook. Each complete required Claude Read was checked against actual returned body, not quoted stamps; Codex returned full identity, binding, both skills and both cards. Raw trace hashes and verified per-run backup hashes are in [monitor](rollout/monitor/final.verify.json), [home](rollout/home/final.verify.json) and [office](rollout/office/final.verify.json). Models/versions remain host-specific; no blanket route or performance equivalence follows.
+
+Monitor’s initial preflight found its exact-source Oraculum profile at0644. The before-mode/content was backed up, then tightened to0600; no content change. Home’s broad preflight found a model-only live difference outside scope. The Codex-wide leg was declined; independently reviewed germline-only plus exact two Codex skill/Claude wrapper copies preserved both profiles and configs. Office used the standard scoped legs. All final checks were repeated after fresh native sessions.
+
+Probe limits remain explicit: the first monitor call failed before any model on an invalid empty MCP envelope; corrected to `{"mcpServers":{}}`. The original checker misclassified a denied/unexecuted Bash lookup and literal `$HOME` paths; repaired checker retains the denied query, normalizes only known home spellings, and requires complete source returns. Each host’s Bash lookup denial is a probe route limit, not a claimed universal denial-handling pass. Full required sources and actual Skill dispatch nevertheless have independent successful Read/Skill receipts. Original failures stay retained; no model was rerun for checker-only repairs.
+
+Backups and raw traces remain on their producing host. No auth, settings, histories or caches entered the portable payload. Existing running seats retain their loaded rules and must reread the operative files when using the revised head role. The general [manual head door](../../../../../../.germline/head.md) is now a thin pointer to common source; Nablarva’s local map remains manual and its absent automatic nablarva.md remains valid.
+
+The home main checkout remains at b08d995 with prior foreign dirty history preserved. Source publication and home deployment used the clean worktree; no reset, stash, rebase or foreign-journal absorption. This released follow-up is complete; A1 STATUS retains line routing and Majkee’s gavel.

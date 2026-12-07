@@ -1,0 +1,311 @@
+{
+  "before": {
+    "identity": {
+      "hostname": "hruzam",
+      "logical": "home",
+      "tailscale_id": "noiwh7hy4211CNTRL"
+    },
+    "profiles": {
+      "codex/profiles/houston.config.toml": {
+        "mode": "0o644",
+        "sha256": "15f8bbee15213031f75d71a1937e9dcba80022fa0ce59d371ebc81ebb77feb49"
+      },
+      "codex/profiles/oraculum.config.toml": {
+        "mode": "0o600",
+        "sha256": "42aab36858b846b97d84e4554ce6ee7c69d24f772841f96ec09efe60875830ea"
+      }
+    },
+    "protected": {
+      ".claude/settings.json": {
+        "mode": "0o644",
+        "sha256": "1348642f98e2889c4b477c54d325ef2e491cbb4d3ab725b5f0e0ce092f9f0d4a"
+      },
+      ".codex/config.toml": {
+        "mode": "0o600",
+        "sha256": "9c2bc9faa51a5f1647b41c8f5ca329f1c54498afa8046de11c01b9c4a91391b1"
+      }
+    },
+    "targets": {
+      "claude/agents/flight.md": {
+        "mode": "0o644",
+        "sha256": "200ddaa5e7024339b63ad6ad3aafe47a89899afb9d3e7b2b5281c529e5be7e9f"
+      },
+      "claude/skills/medusa/SKILL.md": {
+        "mode": "0o644",
+        "sha256": "f629ba79022f3b677f104937f9f9345eca813eb509ac6764ff58549f482377e6"
+      },
+      "claude/skills/octopus/SKILL.md": {
+        "mode": "0o644",
+        "sha256": "7b8af61a25307494dc28a9a4d8f95417e19c3df70ec747ab86d0892a4c9d1a67"
+      },
+      "claude/skills/track-run/SKILL.md": {
+        "mode": "0o644",
+        "sha256": "b8554d22a75d6779efe97f982dec172cfec08da04f1c4075ca7433eb914ec358"
+      },
+      "codex/AGENTS.md": {
+        "mode": "0o644",
+        "sha256": "46e8808c2fd03b149247139175f819e34546510a7a3c4a6c7937649e5baafdf3"
+      },
+      "codex/skills/codex-harness/references/cross-runtime-roles.md": {
+        "mode": "0o644",
+        "sha256": "1f304773654a41e93743f38e3dddb71269a1a5d58d158a3140a25917fd83ef43"
+      },
+      "codex/skills/medusa/SKILL.md": {
+        "mode": "0o644",
+        "sha256": "251e3611611615bc516a64924c65c4b7799b9f7d1f4fc11a47a67270e1a7b835"
+      },
+      "codex/skills/octopus/SKILL.md": {
+        "mode": "0o644",
+        "sha256": "c096fe530de1d3e78ac1decede1269377a2a36dc14eb3c69268cec7e0b358341"
+      },
+      "germline/agents/flight/binding.claude.md": {
+        "mode": "0o644",
+        "sha256": "bd7addd21bc4863f02a570d5431b268f9b4f7e73e6f2f47c39841bde12a6bed6"
+      },
+      "germline/agents/flight/binding.codex.md": {
+        "mode": "0o644",
+        "sha256": "83233869b5167cd92fe478c1101b92e764e2d8846295359624e347540ec3e7c5"
+      },
+      "germline/agents/flight/cards/plan.md": {
+        "mode": "0o644",
+        "sha256": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715"
+      },
+      "germline/agents/flight/cards/work.md": {
+        "mode": "0o644",
+        "sha256": "8f244bf3e1480c7deadfcf0b8d45ee5ad56cab557ebd2d79351bf655379e7567"
+      },
+      "germline/agents/flight/identity.md": {
+        "mode": "0o644",
+        "sha256": "cdce2a2abddd6637213e9ff1cfa944f4e76a58def5dd7eb59aee39e3935ff237"
+      },
+      "zsh/session/help/ovitmugen/HELP.md": {
+        "mode": "0o644",
+        "sha256": "b0b382e3c53705ab91d39a844524df60364e341f98675411b1a688ed0f55744f"
+      }
+    }
+  },
+  "dry_sha256": "442e9e0a9873ea50e47a09014b94f9b4a983b2392d00696f0789754dc764bbe8",
+  "manual": [
+    "codex/skills/octopus/SKILL.md",
+    "codex/skills/medusa/SKILL.md",
+    "claude/agents/flight.md"
+  ],
+  "metadata_rows": [
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... ./"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... CHATBOT.md",
+      "sha256": "388467d66aeebee34c0b5adcc3e543e9dc714aea228cef6e3caaeba045dee76f"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... README.md",
+      "sha256": "05ab981f5e4a7f6cdee676158bd0794e9c85289b3302f19243e33be0b334155c"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... agents/"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... agents/flight/"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... agents/flight/cards/"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... agents/flight/cards/plan.md",
+      "sha256": "5334eb10310dbaf7217423cea57eefaf620e89554c8e93144f3798937d308715"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... agents/houston/"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... agents/houston/binding.claude.md",
+      "sha256": "2e8bc57ca97d5d8dd7b1b2f147ee78c147a23503ae8e5dc9915ac3b4124568e0"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... agents/houston/binding.codex.md",
+      "sha256": "f171589645e42d93fac515e70240296f54d7d9fe6c4a390e273489ebd1491915"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... agents/houston/identity.md",
+      "sha256": "d7c8837a0a6fdbece78f0500107deb684b36ec0135bd7a0e6462158ef7be94e6"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... agents/houston/cards/"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... agents/houston/cards/audit.md",
+      "sha256": "6f8c092909e471bb2a95e37f3b698fa03aae2b07b083a2286b0fc3810cba2c1f"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... agents/houston/cards/consult.md",
+      "sha256": "9b0aa73106497ccda4b92605bea4972e6df2ebed75765d3b9bdf14ac82dd117c"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... agents/houston/cards/sitting.md",
+      "sha256": "34fe2073bb8022e0750d4f41c4e8abbe7bb954dd4ae400d1664e1749569978b3"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... agents/oraculum/"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... agents/oraculum/binding.claude.md",
+      "sha256": "2b99c5845b6b87998f157dc39d54e4f6012ad7a66960e24464465f65d45bbf25"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... agents/oraculum/binding.codex.md",
+      "sha256": "0d7414e522624240e5d701b5cfe84a4607bc82f5427155310f91f6a67dec8c17"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... agents/oraculum/identity.md",
+      "sha256": "05c9a4bae5f6c071b0f71c1d331f4f64e3844ff8376ab02d911ee5f0c47242ca"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... programs/"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... programs/pane-look/"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... programs/pane-look/checklist.md",
+      "sha256": "c9c86cdbc25924527ab3cdd0b2cb0672c487b7cfb7cb795f61971f3ad56ba13a"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... programs/pane-look/controller.md",
+      "sha256": "88b4eecf02e803f0df1b4bc1ca39015a71f36dfaa79712d6a6795a9e9c969be6"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... programs/pane-look/scripts/"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o755",
+      "row": ">f..t...... programs/pane-look/scripts/look.sh",
+      "sha256": "16853fa6d388c4f675b6885d590e1d85c4fe591d0620f3e0bafc3e03a3ced69c"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... programs/pane-look/tests/"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... programs/pane-look/tests/test_look.py",
+      "sha256": "0f9f6d7d4cd110a5aa4b151079f486b3593a2349eff001c56424f7be8baebabc"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... programs/pane-look/tests/test_suggestions.py",
+      "sha256": "2ad2bb9fbc4c421f238049a2b02f87c42df6ea0d182a02cc111ba70b3eebf332"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... programs/private-rsync/"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... programs/private-rsync/controller.md",
+      "sha256": "009172667ec886ee6eecd5f6c24db460852c7cd916823fc56f6cf0913fb9c317"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... skills/"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... skills/skill.buffering-cycle.md",
+      "sha256": "e3a2e697fe12b6bf9c5a81e76e404c3fb3c98918927dfe9b720c6e17200e2511"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... skills/skill.build-thinking.md",
+      "sha256": "046664c28989ae8f1940f0ead2686277e6aae598c835de3c32a2006b3f6c21c0"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... skills/skill.germline.md",
+      "sha256": "21c8f45dacfbbce326fc18c87d0f34b7983761376abe1e8affeda36ef5356a58"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... skills/germline/"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... skills/germline/scripts/"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... skills/germline/scripts/load.py",
+      "sha256": "a7e7017c657fdb8e44a296f43e9c3bc1ca1334d0e87bac8e6e276fb2f2365c57"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... skills/germline/tests/"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... skills/germline/tests/test_load.py",
+      "sha256": "0131f644e01794c006b77d8d0960b37b67ae564ef6555ee2b69943eb9e195424"
+    },
+    {
+      "kind": "directory-mtime",
+      "row": ".d..t...... tunnel/"
+    },
+    {
+      "kind": "file-mtime",
+      "mode": "0o644",
+      "row": ">f..t...... tunnel/tunnel.preamble.md",
+      "sha256": "f84e51ebe25022802319595e5f8cc3f48d362310af4a77a30e54e68067832ca3"
+    }
+  ],
+  "reason": "Preserve the live home-only Oraculum model gpt-6.1-sol; no profile or Codex-wide copy.",
+  "source_commit": "eaff10f8717a5003672e30ef71a85cf799733cea",
+  "stage": "preflight",
+  "utc": "2026-12-07T08:15:01.796296+00:00"
+}

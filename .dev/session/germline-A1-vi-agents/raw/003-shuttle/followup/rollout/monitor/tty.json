@@ -1,0 +1,10 @@
+{
+  "host": "monitor",
+  "tty": true,
+  "declared_term": "xterm-256color",
+  "exit": 0,
+  "logical_host_observed": "monitor",
+  "rb_board": "alias _rb_board",
+  "raw_sha256": "55b0c548c5e2856dd33cdfbe731883632725309bc035f7727e42daebc8febc4b",
+  "raw_custody": "host-local qualification state; not portable shell startup content"
+}
