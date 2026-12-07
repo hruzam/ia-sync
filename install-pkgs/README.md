@@ -22,9 +22,15 @@ bash run.sh list
 Read the **STATE** column:
 - `not-installed (auto)`   → STEP 1 installs it for you
 - `not-installed (manual)` → STEP 2, you run it by hand
-- `STALE (have X)`         → recipe got a new version → STEP 1 re-installs
-- `current`                → done, nothing to do
+- `STALE (have X)`         → recipe version advanced → STEP 1 applies the update or reports its manual steps
+- `current`                → local receipt matches the recipe version
 - `n/a (other host)`       → not for this machine, ignore
+
+**Nablarva components:** find the `nablarva` checkout in
+[`zsh/registries/projects.json`](../zsh/registries/projects.json) and open
+`docs/installation-check.md` there before applying the task. If the local
+copy is absent, open the [published Nablarva installation check](https://github.com/hruzam/nablarva/blob/core/docs/installation-check.md).
+If neither is available, record that in the task's host verification result.
 
 ---
 
@@ -202,10 +208,11 @@ bash run.sh mark chatgpt-desktop
 The old remote-task-box relay recipe is gated off by POINT 80 (2026-12-02).
 Its historical instructions are archived under `maintenance/remote-retirement/`.
 
-### sublime-observer · v1.0 · hosts: home · MANUAL
+### sublime-observer
 Sublime package `SublimeObserver` — publishes only operator-shared views as files under
 `/run/user/<uid>/sublime-observer/` for agents. Copy of five payload files, never a symlink.
-Source: `~/unikuklatrix/nablarva/toolbox/sublime-observer/` (outside ia-sync) · not qualified yet.
+Read the current version, host eligibility, source and qualification status in
+[the installation recipe](sublime-observer.md).
 ```bash
 # ...check, then the copy steps in sublime-observer.md by hand...
 bash run.sh mark sublime-observer

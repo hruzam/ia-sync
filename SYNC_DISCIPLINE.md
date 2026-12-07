@@ -63,7 +63,9 @@ rest). If you experimented live, fold the change back into the repo in the same 
 4. bash ~/ia-sync/install-pkgs/run.sh update   ← apply out-of-repo installs deploy.sh can't
 ```
 
-Step 4 is safe to run any time — it only installs what's new or stale on THIS machine.
+Step 4 applies all eligible new or stale automatic recipes on this machine.
+Check the task set with `bash install-pkgs/run.sh list` before an authorized
+update. The runner reports manual tasks for separate action.
 
 ---
 
@@ -108,6 +110,11 @@ Some things it **can't** do — install a Sublime plugin into `Packages/User/`, 
 Claude hooks, `chmod` a script, edit a per-machine config outside the repo. Those live
 in `install-pkgs/` as task files, and `install-pkgs/run.sh` applies them — a tiny local
 package manager (AUR `-Syu`, home-made).
+
+**Nablarva components:** see
+[install-pkgs/README.md, STEP 0](install-pkgs/README.md#step-0--see-what-this-machine-needs)
+for the project installation check. Nablarva owns component requirements and
+source identity. The ia-sync recipe governs host activation.
 
 - **Task files ARE tracked** and travel by git like any repo content.
 - **Install state is NOT synced.** It lives per-machine at
