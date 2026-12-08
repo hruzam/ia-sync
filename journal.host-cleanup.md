@@ -10,6 +10,18 @@
 
 ---
 
+## HOME — 2026-12-08 · hemisphere-c (hemr) · editor-pin-sublime 1.2 → 1.3 installed and runtime-checked
+
+- **Source:** nablarva `toolbox/editor-pin/`, 1.2 at `9b05766`, 1.3 at `39534b2`. Moved from `applications-in-common/experiments/editor-pin-sublime/`; that old folder stays, because the markdown-preview and sublime-keymap recipes still read it.
+- **Recipe:** ia-sync `install-pkgs/editor-pin-sublime.md`. 1.2 at `4bac650` (reviewed by heml and the ia-sync seat); 1.3 = the pin_core reload fix plus a restart note (supervisor-sync POINT 37).
+- **Install 1.2, 05:44 UTC:** check ok; Steps rc 0; backups `*.bak-20261208-064401`; hashes OK.
+  - **Finding:** `ctrl+alt+d` was dead afterwards. The plugin host (running since 5 Dec) kept the old top-level `pin_core`, without `normalize_range`.
+- **Install 1.3, 11:04 UTC:** check ok; Steps rc 0; backups `*.bak-20261208-120413`; `sha256sum -c` of `editor_pin.py` and `pin_core.py` → OK. The personal keymap is untouched by the recipe; Majkee set `ctrl+alt+=` to `~/.wires` himself.
+- **Runtime check (Majkee's pins), 11:06–11:07 UTC:** range pins 21–25 and 18–25, made top-to-bottom and bottom-to-top. Both are stored low → high, with the snippet equal to the file lines (`True True` ×2).
+- **Receipt:** `run.sh mark editor-pin-sublime` → 1.3, run by supervisor-sync right before it committed this entry (POINT 38).
+- **Rollback:** restore the newest `.bak-<stamp>` files, then `run.sh unmark editor-pin-sublime`.
+- **Evidence:** nablarva `.dev/session/team-X2-roster/raw/TASK.editor-pin-range-and-path.2026-12-08.md`; `_bus/36–37`.
+
 ## HOME — 2026-12-07 · Cartan/Atlas · general Flight head, short native readers
 
 Majkee released evidence-based general-head consolidation, implementation and rollout.
