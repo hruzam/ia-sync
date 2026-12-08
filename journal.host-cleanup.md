@@ -98,6 +98,24 @@ silent, and `TS_KEY_WARN_DAYS=200` shows all three warnings. **Home: pull + `dep
 Monitor is untouched by design (no startup probes there).
 Side note, not fixed: `_ts_header`'s "N/M peers online" count looks inverted. It counts
 peers whose status column is not `-`, which includes offline ones.
+## HOME — 2026-12-05 · Cartan · pane-look POINT 07
+
+Validated suggestion-only detection with 14 synthetic cases and a read-only
+live check. The home germline dry run and deployment passed, and the deployed
+bytes matched the reviewed source. Senders still use the look-first checks.
+
+## HOME — 2026-12-04 · Cartan · G1 release checks
+
+Recorded G1 release, recovery, and verification for POINTs 135, 117, 123, and
+129. The receipts distinguish successful checks from verification stopped at
+the remote endpoint. Detailed custody and proof records are held on home.
+
+## HOME — 2026-12-03 · Cartan · Antigravity CLI
+
+Installed the Linux x86_64 CLI on home after checking the official release
+SHA-512. The executable resolved on PATH. Interactive sign-in was left to
+the first launch.
+
 
 ## HOME — 2026-12-02 · Atlas · harness.timer enabled on home + monitor (SCHEDULED_ENABLE_HOSTS)
 
