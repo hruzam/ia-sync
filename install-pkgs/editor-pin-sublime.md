@@ -2,56 +2,113 @@
 
 ```
 developed-on: home
-install-on:   home (Packages/User/ deploy; office deploy pending)
-source:       experiments/editor-pin-sublime/
-built:        2026-07-17 (H5 closed reshaped) · v1.1 deployed 2026-07-18
+source:       ~/unikuklatrix/nablarva/toolbox/editor-pin/ (nablarva core 9b05766; code unchanged since e3eca24)
+              moved 2026-12-08 from applications-in-common experiments/editor-pin-sublime/ (now history;
+              the markdown-preview and sublime-keymap recipes still read that old folder and are untouched here)
+built:        2026-07-17 (H5) · v1.1 deployed 2026-07-18 · v1.2 2026-12-08: range pins stored low→high
+version:      1.2
+hosts:        home
+automation:   manual
+src-root:     ~/unikuklatrix/nablarva/toolbox/editor-pin
 ```
+
+> **manual**: the runner gates on `check` below, then points here. Do the steps, verify, then
+> `bash ~/ia-sync/install-pkgs/run.sh mark editor-pin-sublime`.
 
 ---
 
 ## What this installs
 
-Sublime Text plugin that pins editor lines to `~/.wires/pins.jsonl` for agent consumption.
-No build step — two Python files + keymap copied to Sublime's user packages dir.
+A Sublime Text plugin that pins editor lines or ranges to `~/.wires/pins.jsonl` for agents. There is no
+build step: two Python files are copied into Sublime's `Packages/User/`.
 
-## Prerequisites
+The keymap is **not** installed here. It is the operator's personal file and belongs to `sublime-keymap.md`.
 
-- Sublime Text installed on home
-- Project checked out (pull first — `git pull` in the project dir)
+## Pinned payload (nablarva core 9b05766)
 
-## Steps
+```
+11f1aae52298b88f6abca474fe876a01501b3e07ad9823d4b45935de14026c66  editor_pin.py
+890952389c540ec84945794631ecdfbddd9782ad59e410b61e693eb3d3f810d5  pin_core.py
+```
 
-1. Copy plugin files to Sublime user packages:
+## Steps (by hand)
 
-       cp experiments/editor-pin-sublime/editor_pin.py ~/.config/sublime-text/Packages/User/
-       cp experiments/editor-pin-sublime/pin_core.py   ~/.config/sublime-text/Packages/User/
+If the source does not match the pinned hashes, `git -C ~/unikuklatrix/nablarva pull --ff-only` first. The
+block below never pulls, because the nablarva checkout is shared. Paste the whole block. It stops at the first
+failure and copies nothing until the checksums and every backup have succeeded.
 
-2. Copy or merge the keymap:
+```bash
+(
+set -euo pipefail
+SRC=~/unikuklatrix/nablarva/toolbox/editor-pin
+U=~/.config/sublime-text/Packages/User
+[ -d "$U" ] || { echo "STOP: $U not found"; exit 1; }
+cd "$SRC" || { echo "STOP: $SRC not found"; exit 1; }
+sha256sum -c --quiet <<'EOF' || { echo "STOP: source does not match the pinned payload"; exit 1; }
+11f1aae52298b88f6abca474fe876a01501b3e07ad9823d4b45935de14026c66  editor_pin.py
+890952389c540ec84945794631ecdfbddd9782ad59e410b61e693eb3d3f810d5  pin_core.py
+EOF
+stamp=$(date +%Y%m%d-%H%M%S)
+for f in editor_pin.py pin_core.py; do          # 1) all backups first
+  if [ -f "$U/$f" ] && ! cmp -s "$SRC/$f" "$U/$f"; then
+    cp -p "$U/$f" "$U/$f.bak-$stamp" || { echo "STOP: backup of $f failed; nothing overwritten"; exit 1; }
+  fi
+done
+for f in editor_pin.py pin_core.py; do          # 2) then the copies
+  cp "$SRC/$f" "$U/$f" || { echo "STOP: copy of $f failed; restore from $U/*.bak-$stamp"; exit 1; }
+done
+mkdir -p ~/.wires
+echo "installed editor-pin 1.2 (backups: $U/*.bak-$stamp if any)"
+)
+```
 
-       cp experiments/editor-pin-sublime/Default.sublime-keymap ~/.config/sublime-text/Packages/User/
+Sublime reloads plugins in `Packages/User/` when their files change. If it does not, restart it.
 
-   If a `Default.sublime-keymap` already exists in Packages/User/ — merge by hand.
-   Operator may remap freely; command names are stable, chord-to-key is personal.
-
-3. Create the global pin store directory:
-
-       mkdir -p ~/.wires
-
-4. Make the claim script executable:
-
-       chmod +x experiments/editor-pin-sublime/skill/claim-pins.sh
-
-5. Reload Sublime: Command Palette → `Package Control: Reload Package`, or restart.
-
-## zsh wiring (if not already on home via ia-sync)
-
-`pinkeys` is defined as `_pinkeys` in `~/.config/zsh/ai/claude.zsh` — deployed by ia-sync.
-If `pinkeys` is not found after `source ~/.config/zsh/ai/base.zsh`:
-→ run ia-sync deploy first (`bash ~/ia-sync/deploy.sh`), then re-verify.
+**Keymap, optional:** to make `ctrl+alt+=` name the live store, change its `target_file` in your
+personal keymap from `~/.pins/pins.jsonl` to `~/.wires/pins.jsonl`. The source keymap in `$SRC` already has it.
 
 ## Verify
 
-    pinkeys                           # prints chord-to-command table for installed keymap
-    ls ~/.wires/                       # dir exists (empty is fine)
-    # Drop a test pin in Sublime, then:
-    cat ~/.wires/pins.jsonl | tail -1  # should show a JSON record
+```bash
+U=~/.config/sublime-text/Packages/User
+( cd "$U" && sha256sum -c <<'EOF'
+11f1aae52298b88f6abca474fe876a01501b3e07ad9823d4b45935de14026c66  editor_pin.py
+890952389c540ec84945794631ecdfbddd9782ad59e410b61e693eb3d3f810d5  pin_core.py
+EOF
+)
+```
+
+Then in Sublime, tag a range **bottom-to-top** (`ctrl+alt+a` on the lower line, `ctrl+alt+d` on the upper
+line) and run:
+
+```bash
+python3 -c 'import json,os;o=json.loads(open(os.path.expanduser("~/.wires/pins.jsonl")).read().splitlines()[-1]);L=open(o["file"]).read().splitlines();print(o["line"]<=o["line_end"], L[o["line"]-1:o["line_end"]]==o["snippet"].splitlines())'
+```
+
+It must print `True True`. Then: `bash ~/ia-sync/install-pkgs/run.sh mark editor-pin-sublime`.
+
+`pinkeys` (from `~/.config/zsh/ai/claude.zsh`, deployed by ia-sync) prints the live chord table.
+
+## Removal / rollback
+
+Restore the newest `Packages/User/<file>.bak-<stamp>` over each file, or delete the two files. Then run
+`run.sh unmark editor-pin-sublime`.
+
+## Update rule
+
+When the payload in `$SRC` changes, update the two pinned hashes and bump `version:` in the same edit.
+`run.sh list` then shows `STALE`.
+
+<!-- install:check -->
+```bash
+# read-only: checks the pinned source and the target dir; never touches Sublime
+[ -n "${SRC:-}" ] || { echo "src-root not set"; exit 1; }
+for f in editor_pin.py pin_core.py; do [ -f "$SRC/$f" ] || { echo "missing $SRC/$f (pull nablarva)"; exit 1; }; done
+( cd "$SRC" && printf '%s\n' \
+  "11f1aae52298b88f6abca474fe876a01501b3e07ad9823d4b45935de14026c66  editor_pin.py" \
+  "890952389c540ec84945794631ecdfbddd9782ad59e410b61e693eb3d3f810d5  pin_core.py" | sha256sum -c --quiet ) \
+  || { echo "source does not match the pinned payload — pull nablarva or update this recipe"; exit 1; }
+[ -d "$HOME/.config/sublime-text/Packages/User" ] || { echo "Sublime Packages/User not found"; exit 1; }
+echo "prereqs ok — do the steps in editor-pin-sublime.md by hand"
+```
+<!-- /install:check -->

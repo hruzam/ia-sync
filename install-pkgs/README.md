@@ -141,11 +141,11 @@ office release. Authentication and other `~/.codex` runtime state stay per-machi
 bash run.sh update      # installs @openai/codex and verifies the pinned version
 ```
 
-### editor-pin-sublime · v1.1 · hosts: home · auto
-Sublime plugin — pins editor lines to `~/.wires/pins.jsonl` for agents.
-Source: `experiments/editor-pin-sublime/`
+### editor-pin-sublime · v1.2 · hosts: home · manual
+Sublime plugin — pins editor lines or ranges to `~/.wires/pins.jsonl` for agents.
+Source: `~/unikuklatrix/nablarva/toolbox/editor-pin/` (pinned payload in the recipe; keymap stays with `sublime-keymap`)
 ```bash
-bash run.sh update      # copies plugin .py + keymap, makes ~/.wires
+bash run.sh update      # gates on check, then: steps in editor-pin-sublime.md, then run.sh mark editor-pin-sublime
 ```
 
 ### tmux-pin-bus · v1.0 · hosts: home · auto
