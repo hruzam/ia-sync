@@ -10,6 +10,17 @@
 
 ---
 
+## HOME — 2026-12-09 · claude-seniorDev · sublime-keymap recipe repointed to Nablarva; receipt 1.4
+
+team-X4 crawl slice found `install-pkgs/sublime-keymap.md` still reading the old
+`applications-in-common/experiments/editor-pin-sublime/` keymap (stale `~/.pins/` target). The live
+`Default (Linux).sublime-keymap` is byte-identical to `nablarva/toolbox/editor-pin/Default.sublime-keymap`
+(e3eca24), so the recipe now reads that: `src-root` changed, v1.3 → 1.4, and the README heading and source were corrected.
+The check block passes. `cmp` live == source, then `run.sh mark sublime-keymap 1.4` (was 1.2). Nothing was copied, and no
+Sublime file was touched. Same pass: the `pinkeys` fallback path → toolbox (`zsh/ai/claude.zsh`, goes live at the next
+`deploy.sh --zsh-only`), and `zsh/AGENTS.md:143` alias partitions corrected to 7/8/10/13/14. Still reading the old folder:
+`markdown-preview-settings` (not repointed). Office: separate; its recipe receipt is unchanged.
+
 ## HOME — 2026-12-08 · hemisphere-c (hemr) · editor-pin-sublime 1.2 → 1.3 installed and runtime-checked
 
 - **Source:** nablarva `toolbox/editor-pin/`, 1.2 at `9b05766`, 1.3 at `39534b2`. Moved from `applications-in-common/experiments/editor-pin-sublime/`; that old folder stays, because the markdown-preview and sublime-keymap recipes still read it.

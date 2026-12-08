@@ -174,10 +174,10 @@ Source: `experiments/editor-pin-sublime/MarkdownPreview.sublime-settings`
 bash run.sh update      # copies settings file; backs up existing if present
 ```
 
-### sublime-keymap · v1.2 · hosts: home office · MANUAL
+### sublime-keymap · v1.4 · hosts: home office · MANUAL
 Merged canonical Sublime keymap — markdown preview (`alt+m`, `alt+shift+m`), freed
 nav keys, numpad navigation, editor-pin bindings.
-Source: `experiments/editor-pin-sublime/Default.sublime-keymap`
+Source: `~/unikuklatrix/nablarva/toolbox/editor-pin/Default.sublime-keymap` (moved from applications-in-common 2026-12-08)
 ```bash
 bash run.sh update              # checks prereqs, points to sublime-keymap.md steps
 # ...diff + merge the new binding groups by hand into Packages/User/...

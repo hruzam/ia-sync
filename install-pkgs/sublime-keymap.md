@@ -1,10 +1,10 @@
 # sublime-keymap — install task
 
 ```
-version:    1.3
+version:    1.4
 hosts:      home office
 automation: manual
-src-root:   ~/www/elements-factory/applications-in-common
+src-root:   ~/unikuklatrix/nablarva/toolbox/editor-pin
 ```
 
 ---
@@ -69,7 +69,7 @@ This task is `automation: manual` specifically to prevent blind overwrites.
 ## Source
 
 ```
-experiments/editor-pin-sublime/Default.sublime-keymap
+Default.sublime-keymap  (nablarva toolbox/editor-pin, moved 2026-12-08 from applications-in-common experiments/editor-pin-sublime/)
 ```
 
 This file is the merged canonical source — updated 2026-08-05 to include all binding
@@ -79,17 +79,20 @@ groups listed above. Keep it in sync when keymap changes.
 
 ## Steps (manual)
 
+Set `SRC=~/unikuklatrix/nablarva/toolbox/editor-pin` in the shell where you run the manual steps.
+If the keymap is absent there, bring the host's Nablarva checkout to the approved source revision first.
+
 ### Fresh machine (no keymap in Packages/User yet)
 
 ```bash
-cp "$SRC/experiments/editor-pin-sublime/Default.sublime-keymap" \
+cp "$SRC/Default.sublime-keymap" \
    ~/.config/sublime-text/Packages/User/"Default (Linux).sublime-keymap"
 ```
 
 ### Existing machine (keymap already present — merge by hand)
 
 1. Open both files side by side:
-   - Source: `$SRC/experiments/editor-pin-sublime/Default.sublime-keymap`
+   - Source: `$SRC/Default.sublime-keymap`
    - Target: `~/.config/sublime-text/Packages/User/Default (Linux).sublime-keymap`
 2. Copy any missing binding groups into the target.
 3. Never overwrite without diffing — the live file may have local additions.
@@ -113,6 +116,6 @@ bash ~/ia-sync/install-pkgs/run.sh mark sublime-keymap
 <!-- install:check -->
 ```bash
 [ -d "$HOME/.config/sublime-text/Packages/User" ] || { echo "Sublime Text not installed or never launched"; exit 1; }
-[ -f "$SRC/experiments/editor-pin-sublime/Default.sublime-keymap" ] || { echo "source keymap not found at $SRC/experiments/editor-pin-sublime/"; exit 1; }
+[ -f "$SRC/Default.sublime-keymap" ] || { echo "source keymap not found at $SRC/"; exit 1; }
 ```
 <!-- /install:check -->

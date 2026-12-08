@@ -1,9 +1,10 @@
 #!/usr/bin/env zsh
 # claude.zsh — Claude Code RC engine + help functions
 # Sourced by: ~/.config/zsh/ai/base.zsh (PARTITION 7)
-# Aliases:    ~/.config/zsh/ai/keyboard.zsh (PARTITION 8, PARTITION 10, PARTITION 13, PARTITION 14)
+# Aliases:    ~/.config/zsh/ai/keyboard.zsh (PARTITION 7, 8, 10, 13, 14)
 #
 # Aggregates small Claude-line surface bodies that belong off keyboard:
+#   _ai_help       → ai-help alias (PARTITION 7)
 #   _rc_stop       → rc-stop alias (PARTITION 8)
 #   _temple_help   → temple-help alias (PARTITION 10)
 #   _metaterminal  → ai-metaterminal alias (PARTITION 13) — human-invoked terminal-layer seat
@@ -153,7 +154,7 @@ _pinkeys() {
   fi
   local _note=""
   if [[ -z "${_kmap}" ]]; then
-    _kmap="/home/hruzam/www/elements-factory/applications-in-common/experiments/editor-pin-sublime/Default.sublime-keymap"
+    _kmap="/home/hruzam/unikuklatrix/nablarva/toolbox/editor-pin/Default.sublime-keymap"
     _note=" [repo defaults — no installed keymap found]"
   fi
   echo "editor-pin keybindings (source: ${_kmap}${_note})"
