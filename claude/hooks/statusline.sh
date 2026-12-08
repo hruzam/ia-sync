@@ -3,6 +3,10 @@
 # Order: model effort . CWD . context left . session name . session ID . transcript jsonl
 # Reads the statusLine JSON on stdin; session name is re-read every render, so /rename shows live.
 input=$(cat)
+# Seat record glue (nablarva seatrec): when this tmux pane is a bound seat (@seat_name), publish its runtime record.
+# Foreground (the writer's ancestry check), the same bytes, nothing printed; unbound, seatrec-glue.sh exits at once.
+# --refresh 60 = 2 x statusLine.refreshInterval 30 in settings.json: the refresh this producer declares it keeps.
+printf '%s' "$input" 2>/dev/null | bash ~/.claude/hooks/seatrec-glue.sh statusline --refresh 60 >/dev/null 2>&1
 j() { printf '%s' "$input" | jq -r "$1 // empty" 2>/dev/null; }
 
 model=$(j '.model.display_name')

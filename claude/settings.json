@@ -48,7 +48,40 @@
   "theme": "dark",
   "statusLine": {
     "type": "command",
-    "command": "bash ~/.claude/hooks/statusline.sh"
+    "command": "bash ~/.claude/hooks/statusline.sh",
+    "refreshInterval": 30
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash ~/.claude/hooks/seatrec-glue.sh hook working", "timeout": 5 }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash ~/.claude/hooks/seatrec-glue.sh hook idle", "timeout": 5 }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "matcher": "*",
+        "hooks": [
+          { "type": "command", "command": "bash ~/.claude/hooks/seatrec-glue.sh hook waiting", "timeout": 5 }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          { "type": "command", "command": "bash ~/.claude/hooks/seatrec-glue.sh hook working", "timeout": 5 }
+        ]
+      }
+    ]
   },
   "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": true,
