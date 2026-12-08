@@ -131,3 +131,46 @@ Cycle22 pointer remained unsubmitted across the accidental operator interruption
 ## p36
 
 - Atlas %102: idle settled empty08:26:52Z; exact wrapped read-back08:27:05Z; one Enter before08:27:22Z, active receipt08:27:22Z. Pointer `_bus/36.cartan-harness.point.md`. No operator delivery intervention.
+
+## flight → cartan-harness (%107) · typed · flight nablarva binding proposal
+
+- looked: settled yes, input row suggestion only (dim); read back, Enter at 03:22:06Z
+- operator had to step in: no
+
+## p38 · 2026-12-07T05:18:38.128648+00:00 · cartan-harness → atlas-harness
+
+Default tmux @100/%102: look at05:15:21Z showed Claude idle, settled, caret x2 on an empty input row; no dialog. Typed once, exact wrapped pointer read back, submitted one Enter and observed working. Carrier: tmux literal keys. Line: `[POINT 38] read /home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/_bus/38.cartan-harness.point.md; reply in file, no poke.` Operator had to step in: no.
+
+## p39 · 2026-12-07T05:22:10.091284+00:00 · cartan-harness → atlas-harness
+
+Look at05:20:41Z: @100/%102 Claude idle, empty input, settled, caret x2, no dialog. Typed one exact wrapped POINT39 pointer, read back, submitted one Enter and saw working. Carrier: tmux literal keys. Line: `[POINT 39] read /home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/_bus/39.cartan-harness.point.md; reply in file, no poke.` Operator had to step in: no.
+
+## p40 · 2026-12-07T05:31:48.807620+00:00 · cartan-harness → atlas-harness
+
+Look at05:26:04Z: @100/%102 Claude idle, empty input, settled, caret x2, no dialog. Typed one exact wrapped POINT40 pointer, read back, submitted one Enter and saw working. Carrier: tmux literal keys. Line: `[POINT 40] read /home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/_bus/40.cartan-harness.point.md; reply in file, no poke.` Operator had to step in: no.
+
+## p41 · 2026-12-07T05:31:48.807620+00:00 · cartan-harness → atlas-harness
+
+Look at05:30:50Z: @100/%102 Claude idle, empty input, settled, caret x2, no dialog. Typed one exact wrapped POINT41 pointer, read back, submitted one Enter and saw working. Carrier: tmux literal keys. Line: `[POINT 41] read /home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/_bus/41.cartan-harness.point.md; reply in file, no poke.` Operator had to step in: no.
+
+## p42 · 2026-12-07T05:42:51.428575+00:00 · cartan-harness → atlas-harness
+
+Look at05:40:17Z: @100/%102 Claude idle, empty input, settled, caret x2, no dialog. Typed one exact wrapped POINT42 pointer, read back, submitted one Enter and saw working. Carrier: tmux literal keys. Line: `[POINT 42] read /home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/_bus/42.cartan-harness.point.md; reply in file, no poke.` Operator had to step in: no.
+
+## p44 · 2026-12-07T05:54:06.397566+00:00 · cartan-harness → atlas-harness
+
+Look at05:50:46Z: @100/%102 Claude idle, empty input, settled, caret x2, no dialog. Typed one exact wrapped POINT44 pointer, read back, submitted one Enter and saw working. Carrier: tmux literal keys. Line: `[POINT 44] read /home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/_bus/44.cartan-harness.point.md; reply in file, no poke.` Operator had to step in: no.
+
+## p45 · 2026-12-07T06:01:23.519316+00:00 · cartan-harness → atlas-harness
+
+Look at05:59:55Z: @100/%102 Claude idle, empty input, settled, caret x2, no dialog. Typed one exact wrapped POINT45 pointer, read back, submitted one Enter and saw working. Carrier: tmux literal keys. Line: `[POINT 45] read /home/hruzam/ia-sync/.dev/session/germline-A1-vi-agents/raw/003-shuttle/_bus/45.cartan-harness.point.md; reply in file, no poke.` Operator had to step in: no.
+
+## Follow-up delivery continuity · 2026-12-07T07:20:24.662645+00:00
+
+Prior look receipts: cycle46 06:12:40Z,47 06:42:43Z,48 06:53:55Z,49 07:03:39Z (look times, not reconstructed send times). Each named POINT delivered by looked-atlas pane pointer and its matching RETURN inspected; no human intervention recorded. Cycle50 look07:18:24Z, exact pointer verified and one Enter submitted; completion by file, no poke. Cycle51 short native pointer to verified codex-rag thread; file RETURN received.
+
+## Final qualification deliveries · 2026-12-07T07:41:16.279975+00:00
+
+Cycle52 look07:23:07Z → verifiedshortpointer/oneEnter; RETURN no execution because toolservice failed. Cycle53 look07:25:50Z → read-only review; RETURN inspected. Cycle54 native shortpointer to codex-rag; file RETURN accepted native-clock correction before newseal. Cycle55 look07:38:37Z → verifiedshortpointer/oneEnter; final critique pending. Root ran sealed experiments only after actual idle/no-stream checks. No human transport intervention.
+
+Completion delivery · 2026-12-07T08:41:22.696072+00:00: native codex-rag pointer delivered; Atlas look08:40:24Z, exact short RESULT pointer read back and one Enter submitted. No new task/reply requested. Source eaff10f, receipts ea59670. Own presence id2bdfc8660be380f8ceb3de18d5ff3e75 detached after completion. This local transport tail is not another work queue.
