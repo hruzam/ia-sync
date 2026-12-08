@@ -106,8 +106,10 @@ The live machine trees (incl. `~/.germline/`, source `germline/`) are deploy tar
 ## install-pkgs — the second deploy leg
 
 `deploy.sh` only does what a plain rsync can: repo files → machine config locations.
-Some things it **can't** do — install a Sublime plugin into `Packages/User/`, register
-Claude hooks, `chmod` a script, edit a per-machine config outside the repo. Those live
+Some things it **can't** do — install a Sublime plugin into `Packages/User/`, `chmod` a
+script, edit a per-machine config outside the repo. (Claude hooks it *can*: the scripts in
+`claude/hooks/` and their registration in `claude/settings.json` both ship, but only in a
+**full** deploy; there is no Claude-only scope, so dry-run first.) The rest live
 in `install-pkgs/` as task files, and `install-pkgs/run.sh` applies them — a tiny local
 package manager (AUR `-Syu`, home-made).
 
