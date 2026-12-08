@@ -10,6 +10,24 @@
 
 ---
 
+## MONITOR — 2026-12-09 · Claude (Trajectory) · freshen repos, .majkee copy, deploy
+
+Host verified (hostname + tailscale Self.ID). ia-sync/reposoma/nablarva fast-forwarded to
+origin (6006336 / 8932a6b / 35f763a). `.majkee` copied home→monitor per home's
+`.majkee/helpers/private-copy/HELP.md` (run ON home; 15 items; second dry run empty;
+monitor's displaced copies under monitor `~/.local/share/rsync-aside/majkee/20261208T233653Z`).
+Full `deploy.sh`: first monitor deploy carrying e8d3076 — `~/.claude/settings.json` gained the
+four seatrec-glue hooks (inert outside a bound tmux pane), `idleCompaction:false`,
+`refreshInterval:30`, `autoCompactWindow` auto→900000; backups `*.bak-2026-12-09`. Re-dry-run
+converged; harness.timer enabled+active. `install-pkgs update`: nothing — only
+`monitor-ssh` (current) targets monitor. Reposoma: Cartan's `CS.monitor-access` card committed
+(e84e16c) and passed to home by rebase/autostash.
+
+SSH naming (no fix needed): logical names `office`/`home` don't resolve on monitor, by design —
+`tso` maps logical→IP via `machines.json`; MagicDNS resolves hostnames on all three hosts.
+Only home carries a hand-made `~/.ssh/config` (`Host office`), untracked drift, left alone.
+Instruction budget WARN: ia-sync claude 232/200, codex 313/200; nablarva codex 206/200.
+
 ## HOME — 2026-12-09 · claude-seniorDev · sublime-keymap recipe repointed to Nablarva; receipt 1.4
 
 team-X4 crawl slice found `install-pkgs/sublime-keymap.md` still reading the old
