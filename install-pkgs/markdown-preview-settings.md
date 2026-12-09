@@ -1,10 +1,10 @@
 # markdown-preview-settings — install task
 
 ```
-version:     1.0
+version:     1.1
 hosts:       home office
 automation:  auto
-src-root:    ~/www/elements-factory/applications-in-common
+src-root:    ~/unikuklatrix/nablarva/toolbox/editor-pin
 ```
 
 ---
@@ -27,7 +27,7 @@ removing all `pymdownx.*` entries.
 ## Source
 
 ```
-experiments/editor-pin-sublime/MarkdownPreview.sublime-settings
+MarkdownPreview.sublime-settings  (nablarva toolbox/editor-pin, moved 2026-12-08 from applications-in-common experiments/editor-pin-sublime/)
 ```
 
 ---
@@ -43,7 +43,7 @@ named 'markdown.extensions.attr_list'` — Sublime needs a restart (not just rel
 <!-- install:check -->
 ```bash
 [ -d "$HOME/.config/sublime-text/Packages/User" ] || { echo "Sublime Text not installed or never launched"; exit 1; }
-[ -f "$SRC/experiments/editor-pin-sublime/MarkdownPreview.sublime-settings" ] || { echo "source file not found at $SRC/experiments/editor-pin-sublime/MarkdownPreview.sublime-settings"; exit 1; }
+[ -f "$SRC/MarkdownPreview.sublime-settings" ] || { echo "source file not found at $SRC/MarkdownPreview.sublime-settings"; exit 1; }
 ```
 <!-- /install:check -->
 
@@ -54,7 +54,7 @@ if [ -e "$DEST" ]; then
     echo "exists — backing up to $DEST.bak before overwrite"
     cp "$DEST" "$DEST.bak"
 fi
-cp "$SRC/experiments/editor-pin-sublime/MarkdownPreview.sublime-settings" "$DEST"
+cp "$SRC/MarkdownPreview.sublime-settings" "$DEST"
 echo "installed MarkdownPreview.sublime-settings"
 ```
 <!-- /install:run -->

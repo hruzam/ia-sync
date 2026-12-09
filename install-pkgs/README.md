@@ -166,10 +166,10 @@ bash run.sh update      # applies Python text patch; idempotent; upgrades v1.x鈫
 # Then restart Sublime Text for in-memory sys.modules to clear.
 ```
 
-### markdown-preview-settings 路 v1.0 路 hosts: home office 路 auto
+### markdown-preview-settings 路 v1.1 路 hosts: home office 路 auto
 Overrides MarkdownPreview extension list to remove `pymdownx.*` entries that crash
 in ST's bundled Python 3.3 (`ImportError: No module named 'markdown.extensions.attr_list'`).
-Source: `experiments/editor-pin-sublime/MarkdownPreview.sublime-settings`
+Source: `~/unikuklatrix/nablarva/toolbox/editor-pin/MarkdownPreview.sublime-settings` (moved from applications-in-common 2026-12-08)
 ```bash
 bash run.sh update      # copies settings file; backs up existing if present
 ```

@@ -49,8 +49,13 @@ team-X4 crawl slice found `install-pkgs/sublime-keymap.md` still reading the old
 (e3eca24), so the recipe now reads that: `src-root` changed, v1.3 → 1.4, and the README heading and source were corrected.
 The check block passes. `cmp` live == source, then `run.sh mark sublime-keymap 1.4` (was 1.2). Nothing was copied, and no
 Sublime file was touched. Same pass: the `pinkeys` fallback path → toolbox (`zsh/ai/claude.zsh`, goes live at the next
-`deploy.sh --zsh-only`), and `zsh/AGENTS.md:143` alias partitions corrected to 7/8/10/13/14. Still reading the old folder:
-`markdown-preview-settings` (not repointed). Office: separate; its recipe receipt is unchanged.
+`deploy.sh --zsh-only`), and `zsh/AGENTS.md:143` alias partitions corrected to 7/8/10/13/14.
+Follow-up (Majkee: our builds → nablarva, standard Sublime updates stay): `markdown-preview-settings` repointed
+to the toolbox too (old = toolbox = live, sha fb2d9963…), v1.0 → 1.1, check passes, home receipt marked 1.1.
+`markdown-core-patch` was left as is: it fixes Sublime's bundled Markdown with the patch inline and never reads `$SRC`.
+`tmux-pin-bus` is our build that exists only in applications-in-common; moving it into nablarva is a code move for its
+owner, not done. `temple-project-map.zsh` is project wiring only and stays. Office: auto recipes will re-copy identical bytes
+at its next `run.sh update` and need the nablarva checkout there (otherwise the check refuses).
 
 ## HOME — 2026-12-08 · hemisphere-c (hemr) · editor-pin-sublime 1.2 → 1.3 installed and runtime-checked
 
