@@ -63,6 +63,12 @@ G1-proof reminder: Google Calendar today 15:50 Prague (no wake timer exists for 
 editor-pin verified on monitor (`True True`, marked 1.3). Numpad fix: plain keypad1–9 bindings removed from
 the canonical keymap (nablarva 7f76fca, sublime-keymap 1.5), installed on monitor+home, marked; office has
 no Sublime keymap. Home's 2 finished, unpushed nablarva commits (9c0f918, 0dc6da2) pushed as-is first.
+Git identity normalized on Majkee's word: global `hruzam <hruzam.imago@gmail.com>` on all three hosts (was
+hotmail global on home/office; monitor had no global, only per-repo gmail, now removed). Harness mail
+clones keep their `harness-check (<host>)` name, email now gmail. Old ~/.gitconfig backed up to
+~/.local/state/ia-sync/gitconfig.bak-20261209 on home/office. Not carried by ia-sync: a NEW host needs
+`git config --global user.name hruzam; git config --global user.email hruzam.imago@gmail.com`.
+Past commits keep their author. GitHub links gmail commits only if gmail is on the account.
 
 ## HOME — 2026-12-09 · claude-seniorDev · sublime-keymap recipe repointed to Nablarva; receipt 1.4
 
