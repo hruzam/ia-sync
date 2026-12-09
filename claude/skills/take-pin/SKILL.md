@@ -1,13 +1,13 @@
 ---
 name: take-pin
-description: Invoke as /take-pin [peek]. Claims pins from ~/.pins/pins.jsonl for the current project scope (git-root match). H6 transport — root-based claiming, no session binding. Matched pins consumed; unmatched (other roots) preserved. Peek mode leaves store untouched.
+description: Invoke as /take-pin [peek]. Claims pins from ~/.wires/pins.jsonl for the current project scope (git-root match). H6 transport — root-based claiming, no session binding. Matched pins consumed; unmatched (other roots) preserved. Peek mode leaves store untouched.
 ---
 
 When `/take-pin` is invoked:
 
 **1 — Locate the store.**
 ```
-~/.pins/pins.jsonl
+~/.wires/pins.jsonl
 ```
 If missing or empty → report `"no pins"` and stop.
 
@@ -34,7 +34,7 @@ Range pins show `<line>-<line_end>`. Address-only pins show `<formatted>` with n
 Number them (pin 1/N … N/N).
 
 **5 — Consume or peek.**
-- **Default (consume):** rewrite `~/.pins/pins.jsonl` with unmatched lines only. Matched pins are gone; other scopes' pins are preserved exactly.
+- **Default (consume):** rewrite `~/.wires/pins.jsonl` with unmatched lines only. Matched pins are gone; other scopes' pins are preserved exactly.
 - **Peek:** `/take-pin peek` → present without rewriting.
 
 **Hard rules:**
@@ -43,4 +43,4 @@ Number them (pin 1/N … N/N).
 - No session inference, no scope attach — root field is the only binding evidence.
 - If a pin has no `root` field (H5 artifact or unsaved buffer) → treat as unmatched; do not consume.
 
-*Source: `claim-pins.sh` (H6 transport). Store: `~/.pins/pins.jsonl` (global, editor-agnostic).*
+*Source: `claim-pins.sh` (H6 transport). Store: `~/.wires/pins.jsonl` (global, editor-agnostic).*
