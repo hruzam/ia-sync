@@ -72,3 +72,5 @@ Archivalia registry — retired identities, reusable evidence and recovery: [ARC
 - `tunnel-upgrade-01-parametrization` · gate: a preset named in `zsh/registries/tunnel.json` opens a
   tunnel thread whose sandbox AND reasoning effort demonstrably match that preset, proven by one live
   turn (`tun status` + one `tun ask`) · `/home/hruzam/ia-sync/.dev/session/tunnel-upgrade-01-parametrization/STATUS.md`
+
+- `machine-guides-01-reverify` · gate: Majkee accepts the home, office and monitor machine guides, reverified serially from their live hosts (home, then office, then monitor) — every claim verified, replaced by a pointer to its authoritative home, or marked unknown; one shared shape with verified, half_life_days and verify_cmd; home's STALE banner retired; the host-journal pointer intact. · `/home/hruzam/ia-sync/.dev/session/machine-guides-01-reverify/STATUS.md`
