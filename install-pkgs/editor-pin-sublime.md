@@ -7,7 +7,7 @@ source:       ~/unikuklatrix/nablarva/toolbox/editor-pin/ (nablarva core 39534b2
               the markdown-preview and sublime-keymap recipes still read that old folder and are untouched here)
 built:        2026-07-17 (H5) · v1.1 deployed 2026-07-18 · v1.2 2026-12-08: range pins stored low→high · v1.3: editor_pin reloads pin_core
 version:      1.3
-hosts:        home
+hosts:        home monitor
 automation:   manual
 src-root:     ~/unikuklatrix/nablarva/toolbox/editor-pin
 ```

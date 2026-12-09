@@ -28,6 +28,19 @@ SSH naming (no fix needed): logical names `office`/`home` don't resolve on monit
 Only home carries a hand-made `~/.ssh/config` (`Host office`), untracked drift, left alone.
 Instruction budget WARN: ia-sync claude 232/200, codex 313/200; nablarva codex 206/200.
 
+Later same session. Monitor nablarva was a single-branch clone (`core` only), so agent branches
+never arrived; widened with `git remote set-branches origin '*'` (private-sync, relay-tests now seen).
+Private `~/.local` cargo (Majkee's word per entry, host monitor, home→monitor): staging engine
+`_staging/private-copy/` + a HOME-OWNED registry `~/unikuklatrix/nablarva/.private-copy/registry.json`
+(hosts home+monitor only, both rows `approved_by`, hidden per host via `.git/info/exclude`, never
+committed), carried byte-identical by private-rsync. Office holds no registry, so it cannot receive.
+No cherry-pick of nablarva `private-sync`. `continuity` on home chmod'ed 700/600 on Majkee's word
+(engine refused `MODE` on 755/644). Applied: run-evidence 964 nodes/3.76 MB, continuity-builders
+18 nodes; re-dry = all existing. Sublime: `monitor` added to `sublime-keymap` and
+`editor-pin-sublime` hosts; fresh keymap copied, editor-pin 1.3 installed (hashes OK, `~/.wires`
+created). Not yet `run.sh mark`ed — waits for Majkee's in-Sublime `True True` check. `alt+m`
+inert on monitor: no MarkdownPreview (`markdown-preview-settings` targets home/office only).
+
 ## HOME — 2026-12-09 · claude-seniorDev · sublime-keymap recipe repointed to Nablarva; receipt 1.4
 
 team-X4 crawl slice found `install-pkgs/sublime-keymap.md` still reading the old
