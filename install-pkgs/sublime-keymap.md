@@ -1,7 +1,7 @@
 # sublime-keymap — install task
 
 ```
-version:    1.4
+version:    1.5
 hosts:      home office monitor
 automation: manual
 src-root:   ~/unikuklatrix/nablarva/toolbox/editor-pin
@@ -26,6 +26,13 @@ This file is the single canonical keymap for both machines — it merges:
 ---
 
 ## History / why this task exists
+
+### Plain numpad digits unbound — 2026-12-09 (v1.5, nablarva 7f76fca)
+
+The plain `keypad1`–`keypad9` → movement bindings (v1.0 below) stole the digits whenever NumLock
+was on: the numpad typed nothing on every host. Removed them; all `ctrl+`, `shift+` and
+`ctrl+shift+keypad*` combos stay. NumLock on → digits; NumLock off → the system already sends
+Home/End/arrows/PgUp/PgDn. If the numpad moves the cursor instead of typing, press NumLock.
 
 ### Numpad regression — 2026-07-30 (pad.1-arch-repair.md)
 

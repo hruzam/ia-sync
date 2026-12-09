@@ -59,6 +59,10 @@ MarkdownPreview installed, `markdown-preview-settings` 1.1 now targets monitor (
 Instruction budgets (Majkee approved the trims): ia-sync AGENTS.md 196→164 (host-detection section condensed, history
 left to git log) → claude 200/200; codex/AGENTS.md 117→108, wording only → nablarva codex 200/200.
 ia-sync codex stays over (272) by decision. G7 promotion reminder: Google Calendar 2026-12-10 09:00 Prague.
+G1-proof reminder: Google Calendar today 15:50 Prague (no wake timer exists for the owner).
+editor-pin verified on monitor (`True True`, marked 1.3). Numpad fix: plain keypad1–9 bindings removed from
+the canonical keymap (nablarva 7f76fca, sublime-keymap 1.5), installed on monitor+home, marked; office has
+no Sublime keymap. Home's 2 finished, unpushed nablarva commits (9c0f918, 0dc6da2) pushed as-is first.
 
 ## HOME — 2026-12-09 · claude-seniorDev · sublime-keymap recipe repointed to Nablarva; receipt 1.4
 
