@@ -69,6 +69,10 @@ clones keep their `harness-check (<host>)` name, email now gmail. Old ~/.gitconf
 ~/.local/state/ia-sync/gitconfig.bak-20261209 on home/office. Not carried by ia-sync: a NEW host needs
 `git config --global user.name hruzam; git config --global user.email hruzam.imago@gmail.com`.
 Past commits keep their author. GitHub links gmail commits only if gmail is on the account.
+GitHub: gmail already verified on the account; API confirms gmail and hotmail commits both attribute to
+`hruzam`. SSH to GitHub authenticates as hruzam on all three hosts. Monitor gained gh (github-cli 2.104,
+Majkee's browser login): git_protocol set to ssh and gh's https credential helper removed to match
+home/office; its token adds `workflow` to repo/gist/read:org.
 
 ## HOME — 2026-12-09 · claude-seniorDev · sublime-keymap recipe repointed to Nablarva; receipt 1.4
 
