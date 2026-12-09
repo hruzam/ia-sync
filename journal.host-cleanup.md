@@ -75,6 +75,10 @@ GitHub: gmail already verified on the account; API confirms gmail and hotmail co
 Majkee's browser login): git_protocol set to ssh and gh's https credential helper removed to match
 home/office; its token adds `workflow` to repo/gist/read:org.
 Fresh Codex confirmed the final codex/AGENTS.md trims. Monitor ~/.local/share/rsync-aside dirs all 0700.
+Host journal pointers (reposoma 4072ced): each `raw.guides/machine-<host>/GUIDE.md` gains
+`## This host's journal`, pointing at this journal's `## <HOST> — …` H2s with an awk filter (team-X4 locator style;
+no per-host journal file). Monitor guide inventory rechecked in full, verified 2026-12-09.
+Home/office guides remain stale (home flagged since 2026-07-29) and need a re-verify pass on their own host.
 
 ## HOME — 2026-12-09 · claude-seniorDev · sublime-keymap recipe repointed to Nablarva; receipt 1.4
 
