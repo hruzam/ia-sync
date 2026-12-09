@@ -41,6 +41,17 @@ No cherry-pick of nablarva `private-sync`. `continuity` on home chmod'ed 700/600
 created). Not yet `run.sh mark`ed — waits for Majkee's in-Sublime `True True` check. `alt+m`
 inert on monitor: no MarkdownPreview (`markdown-preview-settings` targets home/office only).
 
+Pin collection fix: `/take-pin` read the stale `~/.pins/pins.jsonl` while editor-pin writes
+`~/.wires/pins.jsonl`, so it found no pins on every host. Source repointed (645f1b4); deployed
+on monitor (full deploy) and home (single-file copy, backup in home `~/.local/state/ia-sync/`).
+Office still has the stale skill until its next deploy. Home had two finished, unpushed commits
+(ia-sync 34e82da, nablarva d1b82db, team-X4); pushed as-is (fast-forward). Home tmux: 34
+unattached numbered group copies killed (72→38 sessions; group windows intact). Home ia-sync stash
+bc1832e dropped: everything in it was already in HEAD except the long 12-04/12-05 Cartan journal
+entries that 0e65add deliberately summarized; those are kept privately on home under
+`~/.local/state/ia-sync/journal-private/`. The `gitstatus failed` line appears only in shells
+with no terminal (agent harness); a real terminal starts clean, so no defect.
+
 ## HOME — 2026-12-09 · claude-seniorDev · sublime-keymap recipe repointed to Nablarva; receipt 1.4
 
 team-X4 crawl slice found `install-pkgs/sublime-keymap.md` still reading the old
