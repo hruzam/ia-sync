@@ -2,7 +2,7 @@
 
 ```
 version:     1.1
-hosts:       home office
+hosts:       home office monitor
 automation:  auto
 src-root:    ~/unikuklatrix/nablarva/toolbox/editor-pin
 ```

@@ -51,6 +51,11 @@ bc1832e dropped: everything in it was already in HEAD except the long 12-04/12-0
 entries that 0e65add deliberately summarized; those are kept privately on home under
 `~/.local/state/ia-sync/journal-private/`. The `gitstatus failed` line appears only in shells
 with no terminal (agent harness); a real terminal starts clean, so no defect.
+Codex had no pin skill: new `codex/skills/take-pin` (consume via Nablarva claim-pins.sh, read-only
+peek), fresh `codex exec` lists it; installed on all three hosts (office nablarva fast-forwarded
+for claim-pins.sh). Office Claude take-pin repointed too. Monitor Sublime: Package Control +
+MarkdownPreview installed, `markdown-preview-settings` 1.1 now targets monitor (installed).
+`markdown-core-patch` is obsolete on every host: Markdown lives in Lib/python314, python33 is empty.
 
 ## HOME — 2026-12-09 · claude-seniorDev · sublime-keymap recipe repointed to Nablarva; receipt 1.4
 
