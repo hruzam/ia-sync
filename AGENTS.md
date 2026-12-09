@@ -40,9 +40,7 @@ Known defects for this repo: the shared cold-start vault `~/reposoma/_cold-start
 one-shot defects) · `routines/` (recurring — an issue that fires regularly) · `archive/`
 (solved one-shot). Deliberately-deferred = a `parked` tag in the card's `assoc:`, not a
 folder. Write with the `/issue-card` skill; schema:
-`~/reposoma/raw.guides/cold-start-card/res/issue-card.md`. Do not start a local `issues/`
-folder here. (Supersedes the retired `~/reposoma/_issues/` open/parked vault — migrated to the
-fold model 2026-09-17.)
+`~/reposoma/raw.guides/cold-start-card/res/issue-card.md`. Do not start a local `issues/` folder here.
 
 ## What the seat does here
 
@@ -143,51 +141,21 @@ The global germline source is authored here: `~/ia-sync/germline/` (`agents/<slu
 `<project>/.germline/` stays that project's separate layer. The leg fails closed while `~/.germline` is
 still the old symlink (manual per-host migration — `journal.host-cleanup.md`). Rule + layout: `germline/README.md`.
 
-## Which host am I on? (resolve before planning — verified 2026-08-24)
+## Which host am I on? (resolve before planning)
 
-**Do not infer the host from documentation in this repo.** `zsh/AGENTS.md`,
-`zsh/CLAUDE.md`, and the `zsh/ai/temple-*.zsh` headers all declare `host: office` /
-`MACHINE_NAME="office"`. Those are office-authored source files describing office; they
-read as office no matter which machine you are actually on. They have already misled at
-least one session.
-
-Cheap declaration (fine when nothing depends on it):
+Never infer the host from this repo's docs: `zsh/AGENTS.md`, `zsh/CLAUDE.md` and the
+`zsh/ai/temple-*.zsh` headers are office-authored and read as office on every machine.
 
 ```bash
-echo $MACHINE_NAME          # home | office | monitor
-hostname -s                 # hruzam | hruzam-120922 | hruzam-mntr
+hostname -s                                   # resolve through machines.json
+tailscale status --json | jq -r .Self.ID      # anti-spoof factor; wins when signals disagree
+awk '/MemTotal/' /proc/meminfo                # 2nd factor vs ram_class_gb, zsh/registries/machine.<host>.json
 ```
 
-Resolve the hostname through `machines.json` and check Tailscale Self.ID when enrolled.
-The following legacy fingerprints distinguish the original pair only; monitor also has
-12 GB RAM and no native php74. Never classify all non-office hosts as home:
-
-```bash
-ls /usr/bin/php74           # native PHP availability only; absence is not identity
-command -v valet            # Valet availability only
-awk '/MemTotal/{print}' /proc/meminfo   # corroborating inventory, not host classification
-systemctl is-active nginx   # active on BOTH (Valet-linux runs nginx on office) — NOT a discriminator (corrected 2026-09-02)
-tailscale status --json | jq -r .Self.ID   # match against machines.json
-```
-
-**Retired discriminator (2026-09-18):** `ls -d ~/projects` was listed here as
-"exists = office · absent = home". It is FALSE — `~/projects` exists on home too. Do not
-reinstate it; use the php74 / valet / tailscale signals above.
-
-RAM is a hardware fingerprint (nominal class per host: `ram_class_gb` in
-`zsh/registries/machine.<host>.json`; measure with `awk '/MemTotal/' /proc/meminfo`) —
-a cheap second factor a config edit cannot fake, and independent of the PHP setup it helps
-classify (unlike `ls /usr/bin/php74`, which probes the very thing you're deciding, and flickers
-while php74 is mid-rebuild). Verified office-side 2026-09-22.
-
-The tailscale node ID remains the ultimate anti-spoof factor named in `machines.json` — prefer
-it when two signals disagree (RAM can shift on a DIMM swap; the node ID cannot).
-
-**Why it matters:** termbrana's M0 host contract is office-pinned
-(`research/evidence/host-versions.md`). The historical claim that zellij is absent on
-home conflicts with the table above; package availability alone does not lift the host pin. The phone rail (`devices/_shared/agentive-tmux.md`) forces a `tmux`
-session — **corrected 2026-09-18: tmux IS present on home (3.7c, live sessions observed),
-so that rail is not office-only.** The zellij pin is what keeps termbrana office-bound.
+`$MACHINE_NAME` is a cheap declaration only. `/usr/bin/php74`, `valet` and nginx show availability,
+not identity; `~/projects` exists on home too (retired discriminator). Never classify every
+non-office host as home. tmux is on all hosts; the zellij pin keeps termbrana office-bound
+(`research/evidence/host-versions.md`). Correction history: `git log -p AGENTS.md`.
 
 ## Home maintenance (ad-hoc seats)
 

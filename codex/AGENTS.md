@@ -52,33 +52,25 @@ once in `~/ia-sync/codex/agents/` and deploys to `~/.codex/agents/`.
 - Delegate by role contract, not by copying a project's persona card.
 - Keep project frameworks, commands, MCP usage, and domain procedure in the applicable
   `AGENTS.md`, project config, or skill; do not fork a global agent to embed them.
-- Add another global role only after a distinct task class repeats and cannot be expressed
-  by one of these roles plus a skill or bounded delegation brief.
-- `harness_builder` is the exception that maintains this runtime surface itself. It uses
-  the `codex-harness` skill, preserves cross-runtime role invariants, and confirms its
-  proposed primitive before writing to the surgical table.
-- `oraculum` has one shared scientific-strategy identity in `germline/agents/oraculum/`.
-  Its custom-agent route remains a bounded, analysis-only child for authorized consultations;
-  it never owns STATUS, delegates, implements or triggers Medusa. The operator may separately
-  select `--profile oraculum` for direct planning, scientific research and synthesis. That
-  main entry gains only the document scope and session ownership explicitly assigned by
-  the operator; it does not take over
-  Cartan's cSharp arc, canon or implementation authority.
+- Add a global role only when a repeating task class fits no role plus skill or bounded brief.
+- `harness_builder` maintains this runtime surface itself via the `codex-harness` skill,
+  preserving cross-runtime role invariants; it confirms a primitive before writing it.
+- `oraculum` (identity: `germline/agents/oraculum/`) as a child is bounded and analysis-only:
+  never owns STATUS, delegates, implements or triggers Medusa. `--profile oraculum` (direct
+  planning/research) gains only the scope the operator assigns, never Cartan's cSharp arc,
+  canon or implementation authority.
 - The controller owns synthesis and integration. Agents return evidence; they do not lock
   canon, commit, push, deploy, or operate cross-host transports unless explicitly authorized.
 
-The `$csharp` protocol is explicit-only. When @majkee invokes it, Cartan's main thread retains
-the sole navigation and STATUS pen, may re-address the same available Oraculum target across
-authorized cycles, and records the observed handle plus recovery edge. Neither the skill nor the
-agent file promises persistence, restores a lost child, or auto-spawns one.
+`$csharp` is explicit-only: on @majkee's call Cartan's main thread keeps the sole navigation and
+STATUS pen, may re-address the same available Oraculum target across authorized cycles and records
+the observed handle plus recovery edge; nothing promises persistence, restores a lost child or auto-spawns one.
 
 ## Unikuklatrix scope-group
 
-When the active repository is under `~/unikuklatrix/`, treat
-`~/unikuklatrix/nablarva/` as the central harness and resolve its current files on disk
-before acting. At present, the live locks and doing-state are under `.dev/session/`; if
-that path disagrees with a transported `session/` copy, surface the mismatch and do not
-flatten it.
+Under `~/unikuklatrix/`, `~/unikuklatrix/nablarva/` is the central harness: resolve its files on
+disk first. Live locks and doing-state are under `.dev/session/`; if a transported `session/`
+copy disagrees, surface the mismatch, do not flatten it.
 
 - Map bounded work to the global team above; do not mirror the Claude persona roster or
   create sibling-specific variants of those agents.
@@ -113,5 +105,4 @@ authority do not change when the vendor or controller changes.
 - Authentication, histories, rollout/session files, SQLite state, caches, logs, and local
   trust decisions remain host-local and never enter the portable source.
 
-Promotion follows meaning, not authorship: observation first, evidence and operator review,
-then the appropriate shared card, guide, project canon, or deployable Codex primitive.
+Promotion follows meaning, not authorship: observation → evidence + operator review → shared card, guide, canon or Codex primitive.

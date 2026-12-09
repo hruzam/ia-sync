@@ -56,6 +56,9 @@ peek), fresh `codex exec` lists it; installed on all three hosts (office nablarv
 for claim-pins.sh). Office Claude take-pin repointed too. Monitor Sublime: Package Control +
 MarkdownPreview installed, `markdown-preview-settings` 1.1 now targets monitor (installed).
 `markdown-core-patch` is obsolete on every host: Markdown lives in Lib/python314, python33 is empty.
+Instruction budgets (Majkee approved the trims): ia-sync AGENTS.md 196→164 (host-detection section condensed, history
+left to git log) → claude 200/200; codex/AGENTS.md 117→108, wording only → nablarva codex 200/200.
+ia-sync codex stays over (272) by decision. G7 promotion reminder: Google Calendar 2026-12-10 09:00 Prague.
 
 ## HOME — 2026-12-09 · claude-seniorDev · sublime-keymap recipe repointed to Nablarva; receipt 1.4
 
