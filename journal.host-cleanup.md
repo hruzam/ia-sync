@@ -55,7 +55,8 @@ Codex had no pin skill: new `codex/skills/take-pin` (consume via Nablarva claim-
 peek), fresh `codex exec` lists it; installed on all three hosts (office nablarva fast-forwarded
 for claim-pins.sh). Office Claude take-pin repointed too. Monitor Sublime: Package Control +
 MarkdownPreview installed, `markdown-preview-settings` 1.1 now targets monitor (installed).
-`markdown-core-patch` is obsolete on every host: Markdown lives in Lib/python314, python33 is empty.
+`markdown-core-patch` is NOT needed on home/monitor (Sublime 4.4215, Markdown in Lib/python314) but IS still needed
+on office (Sublime 4.4200, Markdown in Lib/python33): task kept, scope note added (corrected same day).
 Instruction budgets (Majkee approved the trims): ia-sync AGENTS.md 196→164 (host-detection section condensed, history
 left to git log) → claude 200/200; codex/AGENTS.md 117→108, wording only → nablarva codex 200/200.
 ia-sync codex stays over (272) by decision. G7 promotion reminder: Google Calendar 2026-12-10 09:00 Prague.
@@ -73,6 +74,7 @@ GitHub: gmail already verified on the account; API confirms gmail and hotmail co
 `hruzam`. SSH to GitHub authenticates as hruzam on all three hosts. Monitor gained gh (github-cli 2.104,
 Majkee's browser login): git_protocol set to ssh and gh's https credential helper removed to match
 home/office; its token adds `workflow` to repo/gist/read:org.
+Fresh Codex confirmed the final codex/AGENTS.md trims. Monitor ~/.local/share/rsync-aside dirs all 0700.
 
 ## HOME — 2026-12-09 · claude-seniorDev · sublime-keymap recipe repointed to Nablarva; receipt 1.4
 

@@ -9,6 +9,10 @@ src-root:    ~/www/elements-factory/applications-in-common
 
 ---
 
+> **Python 3.3 only (checked 2026-12-09).** Needed where Sublime keeps Markdown in `Lib/python33`
+> (office, Sublime 4.4200). Not needed where Markdown lives in `Lib/python314` (home and monitor,
+> Sublime 4.4215): there `core.py` is absent and the check below refuses, which is correct.
+
 ## What this installs
 
 A targeted patch to `~/.config/sublime-text/Lib/python33/markdown/core.py`
