@@ -1,7 +1,7 @@
 ---
 name: doc-locate
 description: "Write documents by passage; resolve or lint document anchors and row locators before sending a reader there."
-stamp: d1c3b874
+stamp: f11a4792
 ---
 
 # doc-locate — point at the passage, not the file
@@ -42,6 +42,8 @@ working directory by default), one `- **path** — label` row per md/json/yaml f
 listed; they load at startup. Labels come from the file itself: markdown description/H1 (or its `@import`), JSON `description` /
 `_meta.role` / `_readme`, YAML `description:` / first comment. `(no label)` rows are GEO gaps for the file's owner. Needs Python 3. Scope roots that are symlinks are refused (exit 5). Each tree is scanned to depth 4,
 and the stderr summary states that bound; deeper files are not listed.
+
+**Launch path.** For `--geo`, use the real `scripts/locate.sh` path with `geo_label.py` beside it.
 
 **Authority: read only.** It prints text from the named file; it never edits.
 

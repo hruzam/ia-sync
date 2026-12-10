@@ -18,6 +18,7 @@
 # Exit: 0 found/clean · 2 usage · 3 anchor or row missing or not unique (nothing printed) · 4 lint or pointer problems found ·
 #       5 map scan incomplete (find or read error). Code blocks: ``` and ~~~ fences are skipped everywhere.
 set -uo pipefail
+SELF="$(cd "$(dirname "$0")" && pwd -P)/$(basename "$0")"   # absolute; recursive calls and helpers survive a cd
 usage() { echo 'usage: locate.sh "<path> · ## <H2> · row \"<label>\"" | locate.sh <path> "## <H2>" [label] | locate.sh --check <path>' >&2; exit 2; }
 
 lint() {
@@ -41,7 +42,7 @@ pointers() {
     loc="${span:1:${#span}-2}"
     [[ $loc == *'<'* ]] && continue
     n=$((n+1))
-    if ( cd "$root" && bash "$0" "$loc" >/dev/null 2>&1 ); then echo "ok    $loc"; else echo "MISS  $loc"; bad=$((bad+1)); fi
+    if ( cd "$root" && bash "$SELF" "$loc" >/dev/null 2>&1 ); then echo "ok    $loc"; else echo "MISS  $loc"; bad=$((bad+1)); fi
   done < <(grep -oE '`[^`]* · #{1,2} [^`]*`' "$f")
   echo "pointers: $n checked, $bad missing ($f)"
   [ $bad -eq 0 ] && exit 0 || exit 4
@@ -70,7 +71,7 @@ map() {
 
 geo() {
   local scope="${1:-both}" root="${2:-$PWD}" here lbl n=0 weak=0 bad=0 rev f
-  here="$(cd "$(dirname "$0")" && pwd)"
+  here="$(dirname "$SELF")"
   case "$scope" in global|local|both) ;; *) usage ;; esac
   [ -d "$root" ] && root="$(cd "$root" && pwd -P)"
   emit() {   # emit <section title> <base dir> <file list>

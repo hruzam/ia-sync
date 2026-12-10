@@ -188,6 +188,13 @@ class Locate(unittest.TestCase):
         lp = subprocess.run(["bash", str(LOCATE), "--geo", "local", str(proj)], capture_output=True, text=True)
         self.assertEqual(lp.returncode, 5)
 
+    def test_pointers_work_with_a_relative_launcher_path(self):
+        (self.dir / "brief2.md").write_text('- see `kit.md · ## Tools · row "doorbell"`\n')
+        rel = os.path.relpath(LOCATE, self.dir)                    # launched as e.g. ../../scripts/locate.sh
+        r = subprocess.run(["bash", rel, "--pointers", "brief2.md"], capture_output=True, text=True, cwd=self.dir)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertIn("pointers: 1 checked, 0 missing", r.stdout)
+
     def test_read_only(self):
         before = {p: p.read_bytes() for p in self.dir.iterdir()}
         self.run_('kit.md · ## Tools · row "doorbell"'); self.run_("--check", "dup.md")
