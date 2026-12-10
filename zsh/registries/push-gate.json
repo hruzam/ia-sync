@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "_meta": "Declared push membership/destinations; roots come only from projects.json. Compile to protected /etc/push-gate/policy.json; this writable source is never runtime authority.",
+  "approvals": "/etc/push-gate/approvals",
+  "scanner": "/usr/local/libexec/push-gate/gitleaks",
+  "scanner_config": "/etc/push-gate/gitleaks.toml",
+  "repos": {
+    "ia-sync": {"remote": "git@github.com:hruzam/ia-sync.git", "branches": ["main"]},
+    "reposoma": {"remote": "git@github.com:hruzam/reposoma.git", "branches": ["core"]},
+    "nablarva": {"remote": "git@github.com:hruzam/nablarva.git", "branches": ["core"]},
+    "nabla-lab": {"remote": "git@github.com:hruzam/nabla-lab.git", "branches": ["core"]}
+  }
+}

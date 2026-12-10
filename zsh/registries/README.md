@@ -22,5 +22,8 @@ one into the other silently.
 - `hosts.json` — RC cross-host dispatch (host → tailnet identity). Different purpose.
 - `ai.json` — AI runtime registry (remote-control projects etc.).
 - `projects.json` — project registry. `palette.json` — palette registry.
+- `push-gate.json` — allowed publication repositories, origin URLs and branches; roots resolve
+  through `projects.json`. Program: `../../germline/programs/push-gate/README.md`.
+  This source is not runtime authority: the operator installs a protected compiled policy.
 - `autonomy-mode.json` — autonomy-mode registry. `tcr/` — per-project tree-snapshot configs.
 - `gen-temple-map.sh` — generator script (not data).

@@ -7,6 +7,7 @@
     "retired_2026-09-02": "nablarva.devenv entry removed — merged into nablarva (repo unification, majkee gavel). termbrana also merged in, as toolbox/termbrana/ under [nablarva]; it was never a registered temple project here (no local AGENTS.md/devenv twin) so no entry existed to repoint. Details: nablarva/docs/repo-unification.2026-09-02.md. Local clone quarantined to /tmp/repo-merge-2026-09-02/."
   },
   "projects": {
+    "ia-sync": "/home/hruzam/ia-sync",
     "reposoma": "/home/hruzam/reposoma",
     "subai.devenv": "/home/hruzam/www/ovum/subai.devenv",
     "reposoma.devenv": "/home/hruzam/www/ovum/reposoma.devenv",

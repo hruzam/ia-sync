@@ -14,6 +14,7 @@
 
 typeset -gA TEMPLE_PROJECT_MAP
 TEMPLE_PROJECT_MAP=(
+  [ia-sync]="/home/hruzam/ia-sync"
   [reposoma]="/home/hruzam/reposoma"
   [subai.devenv]="/home/hruzam/www/ovum/subai.devenv"
   [reposoma.devenv]="/home/hruzam/www/ovum/reposoma.devenv"

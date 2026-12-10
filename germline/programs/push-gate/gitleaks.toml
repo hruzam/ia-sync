@@ -1,0 +1,3 @@
+# Program-owned scanner policy. Runtime copy is root-owned; repo-local allowlists are ignored.
+[extend]
+useDefault = true
