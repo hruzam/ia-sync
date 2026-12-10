@@ -111,6 +111,14 @@ Host journal pointers (reposoma 4072ced): each `raw.guides/machine-<host>/GUIDE.
 no per-host journal file). Monitor guide inventory rechecked in full, verified 2026-12-09.
 Home/office guides remain stale (home flagged since 2026-07-29) and need a re-verify pass on their own host.
 
+## OFFICE — 2026-12-10 · claude-seniorDev via delta · `roster` + `pane-view` commands deployed
+
+Office ia-sync fast-forwarded `95babcc..f5b510f` (clean before the pull); nablarva already at `90bd59c` (not touched; it has one
+foreign dirty file). `deploy.sh --zsh-only` dry run had no HOLD, then the real run completed. Because office was behind, it also delivered other
+seats' committed zsh work for the first time on office: push-gate/*, `ai/keys.zsh`, `ai/temple-project-map.zsh`, `registries/{push-gate,projects}.json`,
+`guides/keyboard.md`. Verified: `cmp` live == repo for temple-roster.zsh and temple-pane-view.zsh; `roster` and `pane-view` are
+functions in a new shell; `roster help` prints.
+
 ## HOME — 2026-12-10 · claude-seniorDev · `roster` shell command (hemr POINT 55, nablarva `90bd59c`)
 
 New `zsh/ai/temple-roster.zsh` defines `roster`, which resolves the nablarva root via temple-project-map and runs
