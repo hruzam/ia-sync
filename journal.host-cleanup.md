@@ -37,7 +37,9 @@ Exact reviewed CLI blobs retained; 16 tests and all five installed modes pass;
 GEO both layers: 28 files, zero missing labels/unreadable files, depth 4.
 Houston audit clause and both GEO label repairs deployed. Kit row: nablarva `11d04e0`.
 Backup: `~/.local/state/ia-sync/doc-locate-20261210T083758Z/`. Deploy-time MAP remains
-deferred. Use the documented absolute launcher path for `--pointers`.
+deferred. Relative-launcher fix `34d76d6` is now deployed on home: 17 tests pass;
+installed relative/absolute/symlink `--pointers` and all five modes verified.
+Controller stamp `f11a4792`; for `--geo`, launch the real script with its helper beside it.
 
 ## MONITOR — 2026-12-09 · Claude (Trajectory) · freshen repos, .majkee copy, deploy
 
