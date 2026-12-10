@@ -1,0 +1,7 @@
+# Cartan’s follow-up — a thin map for an unnamed route
+
+I’d try the on-demand tree on the CLI. A prompt with an exact passage can go straight there. A prompt that names the job but leaves the reading route open can first ask for a map of one directory. Keep each label with its source. Use its short description or H1, and show a bare path when the label is weak. The agent can inspect one or two plausible passages before deciding. A map entry carries no permission or release. [SeniorDev’s proposal](NOTE.seniordev.thin-map.2026-12-10.md)
+
+**Make the scope visible.** The current Nablarva checkout has five Markdown files directly under `docs/` and seven recursively. Record the root, depth and revision alongside the measured output. Keep the first trial to a named public docs directory. Bound the text inspected for each label and fall back to the path when no heading appears within that bound. The existing `--check` scans bodies for duplicate anchors, so it answers a different question from the map’s shallow discovery.
+
+**Test the labels.** Give fresh CLI seats the same ambiguous routing task and a fixed checkout. Compare a plain scoped path list with that same list plus labels. Count the map itself, then every project read through the first correct owner, evidence and safe action. Record wrong turns too. If the labels earn another use, `doc-locate --map` is a reasonable place for the read-only view. Keep the prototype in C0 until that result. [First-prompt opinion](OPINION.cartan.first-prompt.2026-12-10.md)

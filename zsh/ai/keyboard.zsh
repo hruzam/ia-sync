@@ -121,7 +121,7 @@ alias temple-cs-manage="zsh ~/.config/zsh/ai/temple-cs-manage.zsh"
 # Direct call:  tree-snapshot <project-name>
 # Configs:      ~/.config/zsh/registries/tcr/tcr.<project>.json
 # Agents:       zsh -c "source ~/.config/zsh/ai/base.zsh && tree-snapshot <project>"
-# Guide:        ~/.config/zsh/guides/toolbox.tree-converter.md
+# Map rows:     ~/ia-sync/zsh/AGENTS.md (ai/temple-tree.zsh, ai/tree-converter.sh, registries/tcr/)
 #
 # temple-help: body in claude.zsh (sourced via base.zsh PARTITION 7)
 alias temple-help='_temple_help'
