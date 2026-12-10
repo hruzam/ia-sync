@@ -38,6 +38,7 @@ guides/claviature.global.spec.md.`
 | `keys` | the derived global panel itself (bare, like `g`) | — (P12) |
 | `project-` | project-map surface (paths · git status · batch commit · fzf picker) | — (P15) |
 | `zenith-` | zsh config RAG assistant (Haiku · read-only · broken-wiring log) | — (P16) |
+| `push-gate-` | review/install/list/revoke exact approval receipts; read confirmations (`../push-gate/`, loaded by system signpost) | sudo for receipt install/removal only |
 
 > The machine-readable twin of this table lives in `ai/keys.zsh` (family + singles maps,
 > gavel C). New family = one line there; unregistered keys surface in UNSORTED.
@@ -67,6 +68,19 @@ guides/claviature.global.spec.md.`
 
 Harness: `harness-stale` (base.zsh P2). Partition/engine inventory (authoritative):
 `guide-for-builder.md` §Architecture rules — point, never copy.
+
+## Push-gate approval keyboard (outside `ai/`)
+
+`system/base.zsh` P10 loads `push-gate/base.zsh`, its aliases-only keyboard and engine.
+`push-gate-approve REPO BRANCH FULL_SHA` shows every outgoing commit and the exact
+receipt, asks `[y/N]`, then uses sudo to install root-owned 0644 receipt bytes.
+`push-gate-list` shows repo/ref/tip/count; `push-gate-revoke FULL_SHA` confirms before
+sudo removal; `push-gate-log [N]` reads the last N confirmations (default 20).
+Use the ordinary user, in a registered worktree for approval. Approval reads the
+current local `origin/BRANCH` tracking ref; fetch beforehand when needed. A cancel
+writes nothing. The push gate independently rechecks the remote and exact set.
+No install alias: first host installation still follows `../../install-pkgs/push-gate.md`
+in the ia-sync source. Details and qualification limits: `../push-gate/README.md`.
 
 ## Agent invocation form
 

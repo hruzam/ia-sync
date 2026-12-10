@@ -10,6 +10,27 @@
 
 ---
 
+## HOME — 2026-12-10 · Cartan / ing-germline · push-gate source and approval keyboard
+
+G09: zsh instruction consolidation `87fabee` (CLAUDE imports AGENTS only). G11:
+push-gate source `183ddc0`, audited correction `0489d0f`; final source PASS is
+Nablarva `.dev/session/eSharp/_bus/in.germline.5.auditor.return.md`, reported to guides.
+Root installation, actual protected-receipt run, native hook and second-login reading
+remain unqualified; no login or root policy was changed.
+
+G12: standalone `zsh/push-gate/` approval keyboard, wired through shared
+`system/base.zsh` P10, plus one family-index entry in `ai/keys.zsh` (index only;
+implementation stays outside ai). All four aliases: `push-gate-approve/list/revoke/log`.
+15 focused disposable tests pass; privileged install/remove are fixtures, not sudo proof.
+Home keyboard deployed narrowly; backup `~/.local/state/ia-sync/g12-keyboard-20261210T055016Z/`.
+Fresh interactive zsh resolves all four aliases/help paths; global keys panel lists the
+family. Headless startup emits existing bindkey/gitstatus warnings; not fixed here.
+No installed protected policy exists; list fails clearly and sudo needs a password.
+Broader shell drift, including the old deployed ai/claude inventory row, is preserved.
+Office/monitor receive the shared wiring on their own next deploy; no host config edited.
+The December 6 home inbox mail still requests the separate full zsh/tailnet-warning
+qualification; that unrelated mail remains pending, not silently marked processed.
+
 ## MONITOR — 2026-12-09 · Claude (Trajectory) · freshen repos, .majkee copy, deploy
 
 Host verified (hostname + tailscale Self.ID). ia-sync/reposoma/nablarva fast-forwarded to

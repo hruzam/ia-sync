@@ -32,6 +32,7 @@ typeset -gA _KEYS_FAMILY_MAP=(
   archx          'ArchX'
   ai             'Help panels'
   project        'Project map'
+  push           'Git push approvals'
   zenith         'Zenith-ZSH (RAG assistant)'
   command        'Command Palette'
   palette        'Command Palette'

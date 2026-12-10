@@ -77,3 +77,8 @@
 # PARTITION 9: zram swap engine (cross-machine; defines only — acts on call)
 # -----------------------------------------------------------------------------
 [[ -f ~/.config/zsh/system/zram.zsh ]] && source ~/.config/zsh/system/zram.zsh
+
+# -----------------------------------------------------------------------------
+# PARTITION 10: push-gate approval keyboard (defines only; no root action on source)
+# -----------------------------------------------------------------------------
+[[ -f "${${(%):-%N}:A:h:h}/push-gate/base.zsh" ]] && source "${${(%):-%N}:A:h:h}/push-gate/base.zsh"
