@@ -178,6 +178,8 @@ Partition maps + engine inventory (authoritative): `guides/guide-for-builder.md`
 - `ai/orby.sh` — Orby researcher launcher. Dual-mode. Model: `gemini-2.5-flash`.
 - `ai/astrobley.sh` + `ai/personas/astrobley-patch.md` — RETIRED 2026-07-31 (0005 A1, chair vendor-shifted to Codex — see keyboard.zsh header). Persona quarantined from live tree 2026-09-01; script retained in repo as history.
 - `ai/temple-tree.zsh` — tree-snapshot engine (temple utilities). `tree-snapshot <project>` — resolves root via temple-project-map, runs tree-converter.sh with project config (fallback: `tcr.default.json`); stdout = JSON tree. Sourced by base.zsh PARTITION 5. Guide: `guides/toolbox.tree-converter.md`.
+- `ai/temple-roster.zsh` — `roster` function: live tmux tree, pane checklists, roster substrate, checked layout plans. Resolves the nablarva root via temple-project-map; engine `toolbox/roster/roster`. Sourced by `base.zsh` beside temple-pane-view.
+- `ai/temple-pane-view.zsh` — `pane-view` function: watch one tmux pane live, read only, locally or `--host <alias>`. Resolves the nablarva root via temple-project-map; engine `toolbox/pane-view/pane-view.sh`. Sourced by `base.zsh` beside temple-tree.
 - `ai/tree-converter.sh` — Node.js tree formatter (zero npm deps). Crawls CWD, outputs JSON/YAML. Flag: `-c <config.json>`. Called by temple-tree.zsh; also callable directly.
 - `registries/tcr/` — per-project tree-snapshot configs. Naming: `tcr.<project>.json` (key = TEMPLE_PROJECT_MAP key). Fallback: `tcr.default.json` (depth 4 · JSON · gitignore-aware · `vendor/` excluded).
 

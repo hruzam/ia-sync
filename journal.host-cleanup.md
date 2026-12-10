@@ -111,6 +111,24 @@ Host journal pointers (reposoma 4072ced): each `raw.guides/machine-<host>/GUIDE.
 no per-host journal file). Monitor guide inventory rechecked in full, verified 2026-12-09.
 Home/office guides remain stale (home flagged since 2026-07-29) and need a re-verify pass on their own host.
 
+## HOME — 2026-12-10 · claude-seniorDev · `roster` shell command (hemr POINT 55, nablarva `90bd59c`)
+
+New `zsh/ai/temple-roster.zsh` defines `roster`, which resolves the nablarva root via temple-project-map and runs
+`toolbox/roster/roster` (live tmux tree; `roster help` for list/open/export/check/apply/new). It is sourced by `ai/base.zsh` beside
+temple-pane-view, with a note in `keyboard.zsh` PARTITION 10 and a row in `zsh/AGENTS.md`. `ai/claude.zsh` (ai-help panel) gets rows for
+`roster` and `pane-view`, so both reach the Alt-k palette. `palette.map` was regenerated with `palette-map-gen.py`; that also picked up
+existing committed `system/` commands (machine-show, tso text, zram-*, zsh-deploy*) that had not been regenerated. The audit has 9 older
+violations, none new. The dry run listed exactly these six files; the deploy ran on home; `cmp` live == repo; `roster` and `roster help` run in
+a new shell. Office: after its nablarva pull (now `1aaf3c1`, needs `90bd59c`) + `deploy.sh --zsh-only`.
+
+## HOME — 2026-12-10 · claude-seniorDev · `pane-view` shell function (wired like tree-snapshot)
+
+New `zsh/ai/temple-pane-view.zsh` defines `pane-view`, which resolves the nablarva root via temple-project-map and runs
+`toolbox/pane-view/pane-view.sh` (watch one tmux pane live, read only; `--host office %N`). It is sourced by `ai/base.zsh` beside
+temple-tree, with a note in `ai/keyboard.zsh` PARTITION 10 and a map row in `zsh/AGENTS.md`. `deploy.sh --zsh-only --dry-run` listed exactly
+these four files (harness.timer already enabled and active); the real deploy ran on home; `cmp` live == repo; `pane-view` resolves in a new
+shell. Office and monitor: next ordinary pull + `deploy.sh --zsh-only` (needs a nablarva checkout with `toolbox/pane-view/`).
+
 ## HOME — 2026-12-09 · claude-seniorDev · sublime-keymap recipe repointed to Nablarva; receipt 1.4
 
 team-X4 crawl slice found `install-pkgs/sublime-keymap.md` still reading the old

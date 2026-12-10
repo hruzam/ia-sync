@@ -123,6 +123,12 @@ alias temple-cs-manage="zsh ~/.config/zsh/ai/temple-cs-manage.zsh"
 # Agents:       zsh -c "source ~/.config/zsh/ai/base.zsh && tree-snapshot <project>"
 # Map rows:     ~/ia-sync/zsh/AGENTS.md (ai/temple-tree.zsh, ai/tree-converter.sh, registries/tcr/)
 #
+# pane-view: function defined in temple-pane-view.zsh (sourced via base.zsh, beside tree-snapshot)
+# Direct call:  pane-view --host office %N   ·   pane-view --local %N   (Ctrl-c stops)
+#
+# roster: function defined in temple-roster.zsh (sourced via base.zsh, beside pane-view)
+# Direct call:  roster  (live tree)   ·   roster help   (list, open, export, check, apply, new)
+#
 # temple-help: body in claude.zsh (sourced via base.zsh PARTITION 7)
 alias temple-help='_temple_help'
 

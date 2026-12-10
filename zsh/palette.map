@@ -37,6 +37,7 @@ ai	keys	print the derived claviature panel (live functions/aliases by family)	ai
 ai	mail-pick	(alias: mail-pick) destination picker + preview	ai/temple-mail-switch.zsh
 ai	palette-help	this panel	ai/command-palette.zsh
 ai	palette-refresh	manual rebuild of the command map	ai/command-palette.zsh
+ai	pane-view	Watch one tmux pane live, read only; --host <ssh-alias> for another host	ai/temple-pane-view.zsh
 ai	pinkeys	live chord → command table from the installed Sublime keymap	ai/claude.zsh
 ai	project-commit-all	interactive day-phase batch commit across all projects	ai/temple-project-surface.zsh
 ai	project-git-status	git state for every project: dirty/clean · ↓behind ↑ahead · branch	ai/temple-project-surface.zsh
@@ -47,6 +48,7 @@ ai	rc-nabla	Start or attach Remote Control session: Nabla Lab	ai/keyboard.zsh
 ai	rc-reposoma	Start or attach Remote Control session: Reposoma	ai/keyboard.zsh
 ai	rc-status	Show all RC projects and their tmux session status	ai/keyboard.zsh
 ai	rc-stop	Stop a running RC tmux session (freya|reposoma|nabla-lab)	ai/claude.zsh
+ai	roster	Who runs where: live tmux tree; roster help for lists and layout plans	ai/temple-roster.zsh
 ai	run	subshell would never reach the caller's variables).	ai/tunnel-codex.selftest.zsh
 ai	run_split	(no help line)	ai/tunnel-codex.selftest.zsh
 ai	temple-cs-manage	cold-start vault manager — TUI (same as cs-palette) + CLI: --list/--to-card/--to-archive/--to-routines	ai/keyboard.zsh
@@ -137,6 +139,7 @@ system	composer8	Composer on PHP 8+	system/home.php-composer.zsh
 system	db-reach	tunnel peer MariaDB → 127.0.0.1:3307 (default)	system/tailscale.zsh
 system	db-reach-down	close the db-reach tunnel	system/tailscale.zsh
 system	hasz	random 21-char hex token	system/keyboard.zsh
+system	machine-show	pretty-print this host's declared registry	system/machine.zsh
 system	msrc	search www tree · arg = pattern	system/shell.zsh
 system	mygrep	recursive grep with line numbers	system/keyboard.zsh
 system	ord	list newest last	system/keyboard.zsh
@@ -158,7 +161,7 @@ system	ts-push	push same-path file to peer (mirror copy)	system/tailscale.zsh
 system	ts-umount	unmount a ts-mount point · default: ~/mnt/\$TAILSCALE_PEER (auto daemon-kill if wedged)	system/tailscale.zsh
 system	ts-web	open login.tailscale.com/admin/machines	system/tailscale.zsh
 system	tsip	my tailscale IP (100.x.x.x)	system/keyboard.zsh
-system	tso	ssh with pre-connect status line	system/tailscale.zsh
+system	tso	ssh with status; bare tso offers a peer	system/tailscale.zsh
 system	tsp	ssh to peer (fast, no header)	system/tailscale.zsh
 system	tsping	ping peer · default: \$TAILSCALE_PEER	system/tailscale.zsh
 system	tss	raw status table	system/keyboard.zsh
@@ -166,3 +169,9 @@ system	web-reach	SOCKS v5 proxy at 127.0.0.1:1080 via peer	system/tailscale.zsh
 system	web-reach-down	close the web-reach proxy	system/tailscale.zsh
 system	web-reach-firefox	open isolated Firefox through peer	system/tailscale.zsh
 system	zombie-sweep	list zombies + live orphan children · -k to kill the killable ones	system/shell.zsh
+system	zram-help	command panel for this engine	system/zram.zsh
+system	zram-revert	remove config + swapoff (confirms)	system/zram.zsh
+system	zram-set	keys: size=4096|4G algo=zstd prio=100	system/zram.zsh
+system	zram-st	status: swap, zramctl, memory, tunables, config	system/zram.zsh
+system	zsh-deploy	(no help line)	system/keyboard.zsh
+system	zsh-deploy-check	(no help line)	system/keyboard.zsh

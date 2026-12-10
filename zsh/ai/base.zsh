@@ -47,6 +47,10 @@ alias adr-guard="zsh ${HOME}/.config/zsh/ai/adr-guard.zsh"
 # -----------------------------------------------------------------------------
 # tree-snapshot: project file-tree as JSON; configs in registries/tcr/
 [[ -f ~/.config/zsh/ai/temple-tree.zsh ]] && source ~/.config/zsh/ai/temple-tree.zsh
+# pane-view: watch one tmux pane live, read only, here or over SSH (engine in nablarva toolbox)
+[[ -f ~/.config/zsh/ai/temple-pane-view.zsh ]] && source ~/.config/zsh/ai/temple-pane-view.zsh
+# roster: who runs where in tmux; checklists; layout plans (engine in nablarva toolbox)
+[[ -f ~/.config/zsh/ai/temple-roster.zsh ]] && source ~/.config/zsh/ai/temple-roster.zsh
 
 # -----------------------------------------------------------------------------
 # PARTITION 6: Project devenv transport engine

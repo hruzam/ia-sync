@@ -106,6 +106,8 @@ keyboard.zsh — AI interactive surface (Gemini + Claude Code RC)
   tree-snapshot <project>  Project file tree as JSON (depth 4 · .gitignore-aware)
                            Configs: ~/.config/zsh/registries/tcr/tcr.<project>.json
                            Agents:  zsh -c "source ~/.config/zsh/ai/base.zsh && tree-snapshot <project>"
+  pane-view [opts] %N      Watch one tmux pane live, read only; --host <ssh-alias> for another host
+  roster [help]            Who runs where: live tmux tree; roster help for lists and layout plans
 
   ── Project devenv transport ─────────────────────────────────────────────────
   devenv-help    full devenv key listing (bo-sync, bo-deploy, fr-sync, fr-deploy …)
