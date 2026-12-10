@@ -5,6 +5,33 @@
 Operator's personal machine-layer shell config. Agents read this for host/resource facts.
 Do NOT bind its absolute paths into any project's consumer surface (doctrine §4.7).
 
+## Direct-work rules (this folder)
+
+This is machine-layer maintenance, not a temple project: no project-flow or phases;
+use quick surgical sessions. The deployed `~/.config/zsh/` tree on office is not a
+standalone Git repo. Changes take effect through the next shell after deployment;
+cross-machine changes travel through ia-sync deploy. Each host's seat owns its side.
+
+1. This AGENTS.md is the scope's map — trust disk + map over memory; if you move or
+   add files, update the map in the same session.
+2. **Temple family is GATED:** `ai/temple-*.zsh`, `ai/temple-*.hook`, `ai/base.zsh`
+   (signpost), `ai/adr-guard.*` — no edits without a temple gate (decision 0009;
+   `ai/README.md` dev rule 1). Draft + mail the temple instead.
+3. **Verify-real-trigger (0009 L5):** for anything with a systemd/hook/cron trigger,
+   follow the detailed verify-real-trigger rule below; a hand-run alone is insufficient.
+4. `.env/` = secrets. Never read, print, or copy contents.
+5. **Guides are the operator's memory:** any user-facing change lands or extends a
+   guide in `guides/`. Machine surface keeps factory-standard naming; metaphor stays
+   in the culture layer. Index + writer convention: `guides/index.md`.
+
+## Where things are decided
+
+- Canon, decisions, mail, seats: the temple → `/home/hruzam/reposoma` (route by seat
+  via its AGENTS.md). Send mail from here with `temple-mail <origin>:<agent> <scope> …`
+  (guide: `guides/guide-temple-mail.md`; picker: `temple-mail-switch`).
+- A change here that needs a decision: draft it, mail `reposoma:houston` — do NOT lock
+  from this seat.
+
 ---
 
 ## Contract this folder exposes
