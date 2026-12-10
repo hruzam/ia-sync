@@ -31,6 +31,14 @@ Office/monitor receive the shared wiring on their own next deploy; no host confi
 The December 6 home inbox mail still requests the separate full zsh/tailnet-warning
 qualification; that unrelated mail remains pending, not silently marked processed.
 
+Doc-locate landing: reviewed source `09e1e41`, loader-compatible description/stamp
+`7cd6618`; home `deploy.sh --germline-only` verified, controller stamp `d1c3b874`.
+Exact reviewed CLI blobs retained; 16 tests and all five installed modes pass;
+GEO both layers: 28 files, zero missing labels/unreadable files, depth 4.
+Houston audit clause and both GEO label repairs deployed. Kit row: nablarva `11d04e0`.
+Backup: `~/.local/state/ia-sync/doc-locate-20261210T083758Z/`. Deploy-time MAP remains
+deferred. Use the documented absolute launcher path for `--pointers`.
+
 ## MONITOR — 2026-12-09 · Claude (Trajectory) · freshen repos, .majkee copy, deploy
 
 Host verified (hostname + tailscale Self.ID). ia-sync/reposoma/nablarva fast-forwarded to
