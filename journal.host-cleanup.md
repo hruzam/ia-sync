@@ -111,6 +111,14 @@ Host journal pointers (reposoma 4072ced): each `raw.guides/machine-<host>/GUIDE.
 no per-host journal file). Monitor guide inventory rechecked in full, verified 2026-12-09.
 Home/office guides remain stale (home flagged since 2026-07-29) and need a re-verify pass on their own host.
 
+## MONITOR — 2026-12-10 · claude-seniorDev via delta · `roster` + `pane-view` commands deployed
+
+On `hruzam-mntr`, both checkouts were clean before and fast-forwarded: nablarva `7f76fca..90bd59c` (brings `toolbox/roster/`), ia-sync
+`95babcc..fffb011`. `deploy.sh --zsh-only`: the dry run had no HOLD (`config.monitor.zsh → config.zsh` same); the real run completed (config.zsh backup
+kept). As on office, it also delivered other seats' committed zsh work for the first time here: push-gate/*, `ai/keys.zsh`,
+`ai/temple-project-map.zsh`, `registries/{push-gate,projects}.json`, `guides/keyboard.md`, `system/base.zsh`. Verified independently: `cmp`
+live == repo; `roster` and `pane-view` are functions in a new shell; `roster help` prints. All three hosts now carry both commands.
+
 ## OFFICE — 2026-12-10 · claude-seniorDev via delta · `roster` + `pane-view` commands deployed
 
 Office ia-sync fast-forwarded `95babcc..f5b510f` (clean before the pull); nablarva already at `90bd59c` (not touched; it has one
