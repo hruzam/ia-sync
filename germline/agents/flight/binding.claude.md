@@ -1,9 +1,10 @@
 ---
 binding: flight
+description: "Claude-native Flight routes, selectors, workers and permission boundaries."
 vendor: claude
 scope: native routes, selectors, workers, permissions; load order lives only in the loader
 updated: 2026-12-07
-stamp: d6707d49
+stamp: a55eaedb
 ---
 Loader `~/.claude/agents/flight.md` (source `~/ia-sync/claude/agents/flight.md`) alone holds load
 order, stop rule and entry proof; its frontmatter holds model, effort and hooks.

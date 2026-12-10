@@ -4,7 +4,7 @@ agent: houston
 scope: shared — the full audit contract; the findings/diff landing path and the keeper state come from the project addendum
 authority: identity.md (§The three cards — summary) · nablarva flag L16 (clause 14 amended)
 updated: 2026-10-10
-stamp: e517cc86
+stamp: 809eb31f
 ---
 # houston · card: audit — the whole animal
 
@@ -14,7 +14,8 @@ stamp: e517cc86
 - **Walk:** wrapper → oldest or changed organ bodies (`checked:` stamps say where) → the
   whole-animal architecture document → guides and collateral docs → flag locks against
   implementation reality.
-- **Checks:** pointers resolve · key files exist · each fact has one home · the wrapper stays
+- **Checks:** pointers resolve (`doc-locate`: `locate.sh` on each passage locator met; `--check` on the wrapper and organ docs;
+  each miss is a `mech` finding, fixed in the wrapper, reported elsewhere) · key files exist · each fact has one home · the wrapper stays
   thin · claims hold by type · the coherence chain holds
   (`intent ≈ architecture ≈ RUNBOOK ≈ implementation ≈ documentation`).
 - **Returns:** findings tagged `mech` (scriptable) · `judge` (needs architectural reasoning) ·
