@@ -1,7 +1,7 @@
 ---
 name: doc-locate
-description: "Write documents a reader can enter by passage; resolve or lint a path · ## H2 · row locator before sending a reader there."
-stamp: 745ec5ac
+description: "Write documents by passage; resolve or lint document anchors and row locators before sending a reader there."
+stamp: d1c3b874
 ---
 
 # doc-locate — point at the passage, not the file
