@@ -1,4 +1,4 @@
-#!/usr/bin/python3
+#!/usr/bin/python3 -I
 """Registry/receipt-controlled, non-force Git publication. Runs as the caller, never sudo."""
 import argparse
 from datetime import datetime, timezone
@@ -7,9 +7,11 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import stat
 import subprocess
 import sys
+import tempfile
 
 POLICY = Path('/etc/push-gate/policy.json')
 LOG = Path('/var/log/push-gate/attempts.jsonl')
@@ -64,9 +66,10 @@ class Gate:
                         GIT_NO_REPLACE_OBJECTS='1', LC_ALL='C')
         self.base = None
 
-    def run(self, args, data=None, timeout=120, failure_code=32):
+    def run(self, args, data=None, timeout=120, failure_code=32, input_stream=None):
         try:
             return subprocess.run(args, cwd=self.cwd, env=self.env, input=data,
+                                  stdin=input_stream,
                                   stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                                   timeout=timeout)
         except (OSError, subprocess.TimeoutExpired):
@@ -87,20 +90,66 @@ class Gate:
         flags = ['--config', scanner_config, '--gitleaks-ignore-path', '/dev/null',
                  '--ignore-gitleaks-allow', '--redact=100', '--no-banner', '--exit-code', '31']
         result = self.run([scanner, 'git', *flags,
-                           '--log-opts=--no-ext-diff --no-textconv --diff-merges=separate '
+                           '--log-opts=--text --no-color --no-ext-diff --no-textconv --diff-merges=separate '
                            + self.base + '..' + tip, str(self.cwd)], timeout=600)
         if result.returncode:
             fail(31 if result.returncode == 31 else 32,
                  'secret scan refused — review every outgoing commit; do not print findings')
-        # Git patch scanning does not substitute for checking messages and names.
-        for commit in outgoing:
-            metadata = self.git('show', '-s', '--format=%B', commit)
-            names = self.git('diff-tree', '--root', '-m', '--no-commit-id',
-                             '--name-only', '-r', '-z', commit)
-            result = self.run([scanner, 'stdin', *flags], metadata + b'\n' + names)
+        # A neutral stdin stream bypasses filename allowlists without altering the
+        # upstream detector rules. Read immutable objects, never worktree files or
+        # symlink targets; cache blob IDs across the entire outgoing set.
+        seen = set()
+        with tempfile.TemporaryFile() as stream:
+            for commit in outgoing:
+                self.append_object(stream, 'commit', commit)  # headers and message
+                raw = self.git('diff-tree', '--root', '-m', '--no-commit-id',
+                               '--raw', '--no-abbrev', '--no-renames', '-r', '-z', commit)
+                entries = raw.split(b'\0')
+                if entries[-1] == b'':
+                    entries.pop()
+                if len(entries) % 2:
+                    fail(32, 'cannot parse outgoing objects — inspect scanner inputs')
+                for index in range(0, len(entries), 2):
+                    fields = entries[index].split()
+                    if len(fields) != 5 or not fields[0].startswith(b':'):
+                        fail(32, 'cannot parse outgoing objects — inspect scanner inputs')
+                    mode, oid = fields[1], fields[3].decode('ascii')
+                    stream.write(b'\npath ' + entries[index + 1] + b'\n')
+                    if mode == b'000000' or mode == b'160000' or oid in seen:
+                        continue  # deletion or gitlink: no blob payload is published
+                    if mode not in (b'100644', b'100755', b'120000') or not OID.fullmatch(oid):
+                        fail(32, 'unrecognized outgoing object — inspect before publication')
+                    seen.add(oid)
+                    self.append_object(stream, 'blob', oid)
+            stream.seek(0)
+            result = self.run([scanner, 'stdin', *flags], input_stream=stream, timeout=600)
             if result.returncode:
                 fail(31 if result.returncode == 31 else 32,
-                     'secret scan refused — review outgoing metadata; do not print findings')
+                     'secret scan refused — review outgoing objects privately')
+            # A long newline-free span can split a match at Gitleaks' input
+            # chunk boundary. Re-read identical bytes at a different offset.
+            with tempfile.TemporaryFile() as shifted:
+                shifted.write(b'\n' * 50021)
+                stream.seek(0)
+                shutil.copyfileobj(stream, shifted)
+                shifted.seek(0)
+                result = self.run([scanner, 'stdin', *flags], input_stream=shifted, timeout=600)
+                if result.returncode:
+                    fail(31 if result.returncode == 31 else 32,
+                         'secret scan refused — review outgoing objects privately')
+
+    def append_object(self, stream, kind, oid):
+        stream.write(b'\n' + kind.encode('ascii') + b' ' + oid.encode('ascii') + b'\n')
+        stream.flush()
+        try:
+            result = subprocess.run(['/usr/bin/git', 'cat-file', kind, oid],
+                                    cwd=self.cwd, env=self.env, stdout=stream,
+                                    stderr=subprocess.PIPE, timeout=120)
+        except (OSError, subprocess.TimeoutExpired):
+            fail(32, 'cannot read immutable scan object — inspect repository')
+        if result.returncode:
+            fail(32, 'cannot read immutable scan object — inspect repository')
+        stream.write(b'\n')
 
     def validate(self, repo, branch, tip):
         config = read_json(self.policy, self.policy_uid)

@@ -62,6 +62,8 @@ registry, environment variable or repo-local allowlist supplies runtime authorit
   dry-run. No remote output, secret findings or credential details. A file lock
   serializes gate attempts. The log is a cooperative confirmation log, not a
   tamper-proof ledger against other processes of the same Unix user.
+  Invalid-input/root refusals (exit 2) and unavailable-log failures (exit 40) can
+  occur before a line can be written. A pre-fetch refusal records `base: null`.
 
 The source registry and executable source remain authoring inputs. The guides
 seat's deny rules must cover them as well as installed program/policy paths if
@@ -99,9 +101,24 @@ is no automatic integration or retry. Dirty worktrees warn and remain untouched.
 
 ## Scan coverage and limits
 
-Gitleaks scans Git patches for **all** outgoing commits, with separate parent diffs
-for merges; added-then-removed secrets are included. Every outgoing commit's
-message and changed-path metadata are additionally scanned through stdin.
+Gitleaks scans Git patches for **all** outgoing commits, with forced text/no-colour
+and separate parent diffs for merges; added-then-removed secrets are included.
+Additional filename-neutral stdin scans read raw Git objects: every outgoing
+commit's complete headers/message and changed-path metadata, plus every distinct
+new/modified blob in that outgoing history. It reads stored symlink text, never
+follows symlinks or uses worktree/textconv output. Deletions have no new blob;
+gitlink entries name external commits whose content is not pushed by this gate.
+
+Upstream path allowlists still apply to the normal Git patch pass. The raw-object
+stdin scans prevent lock files, image-named files and vendored paths from bypassing
+content detection because of those path classes. Detector regex/stopword allowlists
+remain; neither route promises to recognize every confidential value. The raw
+stream is scanned twice, at offsets 0 and 50,021 newline bytes, to mitigate observed
+chunk-boundary misses in long newline-free spans. A 180-position audit sweep and
+a deterministic boundary regression qualify this mitigation; they do not prove
+every layout or value length. Raw objects are streamed through private temporary
+files, removed on exit; each distinct blob is read once and scanned twice per push.
+The program fails closed on object-read/parser/scanner errors.
 The program supplies its protected config, disables repo-local ignore files and
 inline `gitleaks:allow`, and removes scanner/Git override environment variables.
 Replacement objects are disabled; shallow histories and legacy grafts refuse,
@@ -113,7 +130,8 @@ base-history content and arbitrary encoded/archive contents are not a full foren
 audit. Git object IDs fix the scanned source. The remote is rechecked before push;
 Git's non-fast-forward rejection remains active. A concurrent remote change after
 that recheck can still race the final command; no force/lease exception is hidden.
-Repo configuration, local hooks, SSH routing and same-user credential access are
+The installed launcher uses Python isolated mode (`-I`) to ignore caller Python
+module-path/user-site overrides. Repo configuration, local hooks, SSH routing and same-user credential access are
 not isolated by this program. Raw push cannot be called "refused" until the
 separate native hook is built and its actual launch paths are qualified.
 

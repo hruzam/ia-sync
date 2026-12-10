@@ -6,8 +6,10 @@ import secrets
 from pathlib import Path
 import subprocess
 import tempfile
+import io
 import unittest
 from unittest.mock import patch
+from contextlib import redirect_stdout, redirect_stderr
 
 SOURCE = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('push_gate', SOURCE / 'scripts/push_gate.py')
@@ -248,6 +250,134 @@ class PushGate(unittest.TestCase):
             self.refused(2, lambda: self.execute(self.base))
             git.assert_not_called()
 
+    def secret(self):
+        return 'ghp_' + secrets.token_hex(18)
+
+    def assert_leak(self, tip):
+        self.approve(tip)
+        self.refused(31, lambda: self.execute(tip, dry_run=True))
+        self.assertEqual(self.remote_tip(), self.base)
+
+    @unittest.skipUnless(SCANNER, 'real scanner required')
+    def test_local_binary_attribute_cannot_hide_text(self):
+        (self.repo / '.git/info/attributes').write_text('* -diff\n')
+        self.assert_leak(self.commit('token = "' + self.secret() + '"'))
+
+    @unittest.skipUnless(SCANNER, 'real scanner required')
+    def test_outgoing_binary_attribute_cannot_hide_text(self):
+        self.commit('*.txt binary\n', '.gitattributes')
+        self.assert_leak(self.commit('token = "' + self.secret() + '"'))
+
+    @unittest.skipUnless(SCANNER, 'real scanner required')
+    def test_remote_binary_attribute_cannot_hide_text(self):
+        self.base = self.commit('*.txt binary\n', '.gitattributes')
+        self.git('push', 'origin', 'main')
+        self.assert_leak(self.commit('token = "' + self.secret() + '"'))
+
+    @unittest.skipUnless(SCANNER, 'real scanner required')
+    def test_big_file_threshold_cannot_hide_text(self):
+        self.git('config', 'core.bigFileThreshold', '1')
+        self.assert_leak(self.commit('token = "' + self.secret() + '"'))
+
+    @unittest.skipUnless(SCANNER, 'real scanner required')
+    def test_forced_colour_cannot_hide_text(self):
+        self.git('config', 'color.ui', 'always')
+        self.assert_leak(self.commit('token = "' + self.secret() + '"'))
+
+    @unittest.skipUnless(SCANNER, 'real scanner required')
+    def test_relative_diff_config_cannot_omit_root_content(self):
+        self.git('config', 'diff.relative', 'true')
+        tip = self.commit('token = "' + self.secret() + '"')
+        (self.repo / 'sub').mkdir()
+        self.runner.cwd = self.repo / 'sub'
+        self.assert_leak(tip)
+
+    @unittest.skipUnless(SCANNER, 'real scanner required')
+    def test_lock_file_content_is_scanned(self):
+        self.assert_leak(self.commit('token = "' + self.secret() + '"', 'package-lock.json'))
+
+    @unittest.skipUnless(SCANNER, 'real scanner required')
+    def test_image_named_content_is_scanned(self):
+        self.assert_leak(self.commit('token = "' + self.secret() + '"', 'notes.png'))
+
+    @unittest.skipUnless(SCANNER, 'real scanner required')
+    def test_vendored_content_is_scanned(self):
+        (self.repo / 'vendor/github.com/fixture').mkdir(parents=True)
+        self.assert_leak(self.commit('token = "' + self.secret() + '"', 'vendor/github.com/fixture/token.txt'))
+
+    @unittest.skipUnless(SCANNER, 'real scanner required')
+    def test_binary_blob_content_is_scanned_without_following_files(self):
+        (self.repo / 'blob.png').write_bytes(b'\x00token = "' + self.secret().encode() + b'"\x00')
+        self.git('add', 'blob.png')
+        self.git('commit', '-m', 'binary fixture')
+        self.assert_leak(self.git('rev-parse', 'HEAD'))
+
+    @unittest.skipUnless(SCANNER, 'real scanner required')
+    def test_raw_input_chunk_boundary_cannot_split_a_token(self):
+        token = self.secret().encode()
+        preliminary = self.commit('placeholder', 'x.png')
+        size = int(self.git('cat-file', '-s', preliminary))
+        prefix = (len(b'\ncommit ' + preliminary.encode() + b'\n') + size + 1
+                  + len(b'\npath x.png\n') + len(b'\nblob ' + b'0' * 40 + b'\n'))
+        padding = 125000 - 20 - prefix - 1
+        (self.repo / 'x.png').write_bytes(b'A' * padding + b' ' + token + b'\n')
+        self.git('add', 'x.png')
+        tree = self.git('write-tree')
+        tip = self.git('commit-tree', tree, '-p', self.base, '-m', 'fixture update')
+        self.approve(tip, [tip])
+        original = self.runner.run
+        positions = []
+        def capture(args, *a, **k):
+            if args[0] == SCANNER and args[1] == 'stdin' and k.get('input_stream') is not None:
+                stream = k['input_stream']
+                data = stream.read()
+                stream.seek(0)
+                positions.append(data.index(token))
+            return original(args, *a, **k)
+        with patch.object(self.runner, 'run', side_effect=capture):
+            self.refused(31, lambda: self.execute(tip, dry_run=True))
+        self.assertEqual(positions[0], 124980)
+        self.assertEqual(self.remote_tip(), self.base)
+
+    @unittest.skipUnless(SCANNER, 'real scanner required')
+    def test_author_and_committer_headers_are_scanned(self):
+        self.git('config', 'user.name', self.secret())
+        self.assert_leak(self.commit('ordinary text'))
+
+    def test_shallow_and_graft_files_refuse(self):
+        tip = self.commit('approved')
+        shallow = self.repo / '.git/shallow'
+        shallow.write_text(self.base + '\n')
+        self.refused(15, lambda: self.execute(tip))
+        shallow.unlink()
+        (self.repo / '.git/info/grafts').write_text(self.base + '\n')
+        self.refused(15, lambda: self.execute(tip))
+
+    def test_mirror_mode_refuses(self):
+        self.git('config', 'remote.origin.mirror', 'true')
+        self.refused(13, lambda: self.execute(self.base))
+
+    def test_main_entry_arguments_and_valid_route(self):
+        tip = self.commit('approved')
+        self.approve(tip)
+        with patch.object(gate, 'Gate', return_value=self.runner), patch.object(self.runner, 'scan'), redirect_stdout(io.StringIO()):
+            self.assertEqual(gate.main(['sample', 'main', tip, 'fixture', '--dry-run']), 0)
+        with redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as caught:
+            gate.main(['sample', 'main', tip, 'fixture', '--force'])
+        self.assertEqual(caught.exception.code, 2)
+
+    @unittest.skipUnless(SCANNER, 'real scanner required')
+    def test_scanner_timeout_refuses(self):
+        tip = self.commit('ordinary text')
+        self.approve(tip)
+        original = subprocess.run
+        def timeout(args, *a, **k):
+            if args[0] == SCANNER:
+                raise subprocess.TimeoutExpired(args, 600)
+            return original(args, *a, **k)
+        with patch.object(gate.subprocess, 'run', side_effect=timeout):
+            self.refused(32, lambda: self.execute(tip))
+
     @unittest.skipUnless(SCANNER, 'set PUSH_GATE_TEST_SCANNER to a real Gitleaks binary')
     def test_replacement_object_cannot_hide_a_secret(self):
         token = 'ghp_' + secrets.token_hex(18)
@@ -261,6 +391,21 @@ class PushGate(unittest.TestCase):
 
 
 class Policy(unittest.TestCase):
+    def test_launcher_ignores_caller_python_module_path(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            trap = root / 'trap'
+            trap.mkdir()
+            marker = root / 'module-imported'
+            (trap / 'argparse.py').write_text('from pathlib import Path\nPath(' + repr(str(marker)) + ').touch()\nraise RuntimeError("untrusted module")\n')
+            launcher = root / 'push-gate'
+            launcher.write_bytes((SOURCE / 'scripts/push_gate.py').read_bytes())
+            launcher.chmod(0o755)
+            result = subprocess.run([str(launcher), '--help'], env=dict(os.environ, PYTHONPATH=str(trap)),
+                                    capture_output=True, timeout=10)
+            self.assertEqual(result.returncode, 0)
+            self.assertFalse(marker.exists())
+
     def test_operator_owned_system_file_is_trusted_but_writable_scratch_is_not(self):
         self.assertEqual(gate.protected('/etc/passwd'), Path('/etc/passwd'))
         with tempfile.TemporaryDirectory() as temp:
