@@ -39,7 +39,7 @@
   "effortLevel": "high",
   "modelSettings": {
     "claude-fable-5-2": {
-      "autoCompactWindow": 900000
+      "autoCompactWindow": 700000
     }
   },
   "showThinkingSummaries": true,
